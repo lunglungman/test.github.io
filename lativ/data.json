@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T07:33:42+00:00",
+ "updated": "2026-11-29T17:55:42+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 512,
+ "scanned": 509,
  "count": 134,
  "products": [
   {
@@ -972,6 +972,10 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048soW11L9PS"
     },
     {
+     "name": "深灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ugW21L9PH"
+    },
+    {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ocC21f9AS"
     },
@@ -1523,10 +1527,6 @@
    "subcategory": "MARVEL",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910LweahbfAS",
    "colors": [
-    {
-     "name": "淺麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485aJahvLAH"
-    },
     {
      "name": "黑色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048NVea-bfAH"
@@ -3303,10 +3303,6 @@
     {
      "name": "白色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048einx97QZH"
-    },
-    {
-     "name": "灰綠",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048iypx97QZS"
     },
     {
      "name": "淺藍",
