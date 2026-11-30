@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T00:22:08+00:00",
+ "updated": "2026-11-30T13:49:25+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 509,
- "count": 134,
+ "scanned": 515,
+ "count": 135,
  "products": [
   {
    "id": "64354",
@@ -27,10 +27,6 @@
     {
      "name": "亮藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Gj68HoYZH"
-    },
-    {
-     "name": "灰綠",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004868JmSoZZS"
     },
     {
      "name": "卡其",
@@ -1034,6 +1030,10 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SSyprkQPS"
     },
     {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D5yprkVAH"
+    },
+    {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bJyp4kVPS"
     },
@@ -1098,6 +1098,25 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74432"
+  },
+  {
+   "id": "75324",
+   "name": "棉質寬版工裝長褲-男",
+   "price": 790,
+   "originPrice": 790,
+   "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "寬褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910jXXZ_kNPH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BCH4nhCPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75324"
   },
   {
    "id": "75321",
@@ -3021,6 +3040,10 @@
     {
      "name": "藍色格",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048QnZLRjNYH"
+    },
+    {
+     "name": "黑灰格",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048z6ELRj0YH"
     }
    ],
    "size": "M",
