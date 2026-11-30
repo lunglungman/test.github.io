@@ -13,6 +13,7 @@
 | `/lativ/` | LATIV 純棉男裝（GitHub Actions 爬蟲） | Claude |
 | `/quiz/` | 生物單元測驗 | Claude |
 | `/tcm/` | 經方辨證篩選器 | 另一個工作階段 |
+| `/neijing/` | 內經規則檢索（資料由本機「黃帝內經」規則庫產生，`rules_index.json` 不要手改） | 另一個工作階段 |
 | `scripts/`、`.github/workflows/` | 資料抓取程式與排程 | Claude |
 
 ## 必須遵守

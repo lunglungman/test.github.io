@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2d6b5e">
+    <title>內經規則檢索</title>
+    <style>
+        :root {
+            --bg: #f3f5f4; --surface: #fff; --surface-2: #eaf0ee; --border: #d5dfdb;
+            --text: #1d2925; --muted: #5d6b66; --primary: #2d6b5e; --primary-soft: #e2efeb; --on-primary: #fff;
+            --ok: #2f7a4b; --ok-soft: #e4f2e8; --bad: #b8402c; --bad-soft: #fbe7e2; --warn: #9a6a10; --warn-soft: #fbf0dc;
+            --shadow: 0 1px 2px rgba(20,40,30,.06), 0 6px 18px rgba(20,40,30,.07);
+            --radius: 14px; color-scheme: light;
+            --serif: "Noto Serif TC", "Songti TC", "PMingLiU", "MingLiU", serif;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root:not([data-theme="light"]) {
+                --bg: #111816; --surface: #18201e; --surface-2: #212b28; --border: #33413c;
+                --text: #e3ebe8; --muted: #9fb0aa; --primary: #6fbfab; --primary-soft: #1d3530; --on-primary: #0e1a17;
+                --ok: #6cc28c; --ok-soft: #1b2e22; --bad: #ee8470; --bad-soft: #3a211b; --warn: #e2ad57; --warn-soft: #3a2e18;
+                --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 18px rgba(0,0,0,.3); color-scheme: dark;
+            }
+        }
+        :root[data-theme="dark"] {
+            --bg: #111816; --surface: #18201e; --surface-2: #212b28; --border: #33413c;
+            --text: #e3ebe8; --muted: #9fb0aa; --primary: #6fbfab; --primary-soft: #1d3530; --on-primary: #0e1a17;
+            --ok: #6cc28c; --ok-soft: #1b2e22; --bad: #ee8470; --bad-soft: #3a211b; --warn: #e2ad57; --warn-soft: #3a2e18;
+            --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 18px rgba(0,0,0,.3); color-scheme: dark;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.65;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+        button, input, select { font: inherit; color: inherit; }
+        .topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 10px;
+            height: 56px; padding: 0 14px; background: var(--surface); border-bottom: 1px solid var(--border); }
+        .topbar h1 { margin: 0; font-size: 1.08rem; flex: 1; letter-spacing: .02em; }
+        .icon-btn { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border);
+            background: var(--surface); color: var(--text); cursor: pointer; text-decoration: none; }
+        .icon-btn:hover { background: var(--surface-2); }
+        main { max-width: 1040px; margin: 0 auto; padding: 18px 16px 60px; }
+        .notice { background: var(--warn-soft); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; font-size: .9rem; }
+        .notice b { color: var(--warn); }
+        .notice details { margin-top: 6px; }
+        .notice summary { cursor: pointer; color: var(--warn); font-weight: 600; }
+        .notice ul { margin: 6px 0 0; padding-left: 1.2em; }
+        .tabs { display: flex; gap: 6px; margin: 16px 0 14px; overflow-x: auto; padding-bottom: 2px; }
+        .tab { flex: none; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); cursor: pointer; font-weight: 600; }
+        .tab.active { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+        .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); min-width: 0; }
+        .card + .card { margin-top: 12px; }
+        .muted { color: var(--muted); }
+        .small { font-size: .86rem; }
+        h2 { font-size: 1.15rem; margin: 0 0 6px; }
+        h3 { font-size: 1.02rem; margin: 0 0 6px; }
+        .btn { padding: 9px 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); cursor: pointer; font-weight: 600; }
+        .btn.primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+        .pill { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-size: .8rem; font-weight: 700; }
+        .alert { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--bad-soft); color: var(--bad); font-size: .88rem; }
+        .warnbox { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--warn-soft); font-size: .88rem; }
+        .result-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+        input[type=search], input[type=text] { width: 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+        select { padding: 7px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); max-width: 100%; }
+        input:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+        /* 勾選 */
+        .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+        .chip { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); cursor: pointer; font-size: .9rem; text-align: left; }
+        .chip.on { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+        .chip.wb.on { background: var(--warn); border-color: var(--warn); color: var(--on-primary); }
+        .sym-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+        .grp { margin-top: 12px; }
+        .grp-t { font-size: .82rem; color: var(--muted); font-weight: 700; margin-bottom: 5px; }
+        .sticky { position: sticky; top: 70px; }
+        .axis { margin-top: 14px; }
+        .axis-t { display: flex; justify-content: space-between; gap: 8px; font-size: .84rem; color: var(--muted); font-weight: 700; }
+        .rank { display: grid; gap: 8px; margin-top: 6px; }
+        .ritem { border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; cursor: pointer; background: var(--surface); text-align: left; width: 100%; }
+        .ritem:hover { border-color: var(--primary); }
+        .ritem .top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+        .ritem .nm { font-weight: 700; font-family: var(--serif); font-size: 1.1rem; }
+        .bar { height: 5px; border-radius: 3px; background: var(--surface-2); margin: 6px 0; overflow: hidden; }
+        .bar span { display: block; height: 100%; background: var(--primary); }
+        .tagok { color: var(--ok); }
+        .tagbad { color: var(--bad); }
+
+        /* 經文卡 */
+        .cards { display: grid; gap: 10px; }
+        .rcard { border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; background: var(--surface); min-width: 0; }
+        .rcard .top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+        .rid { font-family: ui-monospace, Consolas, monospace; font-size: .84rem; font-weight: 600; }
+        .src { font-size: .82rem; color: var(--muted); }
+        .chipS { font-size: .72rem; padding: 1px 8px; border-radius: 999px; white-space: nowrap; background: var(--surface-2); color: var(--muted); }
+        .s-必要條件 { color: var(--bad); background: var(--bad-soft); }
+        .s-傾向 { color: var(--ok); background: var(--ok-soft); }
+        .s-提示, .s-推算 { color: var(--warn); background: var(--warn-soft); }
+        .hitline { font-size: .82rem; color: var(--muted); }
+        .hitline mark { background: var(--primary-soft); color: var(--text); padding: 0 3px; border-radius: 3px; }
+        dl.f { margin: 6px 0 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px 10px; font-size: .9rem; }
+        dl.f dt { color: var(--muted); font-size: .8rem; padding-top: 2px; white-space: nowrap; }
+        dl.f dd { margin: 0; overflow-wrap: anywhere; }
+        dl.f dd.jw { font-family: var(--serif); }
+        details.more { margin-top: 6px; }
+        details.more summary { cursor: pointer; color: var(--primary); font-weight: 600; font-size: .86rem; }
+        details.notes dd { color: var(--muted); font-size: .86rem; }
+        details.notes dt { white-space: normal; max-width: 9em; }
+        .flag { font-size: .82rem; color: var(--bad); margin-top: 4px; }
+        ul.plain { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+        ul.plain li { border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: .9rem; overflow-wrap: anywhere; background: var(--surface); }
+        ul.trig { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+        ul.trig li { border: 1px solid var(--border); border-left-width: 4px; border-radius: 10px; padding: 10px 12px; background: var(--surface); }
+        ul.trig li.em { border-left-color: var(--bad); background: var(--bad-soft); }
+        ul.trig li.hi { border-left-color: var(--bad); }
+        ul.trig li.sf { border-left-color: var(--warn); }
+        ul.trig li.ok { border-left-color: var(--ok); }
+        .layer { font-size: .74rem; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; margin-right: 6px; }
+        .tally { display: flex; flex-wrap: wrap; gap: 8px; }
+        .tally .t { background: var(--surface-2); border-radius: 8px; padding: 5px 10px; display: grid; }
+        .tally .t b { font-family: var(--serif); }
+        .tally .t span { font-size: .72rem; color: var(--muted); }
+        .filters { display: flex; gap: 12px; flex-wrap: wrap; font-size: .86rem; color: var(--muted); align-items: center; margin-top: 10px; }
+        .filters label { display: inline-flex; gap: 4px; align-items: center; }
+        .row { display: flex; gap: 8px; flex-wrap: wrap; }
+        .row input { flex: 1 1 240px; min-width: 0; }
+        .examples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+        .examples .chip { font-size: .84rem; padding: 4px 10px; }
+        .yqsum { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+        .yqsum .t { background: var(--warn-soft); border-radius: 8px; padding: 6px 12px; display: grid; }
+        .yqsum .t span { font-size: .74rem; color: var(--muted); }
+        .yqsum .t b { font-family: var(--serif); font-size: 1.1rem; }
+        h3.sec { margin: 20px 0 8px; }
+        h3.sec small { font-weight: 400; color: var(--muted); margin-left: 6px; font-size: .8rem; }
+        .loading { color: var(--muted); }
+
+        dialog { border: 1px solid var(--border); border-radius: 16px; padding: 0; width: min(640px, 94vw); max-height: 88vh; background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+        dialog::backdrop { background: rgba(0,0,0,.4); }
+        .dlg-body { padding: 18px; }
+        .dlg-close { float: right; }
+        footer { margin-top: 28px; font-size: .8rem; color: var(--muted); text-align: center; display: grid; gap: 4px; }
+        @media (max-width: 760px) {
+            .sym-layout { grid-template-columns: 1fr; }
+            .sticky { position: static; }
+            dl.f { grid-template-columns: 1fr; }
+            dl.f dt { padding-top: 6px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <a class="icon-btn" href="../" title="回入口首頁" aria-label="回入口首頁">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </a>
+        <h1>內經規則檢索</h1>
+        <button class="icon-btn" id="themeBtn" title="切換深色／淺色" aria-label="切換深色／淺色">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+    </header>
+
+    <main>
+        <div class="notice">
+            <b>文獻學習工具，不是診斷工具。</b>內容是把《黃帝內經》（《素問》《靈樞》）的經文整理成規則，說明「經典裡怎麼說、出處在哪、註家有什麼爭議」，不能用來判斷真實病人的病情、生死或用藥。所有規則都還沒經過專業審核，錄文也還沒校對。規則庫共 <span id="count">—</span> 條。
+            <details>
+                <summary>出現以下情況請直接就醫</summary>
+                <ul id="redFlags"><li>載入中……</li></ul>
+            </details>
+        </div>
+
+        <nav class="tabs" role="tablist">
+            <button class="tab active" data-tab="bj">病機歸類</button>
+            <button class="tab" data-tab="q">經文檢索</button>
+            <button class="tab" data-tab="yq">運氣查表</button>
+            <button class="tab" data-tab="br">逐篇瀏覽</button>
+        </nav>
+
+        <section id="tab-bj"><p class="loading">正在載入規則庫……</p></section>
+        <section id="tab-q" hidden></section>
+        <section id="tab-yq" hidden></section>
+        <section id="tab-br" hidden></section>
+
+        <footer>
+            <span>經文：四部叢刊本《重廣補注黃帝內經素問》《黃帝素問靈樞經》；註家：王冰注、新校正、史崧音釋、丹波元簡《素問識》《靈樞識》、張介賓《類經》。錄文取自維基文庫。</span>
+            <span id="selftest"></span>
+        </footer>
+    </main>
+
+    <dialog id="dlg"><div class="dlg-body" id="dlgBody"></div></dialog>
+
+    <script src="bingji.js?v=1"></script>
+    <script>
+    (() => {
+        const B = window.NJ;
+        const $ = s => document.querySelector(s);
+        const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        let IDX = null, BYID = new Map();
+
+        /* 主題 */
+        const root = document.documentElement;
+        try { const th = localStorage.getItem('nj.theme'); if (th) root.dataset.theme = th; } catch {}
+        $('#themeBtn').onclick = () => {
+            const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+            root.dataset.theme = dark ? 'light' : 'dark';
+            try { localStorage.setItem('nj.theme', root.dataset.theme); } catch {}
+        };
+
+        /* 分頁 */
+        const TABS = ['bj', 'q', 'yq', 'br'];
+        document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
+            document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === b));
+            TABS.forEach(k => $('#tab-' + k).hidden = k !== b.dataset.tab);
+        });
+
+        /* ───────── 共用：比對與經文卡 ───────── */
+        const STRENGTH = { '必要條件': 0, '傾向': 1, '提示': 2, '對應': 3, '': 4, '推算': 5 };
+        const isYQ = e => e['強度'] === '推算';
+        const PREFIX_FIELDS = { '脈': ['脈', '見脈'], '色': ['色'], '面': ['色'] };
+        const MODIFIERS = '善喜多易常時甚微';
+        const SHOW_KEYS = new Set(['條件','證','症狀','脈','色','徵象','徵','病','因','經','臟','是動','有餘','不足','實','虛','結論','主','病位','病名','治','治法','規則','經文','死','生','指向','義','查詢項','民病','歲民病']);
+        const CONC = new Set(['經','臟','病位','歸屬','結論','主','病名']);
+        const DIAG = ['病證','脈診','色診','望診','病因','聞診'];
+        const leaf = k => k.split('.').pop();
+        function norm(s) {
+            s = String(s);
+            for (const [a, b] of Object.entries(IDX.multi || {})) s = s.split(a).join(b);
+            let o = '';
+            for (const c of s) o += (IDX.variants || {})[c] || c;
+            return o;
+        }
+        function bigramRatio(tok, text) {
+            const g = [];
+            for (let i = 0; i < tok.length - 1; i++) g.push(tok.slice(i, i + 2));
+            return g.length ? g.filter(x => text.includes(x)).length / g.length : 0;
+        }
+        function match(e, tok) {
+            if (e.cond.includes(tok)) return 3;
+            const pre = tok[0];
+            if (PREFIX_FIELDS[pre] && tok.length > 1) {
+                const sub = tok.slice(1);
+                for (const [k, v] of e.fields) if (PREFIX_FIELDS[pre].includes(leaf(k)) && norm(v).includes(sub)) return 3;
+            }
+            const chars = [...tok];
+            if (chars.length === 2 && MODIFIERS.includes(chars[0]) && e.cond.includes(chars[1])) return 2;
+            if (chars.length >= 3 && bigramRatio(tok, e.cond) >= 0.5 && chars.every(c => e.cond.includes(c))) return 2;
+            if (e.all.includes(tok)) return 1;
+            return 0;
+        }
+        const expand = t => { const g = (IDX.glossary || {})[t]; return g ? [t, ...g.to.filter(x => x !== t)] : [t]; };
+        function run(tokens, books, wantYQ) {
+            const toks = tokens.map(norm).filter(Boolean);
+            const cands = Object.fromEntries(toks.map(t => [t, expand(t)]));
+            const safety = new Set(IDX.safety_ids || []);
+            const unmatched = new Set(toks);
+            const hits = [], yq = [];
+            for (const e of IDX.entries) {
+                if (safety.has(e.id)) continue;
+                if (isYQ(e) ? !wantYQ : !books.has(e.book)) continue;
+                const got = {};
+                for (const t of toks) {
+                    let s = 0;
+                    for (const c of cands[t]) { let m = match(e, c); if (c !== t && [...c].length === 1) m = Math.min(m, 2); if (m > s) s = m; }
+                    if (s) got[t] = s;
+                }
+                const n = Object.keys(got).length;
+                if (!n) continue;
+                Object.keys(got).forEach(t => unmatched.delete(t));
+                let bonus = DIAG.some(x => (e['類型'] || '').includes(x)) ? 1 : 0;
+                if (e['類型'] === '查表' && Object.values(got).includes(3)) bonus = 2;
+                const sc = Object.values(got).reduce((a, b) => a + b, 0) + bonus;
+                (isYQ(e) ? yq : hits).push({ n, sc, st: -(STRENGTH[e['強度']] ?? 4), e, got });
+            }
+            const ord = (a, b) => b.n - a.n || b.sc - a.sc || b.st - a.st;
+            hits.sort(ord); yq.sort(ord);
+            return { toks, hits, yq, unmatched: [...unmatched] };
+        }
+        const LAYER_ORDER = ['現代急症', '1', '2', '3', '5', '安全', '0'];
+        const LAYER_NAME = { '現代急症': '現代急症', '1': '第 1 層', '2': '第 2 層', '3': '第 3 層', '5': '第 5 層（轉機）', '安全': '安全', '0': '前提' };
+        const CONC_LEAF = new Set(['結論', '主', '生', '死', '治', '預後', '意義']);
+        const tokHitsTerm = (tok, cands, term) => cands.includes(term) || tok.includes(term) || ([...tok].length >= 2 && term.includes(tok));
+        function evalTriggers(toks) {
+            const cands = Object.fromEntries(toks.map(t => [t, expand(t)]));
+            const fired = [];
+            for (const tr of (IDX.triggers || [])) {
+                const m = toks.filter(t => tr.terms.some(x => tokHitsTerm(t, cands[t], x)));
+                if (new Set(m).size < tr.min) continue;
+                const w = tr.with.length ? toks.filter(t => tr.with.some(x => tokHitsTerm(t, cands[t], x))) : [];
+                if (tr.with.length && !w.length) continue;
+                fired.push({ ...tr, matched: m, matched_with: w });
+            }
+            const ord = f => { const i = LAYER_ORDER.indexOf(f.layer); return i < 0 ? 99 : i; };
+            return fired.sort((a, b) => ord(a) - ord(b));
+        }
+        function overriddenBy(e, fired) {
+            for (const f of fired) {
+                const words = f.override || [];
+                if (!words.length) continue;
+                for (const [k, v] of e.fields) {
+                    const lf = leaf(k);
+                    if (!CONC_LEAF.has(lf)) continue;
+                    if (words.some(w => w !== '生' && v.includes(w))) return f;
+                    if (words.includes('生') && (lf === '生' || /則生|^生|生$/.test(v))) return f;
+                }
+            }
+            return null;
+        }
+        function brief(e) {
+            const out = e.fields.filter(([k]) => SHOW_KEYS.has(leaf(k)));
+            return (out.length ? out : e.fields.slice(0, 3)).slice(0, 6);
+        }
+        function rest(e) {
+            const shown = new Set(brief(e).map(([k, v]) => k + v));
+            return e.fields.filter(([k, v]) => !shown.has(k + v));
+        }
+        function conflictsFor(e) {
+            const txt = e.fields.map(f => f[1]).join(' ');
+            const codes = new Set(txt.match(/\b[A-Z]{1,2}-\d\d\b/g) || []);
+            const res = [];
+            for (const code of codes) for (const [key, val] of Object.entries(IDX.conflicts || {})) if (key.endsWith(':' + code)) res.push(key + '：' + val);
+            return res;
+        }
+        const dl = pairs => '<dl class="f">' + pairs.map(([k, v]) => `<dt>${esc(k.split('.').slice(-2).join('・'))}</dt><dd${leaf(k) === '經文' ? ' class="jw"' : ''}>${esc(v)}</dd>`).join('') + '</dl>';
+        const chipS = s => `<span class="chipS s-${esc(s || 'none')}">${esc(s || '未標強度')}</span>`;
+        function cardHtml(e, h, fired) {
+            const more = rest(e);
+            let html = `<article class="rcard"><div class="top"><span class="rid">${esc(e.id)}</span>${chipS(e['強度'])}<span class="src">${esc(e.book)}・${esc(e.chapter)}${e['類型'] ? '　' + esc(e['類型']) : ''}</span></div>`;
+            if (h) html += `<div class="hitline">命中：${Object.entries(h.got).map(([t, s]) => `<mark>${esc(t)}</mark>${s === 3 ? '（條件）' : s === 2 ? '（近似）' : ''}`).join(' ')}</div>`;
+            html += dl(brief(e));
+            const ov = fired && fired.length ? overriddenBy(e, fired) : null;
+            if (ov) html += `<div class="flag">⚠ 被〔${esc(LAYER_NAME[ov.layer] || ov.layer)}〕${esc(ov.name)}覆蓋：本條「可治／生」一類的結論不適用</div>`;
+            if (e.variant) html += '<div class="flag">⚑ 這條有異文、錯簡或衝突紀錄</div>';
+            for (const c of conflictsFor(e)) html += `<div class="flag">⚑ ${esc(c)}</div>`;
+            if (more.length) html += `<details class="more"><summary>其他欄位（${more.length}）</summary>${dl(more)}</details>`;
+            if (e.notes && e.notes.length) html += `<details class="more notes"><summary>註家原文（${e.notes.length}）</summary>${dl(e.notes)}<p class="small muted">王冰、新校正、史崧照錄；丹波元簡出自《素問識》《靈樞識》簡體錄文，機器轉繁體，可能有轉換錯字。</p></details>`;
+            return html + '</article>';
+        }
+
+        /* 對話框 */
+        const dlg = $('#dlg');
+        const openDlg = html => { $('#dlgBody').innerHTML = `<button class="icon-btn dlg-close" aria-label="關閉">✕</button>${html}`; if (!dlg.open) dlg.showModal(); };
+        dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.dlg-close')) dlg.close(); });
+
+        /* ───────── 病機歸類 ───────── */
+        const TAG = {};
+        for (const g of B.tagGroups) for (const t of g.t) TAG[t.k] = t;
+        const RULE_TAGS = {};
+        for (const t of Object.values(TAG)) for (const r of t.r) (RULE_TAGS[r] ||= []).push(t.k);
+        const COLD = ['寒', '清冷', '鼓慄'], HOT_TO = ['火', '熱'];
+
+        function classify(sel) {
+            const byRule = {};
+            for (const [rid, R] of Object.entries(B.rules)) {
+                const hit = (RULE_TAGS[rid] || []).filter(k => sel.has(k));
+                if (!hit.length) continue;
+                const partial = R.need && hit.length < R.need;
+                byRule[rid] = { rid, R, hit, of: RULE_TAGS[rid].length, partial, w: hit.length * (partial ? 0.5 : 1) };
+            }
+            const axes = B.axes.map(ax => {
+                const items = ax.all.map(to => {
+                    const rs = Object.values(byRule).filter(x => x.R.to === to);
+                    return { to, rs, s: rs.reduce((a, x) => a + x.w, 0) };
+                }).filter(x => x.s > 0).sort((a, b) => b.s - a.s);
+                return { ...ax, items };
+            });
+            const flags = [];
+            const hasCold = COLD.some(k => sel.has(k));
+            const hasHot = sel.has('熱') || axes.find(a => a.a === '六氣').items.some(x => HOT_TO.includes(x.to) && x.rs.some(r => !r.hit.every(k => COLD.includes(k))));
+            if (hasCold && hasHot) flags.push({ k: '寒熱並見', t: '寒象和熱象同時出現：要分清真寒假熱、真熱假寒。經文「諸禁鼓慄，如喪神守，皆屬於火」就是外見寒戰而內有熱；反過來，真寒也會寒戰。' });
+            if (sel.has('鼓慄') && !sel.has('熱')) flags.push({ k: '寒戰', t: '單看寒戰容易誤判為寒；十九條把「鼓慄」歸火，是指熱在內發作。要找內熱的證據，也要排除真寒。' });
+            if (sel.has('腫') && sel.has('胕腫')) flags.push({ k: '腫', t: '「腫滿」歸脾、「胕腫」歸火，兩條解釋有分歧（見各條限制）。' });
+            for (const x of Object.values(byRule)) if (x.partial) flags.push({ k: '條件不全', t: `〈${x.R.head}〉要「轉筋」和「水液渾濁」同時出現，只有一項時分數減半。` });
+            return { byRule, axes, flags };
+        }
+        globalThis.__classify = keys => { const r = classify(new Set(keys)); return { axes: Object.fromEntries(r.axes.map(a => [a.a, a.items.map(x => x.to + ':' + x.s)])), flags: r.flags.map(f => f.k) }; };
+
+        function ruleEvidence(rid, hit) {
+            const e = BYID.get(rid); if (!e) return '';
+            const pick = k => (e.fields.find(([f]) => leaf(f) === k) || [])[1];
+            const R = B.rules[rid];
+            return `<div class="rcard"><div class="top"><span class="rid">${esc(rid)}</span>${chipS(e['強度'])}<span class="src">素問・至真要大論</span></div>
+                <dl class="f"><dt>經文</dt><dd class="jw">${esc(pick('經文') || R.head)}</dd>
+                <dt>歸屬</dt><dd>${esc(R.to)}（${esc(R.axis)}）</dd>
+                ${hit ? `<dt>你勾的</dt><dd class="tagok">✓ ${hit.map(k => esc(TAG[k].t)).join('、')}</dd>` : ''}
+                ${pick('王冰') ? `<dt>王冰</dt><dd>${esc(pick('王冰'))}</dd>` : ''}
+                ${pick('病機') ? `<dt>病機</dt><dd>${esc(pick('病機'))}</dd>` : ''}
+                ${pick('限制') ? `<dt>限制</dt><dd class="tagbad">${esc(pick('限制'))}</dd>` : ''}
+                ${pick('異文') ? `<dt>異文</dt><dd>${esc(pick('異文'))}</dd>` : ''}</dl></div>`;
+        }
+
+        const sel = new Set(), wsel = new Set();
+        let bjFilter = '';
+        function renderBJ() {
+            const box = $('#tab-bj');
+            const q = bjFilter.trim();
+            const groups = B.tagGroups.map(g => {
+                const ts = g.t.filter(t => !q || t.t.includes(q));
+                if (!ts.length) return '';
+                return `<div class="grp"><div class="grp-t">${esc(g.g)}</div><div class="chips">${ts.map(t => `<button class="chip ${sel.has(t.k) ? 'on' : ''}" data-k="${esc(t.k)}">${esc(t.t)}</button>`).join('')}</div></div>`;
+            }).join('');
+            const wb = `<div class="grp"><div class="grp-t">虛實線索（王冰注，不計入歸屬）</div><div class="chips">${B.wangbing.map(w => `<button class="chip wb ${wsel.has(w.k) ? 'on' : ''}" data-w="${esc(w.k)}">${esc(w.t)}</button>`).join('')}</div></div>`;
+            const res = classify(sel);
+            let right;
+            if (!sel.size && !wsel.size) right = `<p class="muted small">先在左邊勾選所見，這裡會依病機十九條排出候選的「五臟」「上下」「六氣」歸屬。</p>`;
+            else {
+                right = res.axes.map(ax => {
+                    const max = ax.items.length ? ax.items[0].s : 1;
+                    return `<div class="axis"><div class="axis-t"><span>${esc(ax.a)}</span>${ax.note ? `<span class="small" style="font-weight:400" title="${esc(ax.note)}">缺燥</span>` : ''}</div>
+                        ${ax.items.length ? `<div class="rank">${ax.items.map(x => `<button class="ritem" data-to="${esc(x.to)}" data-ax="${esc(ax.a)}">
+                            <div class="top"><span class="nm">${esc(x.to)}</span><span class="small muted">分數 ${x.s}・${x.rs.length} 條</span></div>
+                            <div class="bar"><span style="width:${Math.max(6, 100 * x.s / max)}%"></span></div>
+                            <div class="small">${x.rs.map(r => `〈${esc(r.R.head)}〉${r.hit.length}/${r.of}${r.partial ? '（條件不全）' : ''}`).join('　')}</div></button>`).join('')}</div>` : '<p class="small muted" style="margin:4px 0 0">—</p>'}</div>`;
+                }).join('');
+                if (res.flags.length) right += res.flags.map(f => `<div class="alert"><b>${esc(f.k)}</b>：${esc(f.t)}</div>`).join('');
+                if (wsel.size) right += `<div class="warnbox"><b>虛實線索（王冰）</b><br>${B.wangbing.filter(w => wsel.has(w.k)).map(w => `${esc(w.t)} → ${esc(w.says)}（${esc(w.id)}）`).join('<br>')}</div>`;
+                right += `<div class="warnbox"><b>總綱（ZZY-PJ-20）</b>：「謹守病機，各司其屬，有者求之，無者求之，盛者責之，虛者責之」。十九條只做歸類的起點：符合的要問為什麼有，不符合的要問為什麼沒有，還要分虛實。這裡的分數只是「勾到幾個條件字詞」。</div>`;
+            }
+            box.innerHTML = `<div class="sym-layout"><div class="card">
+                    <h2>勾選所見</h2>
+                    <p class="small muted" style="margin:0 0 8px">選項是病機十九條裡的條件字詞，括號內是王冰注或通行解釋。</p>
+                    <input type="search" id="bjQ" placeholder="搜尋，例如：痛、腫、熱" value="${esc(bjFilter)}">
+                    ${groups}${!q ? wb : ''}
+                </div><div class="card sticky">
+                    <div class="result-head"><h2 style="margin:0">候選病機</h2><span class="pill">已選 ${sel.size + wsel.size}</span>
+                    ${sel.size || wsel.size ? '<button class="btn" id="bjClear" style="margin-left:auto;padding:5px 10px">清除</button>' : ''}</div>
+                    ${sel.size ? `<p class="small" style="margin:4px 0 0">${[...sel].map(k => esc(TAG[k].t.split('（')[0])).join('、')}</p>` : ''}
+                    ${right}
+                </div></div>
+                <div id="bjMore"></div>`;
+            const inp = box.querySelector('#bjQ');
+            inp.oninput = () => { bjFilter = inp.value; const pos = inp.selectionStart; renderBJ(); const n = $('#bjQ'); n.focus(); n.setSelectionRange(pos, pos); };
+            box.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { const k = b.dataset.k; sel.has(k) ? sel.delete(k) : sel.add(k); renderBJ(); });
+            box.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { const k = b.dataset.w; wsel.has(k) ? wsel.delete(k) : wsel.add(k); renderBJ(); });
+            box.querySelectorAll('.ritem').forEach(b => b.onclick = () => {
+                const ax = res.axes.find(a => a.a === b.dataset.ax), x = ax.items.find(i => i.to === b.dataset.to);
+                openDlg(`<h2>${esc(x.to)}<span class="small muted" style="font-weight:400">　${esc(ax.a)}・分數 ${x.s}</span></h2><div class="cards">${x.rs.map(r => ruleEvidence(r.rid, r.hit)).join('')}</div>`);
+            });
+            const c = box.querySelector('#bjClear'); if (c) c.onclick = () => { sel.clear(); wsel.clear(); renderBJ(); };
+            // 其他篇章的相關經文
+            if (sel.size) {
+                const terms = [...new Set([...sel].map(k => TAG[k].q))];
+                const r = run(terms, new Set(['素問', '靈樞', '整合']), false);
+                const need = Math.min(2, r.toks.length);
+                const list = r.hits.filter(h => !String(h.e.id).startsWith('ZZY-PJ') && h.n >= need).slice(0, 8);
+                $('#bjMore').innerHTML = `<div class="card" style="margin-top:14px"><h2>其他篇章的相關經文</h2>
+                    <p class="small muted" style="margin:0 0 10px">用勾選項的經文字詞（${terms.map(esc).join('、')}）到全書規則檢索，同時命中 ${need} 項以上的前 8 條。可到「經文檢索」分頁自己調整。</p>
+                    ${list.length ? `<div class="cards">${list.map(h => cardHtml(h.e, h, [])).join('')}</div>` : '<p class="small muted">沒有同時命中的經文。</p>'}</div>`;
+            }
+        }
+
+        /* ───────── 經文檢索 ───────── */
+        const EXAMPLES = [
+            ['身熱 頭項痛 腰脊強 脈浮', '外感發熱'], ['善恐 目䀮䀮 兩脅痛', '善恐、目昏、脅痛'], ['腸澼 便血 身熱', '痢疾便血身熱'],
+            ['面黃 目青', '面黃目青'], ['怕冷 發燒 頭痛 脖子僵硬 脈快', '白話：怕冷發燒'], ['拉肚子 肚子痛 沒食慾 手腳冰冷', '白話：拉肚子'],
+            ['腸澼 便血 身寒 脫肉', '優先順序：脫肉'], ['脈細 皮寒 氣少 泄利 能吃粥', '五虛與轉機']
+        ];
+        function setupQ() {
+            $('#tab-q').innerHTML = `<div class="card"><form id="qf">
+                <label class="small muted" for="q">所見（用空格、頓號或逗號分隔；經文用語或白話都可以，例如「惡寒」或「怕冷」）</label>
+                <div class="row" style="margin-top:6px"><input type="text" id="q" autocomplete="off" value="${esc(EXAMPLES[0][0])}"><button class="btn primary" type="submit">檢索</button></div>
+                <div class="examples">${EXAMPLES.map(([q, l]) => `<button type="button" class="chip" data-q="${esc(q)}">${esc(l)}</button>`).join('')}</div>
+                <div class="filters">
+                    <label><input type="checkbox" id="b-sw" checked> 素問</label>
+                    <label><input type="checkbox" id="b-ls" checked> 靈樞</label>
+                    <label><input type="checkbox" id="b-zh" checked> 整合</label>
+                    <label title="運氣條目是依年份推算的群體病候，預設不混進檢索"><input type="checkbox" id="b-yq"> 也列運氣推算（另區）</label>
+                    <label>顯示前 <select id="topn"><option>10</option><option selected>20</option><option>40</option></select> 條</label>
+                </div></form></div><div id="qout"></div>`;
+            const go = () => renderQ($('#q').value);
+            $('#qf').addEventListener('submit', ev => { ev.preventDefault(); go(); });
+            $('#tab-q').querySelectorAll('[data-q]').forEach(b => b.onclick = () => { $('#q').value = b.dataset.q; go(); });
+            ['#b-sw', '#b-ls', '#b-zh', '#b-yq', '#topn'].forEach(s => $(s).addEventListener('change', go));
+            go();
+        }
+        function renderQ(q) {
+            const tokens = q.split(/[\s、，,；;]+/).filter(Boolean);
+            const books = new Set();
+            if ($('#b-sw').checked) books.add('素問');
+            if ($('#b-ls').checked) books.add('靈樞');
+            if ($('#b-zh').checked) books.add('整合');
+            const wantYQ = $('#b-yq').checked, top = +$('#topn').value;
+            if (!tokens.length) { $('#qout').innerHTML = '<p class="loading">請輸入至少一項所見。</p>'; return; }
+            const { toks, hits, yq, unmatched } = run(tokens, books, wantYQ);
+            const need = Math.min(2, toks.length);
+            const prog = hits.filter(h => h.e.prognosis && h.n >= need).slice(0, 12);
+            const main = hits.filter(h => !h.e.prognosis).slice(0, top);
+            const fired = evalTriggers(toks);
+            let html = '';
+            if (fired.length) {
+                html += '<div class="card"><h2>觸發的優先規則與安全提醒</h2><ul class="trig">';
+                for (const f of fired) {
+                    const via = [...new Set([...f.matched, ...f.matched_with])].map(esc).join('、');
+                    const cls = f.layer === '現代急症' ? 'em' : (f.layer === '1' || f.layer === '2') ? 'hi' : f.layer === '安全' ? 'sf' : 'ok';
+                    html += `<li class="${cls}"><span class="layer">${esc(LAYER_NAME[f.layer] || f.layer)}</span><b>${esc(f.name)}</b> <span class="small muted">由「${via}」觸發</span><p style="margin:4px 0 0">${esc(f.msg)}</p>${f.refs.length ? `<span class="small muted">依據：${f.refs.map(esc).join('、')}</span>` : ''}</li>`;
+                }
+                html += '</ul></div>';
+            }
+            const strong = main.filter(h => h.n >= need);
+            const tally = {};
+            for (const h of (strong.length ? strong : main)) for (const [k, v] of h.e.fields) {
+                if (!CONC.has(leaf(k))) continue;
+                const key = v.split(/[，、（(；]/)[0].trim();
+                if (!key || key.length > 12) continue;
+                (tally[key] ||= { w: 0, ids: [] }).w += h.sc * h.n;
+                tally[key].ids.push(h.e.id);
+            }
+            const tl = Object.entries(tally).sort((a, b) => b[1].w - a[1].w).slice(0, 8);
+            html += `<div class="card"><h2>線索彙總 <span class="small muted" style="font-weight:400">依命中規則加總，只是線索，不是結論</span></h2>
+                <p class="small muted" style="margin:0 0 8px">輸入：${toks.map(esc).join('、')}　·　共 ${hits.length} 條規則命中</p>`;
+            const exp = toks.filter(t => (IDX.glossary || {})[t]);
+            if (exp.length) html += '<ul class="plain" style="margin-bottom:8px">' + exp.map(t => { const g = IDX.glossary[t]; return `<li><b>${esc(t)}</b> → ${g.shown.map(esc).join('／')} <span class="chipS ${g.conf === '確定' ? 's-傾向' : 's-提示'}">${esc(g.conf)}</span>${g.note ? `<br><span class="small muted">${esc(g.note)}</span>` : ''}</li>`; }).join('') + '</ul>';
+            html += tl.length ? '<div class="tally">' + tl.map(([k, t]) => `<div class="t"><b>${esc(k)}</b><span>權重 ${t.w}　${t.ids.slice(0, 3).map(esc).join(' ')}</span></div>`).join('') + '</div>' : '<p class="small muted">命中的規則沒有可彙總的經、臟或病位欄位。</p>';
+            if (unmatched.length) html += `<p class="small tagbad">沒有命中任何規則的所見：${unmatched.map(esc).join('、')}。可以換個說法再試。</p>`;
+            html += '</div>';
+            html += `<div class="card"><h2>命中的規則 <span class="small muted" style="font-weight:400">前 ${main.length} 條</span></h2><div class="cards">${main.map(h => cardHtml(h.e, h, fired)).join('')}</div></div>`;
+            if (wantYQ) {
+                const yl = yq.filter(h => h.n >= need).slice(0, 10);
+                html += `<div class="card"><h2>運氣推算中提到這些所見的經文 <span class="small muted" style="font-weight:400">群體推算，不可用於個人</span></h2>${yl.length ? `<div class="cards">${yl.map(h => cardHtml(h.e, h, [])).join('')}</div>` : '<p class="small muted">沒有同時提到這些所見的運氣經文。</p>'}</div>`;
+            }
+            if (prog.length) html += `<div class="card"><h2>預後相關的經文 <span class="small muted" style="font-weight:400">文獻記錄，不可用於判斷真實病人</span></h2><ul class="plain">${prog.map(h => { const ov = overriddenBy(h.e, fired); return `<li><span class="rid">${esc(h.e.id)}</span> <span class="src">${esc(h.e.book)}・${esc(h.e.chapter)}</span><br>${brief(h.e).slice(0, 3).map(([, v]) => esc(v)).join('；')}${ov ? `<br><span class="tagbad">⚠ 被〔${esc(LAYER_NAME[ov.layer] || ov.layer)}〕${esc(ov.name)}覆蓋</span>` : ''}</li>`; }).join('')}</ul></div>`;
+            $('#qout').innerHTML = html;
+        }
+
+        /* ───────── 運氣查表 ───────── */
+        const GAN = '甲乙丙丁戊己庚辛壬癸', ZHI = '子丑寅卯辰巳午未申酉戌亥';
+        const GAN_YUN = { 甲: '土', 己: '土', 乙: '金', 庚: '金', 丙: '水', 辛: '水', 丁: '木', 壬: '木', 戊: '火', 癸: '火' };
+        const ZHI_ST = { 子: '少陰', 午: '少陰', 丑: '太陰', 未: '太陰', 寅: '少陽', 申: '少陽', 卯: '陽明', 酉: '陽明', 辰: '太陽', 戌: '太陽', 巳: '厥陰', 亥: '厥陰' };
+        const ZQ = { 少陰: '陽明', 陽明: '少陰', 太陰: '太陽', 太陽: '太陰', 少陽: '厥陰', 厥陰: '少陽' };
+        const fv = (e, key) => e.fields.filter(([k]) => k === key).map(([, v]) => v);
+        function parseYear(s) {
+            s = String(s).trim().replace(/[年歲嵗]$/, '').replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0));
+            if (/^\d{1,4}$/.test(s)) { const y = +s; if (!y) return null; const n = ((y - 4) % 60 + 60) % 60; return { gz: GAN[n % 10] + ZHI[n % 12], year: y }; }
+            const g = [...s];
+            if (g.length === 2 && GAN.includes(g[0]) && ZHI.includes(g[1]) && GAN.indexOf(g[0]) % 2 === ZHI.indexOf(g[1]) % 2) return { gz: s, year: null };
+            return null;
+        }
+        function yunqi(gz) { const [g, z] = [...gz]; const st = ZHI_ST[z]; return { g, z, yun: GAN_YUN[g], tb: GAN.indexOf(g) % 2 === 0 ? '太過' : '不及', st, zq: ZQ[st] }; }
+        globalThis.__yq = s => { const p = parseYear(s); return p && Object.assign({ gz: p.gz }, yunqi(p.gz)); };
+        function setupYQ() {
+            $('#tab-yq').innerHTML = `<div class="card"><form id="yqf">
+                <h2>運氣查表（依年份）</h2>
+                <p class="small muted" style="margin:0 0 8px">輸入西元年份（例如 2026）或干支（例如 丙午），列出〈氣交變〉〈五常政〉〈至真要〉〈六元正紀〉中對應該年歲運、司天、在泉的經文。運氣學說出自王冰補入的七篇大論，描述的是一整年的氣候與「民病」傾向，<b>不能用來推斷個人病情</b>。</p>
+                <div class="row"><input type="text" id="yr" value="${new Date().getFullYear()}" autocomplete="off"><button class="btn primary" type="submit">查運氣</button></div>
+                </form></div><div id="yqout"></div>`;
+            $('#yqf').addEventListener('submit', ev => { ev.preventDefault(); renderYear($('#yr').value); });
+            renderYear($('#yr').value);
+        }
+        function renderYear(input) {
+            const p = parseYear(input);
+            if (!p) { $('#yqout').innerHTML = '<div class="card"><p class="tagbad" style="margin:0">請輸入西元年份（例如 2026）或干支（例如 丙午）。天干地支的陰陽要相配，例如沒有「甲丑」年。</p></div>'; return; }
+            const y = yunqi(p.gz);
+            const all = IDX.entries.filter(isYQ);
+            const ch = c => all.filter(e => e.chapter === c);
+            const L = [
+                ['推算基準', '干支 → 歲運、司天的對應表', ch('推算基準')],
+                ['〈氣交變〉歲運', `歲${y.yun}${y.tb}`, ch('氣交變_歲運').filter(e => fv(e, '條件.歲運').includes(y.yun) && fv(e, '條件.太過不及').includes(y.tb))],
+                ['〈五常政〉三紀', `${y.yun}運${y.tb}之紀（平氣之年經文另有判定，這裡不推）`, ch('五常政_三紀').filter(e => fv(e, '條件.歲運').includes(y.yun) && fv(e, '條件.太過不及').includes(y.tb))],
+                ['〈六元正紀〉本年', `${p.gz}年的運、化、變、病`, ch('六元正紀_六氣之政').filter(e => fv(e, '條件.年').includes(p.gz))],
+                ['〈六元正紀〉司天之政', `${y.st}司天、${y.zq}在泉之政與六步`, ch('六元正紀_六氣之政').filter(e => fv(e, '條件.年支').includes(y.z))],
+                ['〈至真要〉司天淫勝', `${y.st}司天`, ch('至真要_六氣').filter(e => fv(e, '條件.司天').includes(y.st))],
+                ['〈至真要〉在泉淫勝', `${y.zq}在泉`, ch('至真要_六氣').filter(e => fv(e, '條件.在泉').includes(y.zq))]
+            ];
+            let html = `<div class="card"><h2>${p.year ? esc(p.year) + ' 年・' : ''}${esc(p.gz)}年</h2>
+                <div class="yqsum"><div class="t"><span>干支</span><b>${esc(p.gz)}</b></div><div class="t"><span>歲運（中運）</span><b>${esc(y.yun)}運${esc(y.tb)}</b></div><div class="t"><span>司天</span><b>${esc(y.st)}</b></div><div class="t"><span>在泉</span><b>${esc(y.zq)}</b></div></div>
+                <div class="warnbox">⚠ 這是整年的群體推算，<b>不是個人診斷</b>，也不能用出生年或發病年推斷某人的病情。運氣年以大寒節為界，西元年初到大寒前仍屬上一年。</div>`;
+            for (const [t, sub, list] of L) {
+                html += `<h3 class="sec">${esc(t)}<small>${esc(sub)}　${list.length} 條</small></h3>`;
+                html += list.length ? `<div class="cards">${list.map(e => cardHtml(e, null, [])).join('')}</div>` : '<p class="small muted">沒有對應的條目。</p>';
+            }
+            html += '<p class="small muted">六氣相勝、六氣之復、邪氣反勝的條目不由年份直接決定，可在「逐篇瀏覽」的「運氣」組看。</p></div>';
+            $('#yqout').innerHTML = html;
+        }
+
+        /* ───────── 逐篇瀏覽 ───────── */
+        function setupBR() {
+            const seen = [], yqCh = new Set(), cnt = {};
+            for (const e of IDX.entries) { const k = e.book + '|' + e.chapter; if (!(k in cnt)) { seen.push(k); cnt[k] = 0; } cnt[k]++; if (isYQ(e)) yqCh.add(k); }
+            const groups = { '素問': [], '靈樞': [], '整合': [], '運氣（王冰補入）': [] };
+            for (const k of seen) (groups[yqCh.has(k) ? '運氣（王冰補入）' : k.split('|')[0]] ||= []).push(k);
+            $('#tab-br').innerHTML = `<div class="card"><label class="small muted" for="chap">選擇篇章</label><br>
+                <select id="chap"><option value="">— 選擇篇章 —</option>${Object.entries(groups).filter(([, ks]) => ks.length).map(([g, ks]) => `<optgroup label="${esc(g)}">${ks.map(k => `<option value="${esc(k)}">${esc(k.split('|')[1])}（${cnt[k]}）</option>`).join('')}</optgroup>`).join('')}</select></div><div id="brout"></div>`;
+            $('#chap').addEventListener('change', () => {
+                const v = $('#chap').value; if (!v) { $('#brout').innerHTML = ''; return; }
+                const [b, c] = v.split('|');
+                const list = IDX.entries.filter(e => e.book === b && e.chapter === c), cap = 150;
+                $('#brout').innerHTML = `<div class="card"><h2>${esc(b)}・${esc(c)} <span class="small muted" style="font-weight:400">${list.length} 條，依規則檔順序</span></h2><div class="cards">${list.slice(0, cap).map(e => cardHtml(e, null, [])).join('')}</div>${list.length > cap ? `<p class="small muted">只顯示前 ${cap} 條。</p>` : ''}</div>`;
+            });
+        }
+
+        /* ───────── 程式自我檢查 ───────── */
+        function selfTest() {
+            let pass = 0; const fail = [];
+            for (const t of B.tests) {
+                const r = classify(new Set(t.s));
+                let ok = true;
+                if (t.e) for (const [ax, want] of Object.entries(t.e)) { const a = r.axes.find(x => x.a === ax); if (!a.items.length || a.items[0].to !== want) ok = false; }
+                if (t.flag && !r.flags.some(f => f.k === t.flag)) ok = false;
+                ok ? pass++ : fail.push(t.n);
+            }
+            return { pass, total: B.tests.length, fail };
+        }
+        globalThis.__selfTest = selfTest;
+
+        /* ───────── 載入 ───────── */
+        fetch('rules_index.json?v=20261130').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+            IDX = d; BYID = new Map(d.entries.map(e => [e.id, e]));
+            $('#count').textContent = d.count;
+            const em = (d.triggers || []).filter(t => t.layer === '現代急症');
+            $('#redFlags').innerHTML = em.length ? em.map(t => `<li><b>${esc(t.name)}</b>：${esc(t.terms.slice(0, 14).join('、'))}${t.terms.length > 14 ? '等' : ''}。${esc(t.msg)}</li>`).join('') : '<li>突然的劇烈胸痛、呼吸困難、意識改變、半邊肢體無力或口齒不清、大量出血、高燒不退：請立即就醫。</li>';
+            renderBJ(); setupQ(); setupYQ(); setupBR();
+            const st = selfTest();
+            $('#selftest').textContent = `病機歸類程式自我檢查：${st.pass}/${st.total} 通過（用十九條自己的條件組合檢查程式是否照經文歸類，不是準確率）。`;
+        }).catch(err => {
+            $('#tab-bj').innerHTML = `<p class="tagbad">規則庫載入失敗（${esc(err.message)}）。請重新整理頁面。</p>`;
+        });
+    })();
+    </script>
+</body>
+</html>
