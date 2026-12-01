@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T13:49:25+00:00",
+ "updated": "2026-12-01T05:50:20+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 515,
- "count": 135,
+ "scanned": 509,
+ "count": 132,
  "products": [
   {
    "id": "64354",
@@ -1030,10 +1030,6 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SSyprkQPS"
     },
     {
-     "name": "灰綠",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D5yprkVAH"
-    },
-    {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bJyp4kVPS"
     },
@@ -1098,25 +1094,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74432"
-  },
-  {
-   "id": "75324",
-   "name": "棉質寬版工裝長褲-男",
-   "price": 790,
-   "originPrice": 790,
-   "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
-   "origin": "中國",
-   "category": "下身類",
-   "subcategory": "寬褲",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910jXXZ_kNPH",
-   "colors": [
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BCH4nhCPH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/75324"
   },
   {
    "id": "75321",
@@ -2644,25 +2621,6 @@
    "url": "https://www.lativ.com.tw/product/73101"
   },
   {
-   "id": "73108",
-   "name": "超人力霸王口袋印花T恤-10-男",
-   "price": 199,
-   "originPrice": 299,
-   "material": "棉 100%",
-   "origin": "台灣",
-   "category": "聯名授權",
-   "subcategory": "超人力霸王",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910CexhOBOPS",
-   "colors": [
-    {
-     "name": "寶藍",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048PJxhyBOAH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/73108"
-  },
-  {
    "id": "74933",
    "name": "超人力霸王長袖印花T恤-02-男",
    "price": 350,
@@ -3025,29 +2983,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72336"
-  },
-  {
-   "id": "70167",
-   "name": "法蘭絨格紋襯衫-男",
-   "price": 399,
-   "originPrice": 499,
-   "material": "棉 100%",
-   "origin": "中國",
-   "category": "襯衫類",
-   "subcategory": "格紋襯衫",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910a5_N0IWAH",
-   "colors": [
-    {
-     "name": "藍色格",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048QnZLRjNYH"
-    },
-    {
-     "name": "黑灰格",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048z6ELRj0YH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/70167"
   },
   {
    "id": "74282",
