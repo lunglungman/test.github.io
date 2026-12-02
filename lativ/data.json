@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T05:50:20+00:00",
+ "updated": "2026-12-02T02:44:21+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 509,
- "count": 132,
+ "scanned": 506,
+ "count": 133,
  "products": [
   {
    "id": "64354",
@@ -1427,7 +1427,7 @@
   {
    "id": "72038",
    "name": "漫威系列純棉印花背心-男",
-   "price": 199,
+   "price": 249,
    "originPrice": 299,
    "material": "棉 100%",
    "origin": "中國",
@@ -2108,6 +2108,25 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72973"
+  },
+  {
+   "id": "72974",
+   "name": "粗紡寬版文字印花T恤-02-男",
+   "price": 299,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910_vU0xCdPS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483GENxDlAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72974"
   },
   {
    "id": "72409",
@@ -2833,10 +2852,6 @@
     {
      "name": "淺藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486RQlji_PH"
-    },
-    {
-     "name": "灰綠",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486FQl7EuAS"
     }
    ],
    "size": "M",
