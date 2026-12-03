@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T02:44:21+00:00",
+ "updated": "2026-12-03T02:27:06+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 506,
- "count": 133,
+ "scanned": 509,
+ "count": 132,
  "products": [
   {
    "id": "64354",
@@ -242,6 +242,10 @@
    "subcategory": "厚磅系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910QuNDee7PS",
    "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048J-s8T3uPS"
+    },
     {
      "name": "深綠",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483GW8T3uAH"
@@ -964,10 +968,6 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048tYs21L9PS"
     },
     {
-     "name": "黃棕",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048soW11L9PS"
-    },
-    {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ocC21f9AS"
     },
@@ -982,6 +982,25 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74114"
+  },
+  {
+   "id": "70193",
+   "name": "純棉寬版條紋長袖T恤-男",
+   "price": 399,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910KrOrc9hAH",
+   "colors": [
+    {
+     "name": "黑色條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048XrEjXn6ZH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70193"
   },
   {
    "id": "74270",
@@ -2110,25 +2129,6 @@
    "url": "https://www.lativ.com.tw/product/72973"
   },
   {
-   "id": "72974",
-   "name": "粗紡寬版文字印花T恤-02-男",
-   "price": 299,
-   "originPrice": 399,
-   "material": "棉 100%",
-   "origin": "中國",
-   "category": "聯名授權",
-   "subcategory": "創意設計",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910_vU0xCdPS",
-   "colors": [
-    {
-     "name": "白色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483GENxDlAS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/72974"
-  },
-  {
    "id": "72409",
    "name": "純棉網眼徽章polo衫-男",
    "price": 399,
@@ -2345,25 +2345,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/75145"
-  },
-  {
-   "id": "73245",
-   "name": "大人的圖鑑印花T恤-08-男",
-   "price": 168,
-   "originPrice": 299,
-   "material": "棉 100%",
-   "origin": "中國",
-   "category": "聯名授權",
-   "subcategory": "大人的圖鑑",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910lNd85sMAH",
-   "colors": [
-    {
-     "name": "白色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048qgl85WMPH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/73245"
   },
   {
    "id": "73249",
