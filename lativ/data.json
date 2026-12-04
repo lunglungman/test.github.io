@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T02:27:06+00:00",
+ "updated": "2026-12-04T04:24:27+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 509,
- "count": 132,
+ "scanned": 506,
+ "count": 134,
  "products": [
   {
    "id": "64354",
@@ -511,6 +511,29 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/73028"
+  },
+  {
+   "id": "76476",
+   "name": "無側縫圓領T恤(2入)-男",
+   "price": 279,
+   "originPrice": 279,
+   "material": "棉 100%",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "短袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910MMDPTrvAH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048E6sPtrvAH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-oCPTrvAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76476"
   },
   {
    "id": "72128",
@@ -1047,6 +1070,10 @@
     {
      "name": "咖啡",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SSyprkQPS"
+    },
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D5yprkVAH"
     },
     {
      "name": "藏青",
@@ -2979,6 +3006,25 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72336"
+  },
+  {
+   "id": "70167",
+   "name": "法蘭絨格紋襯衫-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "棉 100%",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "格紋襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910a5_N0IWAH",
+   "colors": [
+    {
+     "name": "藍色格",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048QnZLRjNYH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70167"
   },
   {
    "id": "74282",
