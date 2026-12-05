@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#b4532a">
-    <title>LATIV 純棉男裝</title>
+    <title>LATIV 棉質男裝</title>
     <style>
         :root {
             --bg: #f6f4f2; --surface: #fff; --surface-2: #efebe7; --border: #e0dad4;
@@ -94,7 +94,22 @@
         .swatches { display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
         .swatches img { width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--border); object-fit: cover; }
         .swatches span { font-size: .75rem; color: var(--muted); }
-        .mat { font-size: .75rem; color: var(--muted); }
+        .mat { font-size: .75rem; color: var(--muted); line-height: 1.4; }
+        /* 棉比例專區 */
+        .tiers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 16px; }
+        .tier {
+            text-align: left; border: 1.5px solid var(--border); background: var(--surface); border-radius: 12px;
+            padding: 10px 12px; cursor: pointer; display: flex; flex-direction: column; gap: 2px;
+        }
+        .tier b { font-size: 1rem; }
+        .tier span { font-size: .78rem; color: var(--muted); }
+        .tier.active { border-color: var(--accent); background: var(--accent-soft); }
+        .tier.active b { color: var(--accent); }
+        .cot {
+            position: absolute; top: 10px; right: 10px; padding: 2px 8px; border-radius: 6px; font-size: .78rem; font-weight: 700;
+            background: rgba(255,255,255,.92); color: #6b3a1c; box-shadow: 0 1px 4px rgba(0,0,0,.15);
+        }
+        .cot.pure { background: #6b3a1c; color: #fff; }
 
         .empty { text-align: center; padding: 60px 0; color: var(--muted); }
         footer { margin-top: 40px; text-align: center; font-size: .8rem; color: var(--muted); }
@@ -107,6 +122,7 @@
             .body { padding: 10px; }
             .name { font-size: .88rem; }
             .search { min-width: 100%; }
+            .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
     </style>
 </head>
@@ -115,20 +131,22 @@
         <a class="back" href="../" aria-label="回入口首頁" title="回入口首頁">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
         </a>
-        <b>LATIV 純棉男裝</b>
+        <b>LATIV 棉質男裝</b>
     </header>
     <main>
         <div class="head">
             <div>
-                <h1>100% 棉 · M 號有貨</h1>
+                <h1>棉質男裝 · M 號有貨</h1>
                 <p class="summary" id="summary">載入中…</p>
             </div>
         </div>
         <p class="stale" id="stale" hidden></p>
+        <div class="tiers" id="tiers" role="tablist" aria-label="棉比例專區"></div>
         <div class="toolbar">
             <input type="search" class="search" id="q" placeholder="搜尋商品名稱（例如：polo、T恤、襯衫）">
             <select class="select" id="sort" aria-label="排序">
-                <option value="default">依分類</option>
+                <option value="default">預設</option>
+                <option value="cotton">棉比例高到低</option>
                 <option value="price-asc">價格低到高</option>
                 <option value="price-desc">價格高到低</option>
                 <option value="discount">折扣最多</option>
@@ -139,14 +157,22 @@
         <div class="grid" id="grid"></div>
         <p class="empty" id="empty" hidden></p>
         <footer>
-            資料來自 lativ 官網，由 GitHub Actions 每 3 小時自動更新；價格與庫存以官網為準。
+            棉比例以「主布／表布」計算（不含羅紋、袋布、裡布等配件），不同顏色比例不同時取最低值。<br>資料來自 lativ 官網，由 GitHub Actions 每 3 小時自動更新；價格與庫存以官網為準。
         </footer>
     </main>
     <script>
     (() => {
         const $ = s => document.querySelector(s);
         const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-        let data = null, cat = 'all';
+        let data = null, cat = 'all', tier = 'pure';
+        const TIERS = [
+            ['pure', '純棉', '棉 100%'],
+            ['high', '棉≥80%', '棉 80–99%'],
+            ['blend', '棉≥50%', '棉 50–79%'],
+            ['all', '全部', '棉 50% 以上'],
+        ];
+        const tierOf = p => p.tier || 'pure';   // 舊資料沒有 tier 欄位時視為純棉
+        const inTier = p => tier === 'all' || tierOf(p) === tier;
 
         const load = (k, d) => { try { return localStorage.getItem(k) ?? d; } catch { return d; } };
         const save = (k, v) => { try { localStorage.setItem(k, v); } catch { } };
@@ -159,17 +185,33 @@
         const zhe = off => { const n = Math.round((1 - off) * 100); return n % 10 === 0 ? n / 10 : n; };
         const discount = p => p.originPrice && p.price && p.price < p.originPrice ? 1 - p.price / p.originPrice : 0;
 
+        // 卡片上的材質說明：非棉成分、依顏色而異
+        function matLine(p) {
+            const bits = [];
+            if (p.others) bits.push(`＋${esc(p.others)}`);
+            if (p.cottonMax != null && p.cottonMax > p.cotton) bits.push(`依顏色而異（棉 ${p.cotton}–${p.cottonMax}%）`);
+            return bits.length ? `<span class="mat" title="${esc(p.material || '')}">${bits.join('・')}</span>` : '';
+        }
+
+        function renderTiers() {
+            const n = id => id === 'all' ? data.products.length : data.products.filter(p => tierOf(p) === id).length;
+            $('#tiers').innerHTML = TIERS.map(([id, label, desc]) =>
+                `<button class="tier ${id === tier ? 'active' : ''}" role="tab" aria-selected="${id === tier}" data-tier="${id}">
+                    <b>${label}</b><span>${desc} · ${n(id)} 件</span></button>`).join('');
+        }
+
         function render() {
             const q = $('#q').value.trim().toLowerCase();
             const saleOnly = $('#saleOnly').checked;
             const sort = $('#sort').value;
-            let list = data.products.filter(p =>
+            let list = data.products.filter(p => inTier(p) &&
                 (cat === 'all' || p.category === cat) &&
                 (!saleOnly || discount(p) > 0) &&
                 (!q || `${p.name} ${p.subcategory}`.toLowerCase().includes(q)));
             if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
             if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
             if (sort === 'discount') list.sort((a, b) => discount(b) - discount(a));
+            if (sort === 'cotton') list.sort((a, b) => (b.cotton ?? 100) - (a.cotton ?? 100));
 
             $('#grid').innerHTML = list.map(p => {
                 const off = discount(p);
@@ -179,10 +221,12 @@
                     <div class="thumb">
                         <img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy">
                         ${off >= 0.05 ? `<span class="off">${zhe(off)} 折</span>` : ''}
+                        ${p.cotton != null ? `<span class="cot ${tierOf(p)}">棉 ${p.cotton}%</span>` : ''}
                     </div>
                     <div class="body">
                         <span class="cat">${esc(p.category)}${p.subcategory ? ' · ' + esc(p.subcategory) : ''}</span>
                         <span class="name">${esc(p.name)}</span>
+                        ${matLine(p)}
                         <div class="swatches" title="M 號有貨的顏色">
                             ${shown.map(c => `<img src="${esc(c.thumb)}" alt="${esc(c.name)}" title="${esc(c.name)}" loading="lazy">`).join('')}
                             ${p.colors.length > shown.length ? `<span>+${p.colors.length - shown.length}</span>` : ''}
@@ -199,8 +243,9 @@
 
         function renderChips() {
             const counts = {};
-            data.products.forEach(p => { counts[p.category] = (counts[p.category] || 0) + 1; });
-            const cats = [['all', '全部', data.products.length], ...Object.entries(counts).map(([k, n]) => [k, k, n])];
+            const pool = data.products.filter(inTier);
+            pool.forEach(p => { counts[p.category] = (counts[p.category] || 0) + 1; });
+            const cats = [['all', '全部', pool.length], ...Object.entries(counts).map(([k, n]) => [k, k, n])];
             if (!cats.some(c => c[0] === cat)) cat = 'all';
             $('#chips').innerHTML = cats.map(([k, label, n]) =>
                 `<button class="chip ${k === cat ? 'active' : ''}" data-cat="${esc(k)}">${esc(label)}<small>${n}</small></button>`).join('');
@@ -211,6 +256,15 @@
             if (!b) return;
             cat = b.dataset.cat;
             save('lativ.cat', cat);
+            renderChips();
+            render();
+        });
+        $('#tiers').addEventListener('click', e => {
+            const b = e.target.closest('.tier');
+            if (!b) return;
+            tier = b.dataset.tier;
+            save('lativ.tier', tier);
+            renderTiers();
             renderChips();
             render();
         });
@@ -230,6 +284,8 @@
                 return;
             }
             cat = load('lativ.cat', 'all');
+            tier = load('lativ.tier', 'pure');
+            if (!TIERS.some(t => t[0] === tier)) tier = 'pure';
             $('#sort').value = load('lativ.sort', 'default');
             $('#summary').innerHTML = `共 <b>${data.count}</b> 件（從 ${data.scanned} 件${esc(data.category)}中篩選）· 資料更新於 ${fmt(data.updated)}`;
             const hours = (Date.now() - new Date(data.updated)) / 36e5;
@@ -237,6 +293,7 @@
                 $('#stale').hidden = false;
                 $('#stale').textContent = `資料已經 ${Math.floor(hours)} 小時沒有更新，自動更新可能暫停了。`;
             }
+            renderTiers();
             renderChips();
             render();
         })();

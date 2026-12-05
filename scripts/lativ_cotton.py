@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""抓取 LATIV 男裝中材質為 100% 棉的商品，輸出到 lativ/data.json。
+"""抓取 LATIV 男裝中主布棉比例 ≥50% 的商品（分純棉／棉≥80%／棉≥50% 三區），輸出到 lativ/data.json。
 
 由 GitHub Actions 定時執行。商品材質會快取在 lativ/materials.json，
 已知材質的商品不會重複抓詳細頁，以減少對 LATIV 的請求。
@@ -71,37 +71,61 @@ FIBER_RE = re.compile(r"([^\d\s:：,，、;；/%()（）\n]+?)\s*(\d+(?:\.\d+)?)
 FIBER_RE_REV = re.compile(r"(\d+(?:\.\d+)?)\s*%\s*([^\d\s:：,，、;；/%()（）\n]+)")
 
 
-MAIN_LABELS = ("主布", "表布")      # 褲子只看這些部位
-MAIN_ONLY_CATEGORIES = {"下身類"}   # 這些分類忽略袋布、腰內貼等小配件布料
+# 主要布料的部位名稱；羅紋、袋布、裡布、填充物、配布等小部位不列入判斷
+MAIN_LABELS = {"主布", "表布", "表面", "正面", "背面", "主布表層", "主布裡層", "帶身"}
+
+# 棉比例專區（主布棉比例，取各顏色／部位中最低者）
+TIERS = [("pure", 100), ("high", 80), ("blend", 50)]   # 純棉、棉≥80%、棉≥50%
 
 
-def main_fabric(material):
-    """取出「主布：…」「表布：…」那幾行；沒有標示部位時回傳 None。"""
-    lines = [l.strip() for l in material.replace("：", ":").splitlines()]
-    picked = [l.split(":", 1)[1] for l in lines if ":" in l and l.split(":", 1)[0].strip() in MAIN_LABELS]
-    return "\n".join(picked) if picked else None
+def fibers(text):
+    """'棉 97%、彈性纖維 3%' → [('棉', 97.0), ('彈性纖維', 3.0)]"""
+    text = text.replace("％", "%")
+    pairs = [(f.strip(), float(p)) for f, p in FIBER_RE.findall(text)]
+    if not pairs:
+        pairs = [(f.strip(), float(p)) for p, f in FIBER_RE_REV.findall(text)]
+    return pairs
 
 
-def is_pure_cotton(material, main_only=False):
-    """材質中每個部位都是 100% 棉才算（例：「棉 100%」、「表布：棉100% 裡布：棉100%」）。
+def cotton_info(material):
+    """回傳主布的棉比例資訊；沒有可判讀的成分時回傳 None。
 
-    main_only=True 時只看主布／表布（例：「主布：棉 100%　袋布：聚酯纖維 65%、棉 35%」也算）。
+    {"cotton": 最低棉比例, "max": 最高棉比例, "fabric": 最低那組的成分文字, "others": 非棉纖維}
     """
     if not material:
-        return False
-    if main_only:
-        material = main_fabric(material) or material
-    text = material.replace("％", "%")
-    parts = FIBER_RE.findall(text)
-    if not parts:
-        parts = [(f, p) for p, f in FIBER_RE_REV.findall(text)]
-    if not parts:
-        return False
-    for fiber, pct in parts:
-        fiber = re.sub(r"^.*[：:]", "", fiber).strip()
-        if "棉" not in fiber or float(pct) != 100:
-            return False
-    return True
+        return None
+    labelled, unlabelled = [], []
+    for line in material.replace("：", ":").splitlines():
+        line = line.strip()
+        if not line or line.startswith("【") or "%" not in line.replace("％", "%"):
+            continue                       # 顏色標題（【白色】）、套裝標題（上衣／褲子）等
+        if ":" in line:
+            label, body = line.split(":", 1)
+            if label.strip() in MAIN_LABELS:
+                labelled.append(body.strip())
+        else:
+            unlabelled.append(line)
+    mains = labelled or unlabelled
+    results = []
+    for body in mains:
+        pairs = fibers(body)
+        if not pairs:
+            continue
+        cotton = sum(p for f, p in pairs if "棉" in f)
+        others = "、".join(f"{f} {p:g}%" for f, p in pairs if "棉" not in f)
+        results.append((cotton, body, others))
+    if not results:
+        return None
+    low = min(results, key=lambda r: r[0])
+    return {"cotton": round(low[0], 1), "max": round(max(r[0] for r in results), 1),
+            "fabric": low[1], "others": low[2]}
+
+
+def tier_of(cotton):
+    for name, threshold in TIERS:
+        if cotton >= threshold:
+            return name
+    return None
 
 
 def load_json(path, default):
@@ -148,8 +172,9 @@ def main():
     products = []
     for pid, entry in found.items():
         info = cache.get(pid)
-        main_only = bool(entry["trail"]) and entry["trail"][0] in MAIN_ONLY_CATEGORIES
-        if not info or not is_pure_cotton(info["material"], main_only):
+        ci = cotton_info(info["material"]) if info else None
+        tier = tier_of(ci["cotton"]) if ci else None
+        if not tier:
             continue
         item, trail = entry["item"], entry["trail"]
         meta = item["meta"]
@@ -166,6 +191,11 @@ def main():
             "price": int(price) if str(price).isdigit() else None,
             "originPrice": int(meta["originPrice"]) if str(meta.get("originPrice", "")).isdigit() else None,
             "material": info["material"],
+            "cotton": ci["cotton"],                 # 主布棉比例（取最低）
+            "cottonMax": ci["max"],                 # 與 cotton 不同時代表依顏色／部位而異
+            "fabric": ci["fabric"],
+            "others": ci["others"],
+            "tier": tier,                           # pure / high / blend
             "origin": info["origin"],
             "category": trail[0] if trail else "",
             "subcategory": trail[1] if len(trail) > 1 else "",
@@ -176,13 +206,15 @@ def main():
             "url": f"{BASE}product/{pid}",
         })
 
-    products.sort(key=lambda p: (p["category"], p["subcategory"], p["name"]))
+    products.sort(key=lambda p: (-p["cotton"], p["category"], p["subcategory"], p["name"]))
     data = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "category": big.get("name", BIG),
         "size": SIZE,
         "scanned": len(found),
         "count": len(products),
+        "tierCounts": {name: sum(1 for p in products if p["tier"] == name) for name, _ in TIERS},
+        "tiers": [{"id": name, "min": t} for name, t in TIERS],
         "products": products,
     }
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -190,7 +222,7 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=1)
     with open(CACHE_FILE, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False, indent=0, sort_keys=True)
-    print(f"100% 棉且 {SIZE} 號有貨：{len(products)} / {len(found)}")
+    print(f"棉≥50% 且 {SIZE} 號有貨：{len(products)} / {len(found)}", {n: sum(1 for p in products if p["tier"] == n) for n, _ in TIERS})
 
 
 if __name__ == "__main__":
