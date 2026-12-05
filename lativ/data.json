@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T22:32:22+00:00",
+ "updated": "2026-12-05T07:54:35+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 504,
+ "scanned": 502,
  "count": 134,
  "products": [
   {
@@ -199,10 +199,6 @@
    "subcategory": "厚磅系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910lPEn9z3AS",
    "colors": [
-    {
-     "name": "白色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485Cq5yPlAH"
-    },
     {
      "name": "卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_mqXOPlAH"
@@ -422,10 +418,6 @@
     {
      "name": "灰粉條",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048S77gi9aYH"
-    },
-    {
-     "name": "灰藍條",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048npvgEkRZH"
     }
    ],
    "size": "M",
