@@ -1,9 +1,28 @@
 {
- "updated": "2026-12-05T07:54:35+00:00",
+ "updated": "2026-12-05T12:48:22+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 502,
- "count": 134,
+ "scanned": 503,
+ "count": 278,
+ "tierCounts": {
+  "pure": 143,
+  "high": 51,
+  "blend": 84
+ },
+ "tiers": [
+  {
+   "id": "pure",
+   "min": 100
+  },
+  {
+   "id": "high",
+   "min": 80
+  },
+  {
+   "id": "blend",
+   "min": 50
+  }
+ ],
  "products": [
   {
    "id": "64354",
@@ -11,6 +30,11 @@
    "price": 233,
    "originPrice": 350,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "polo系列",
@@ -46,6 +70,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "polo系列",
@@ -97,6 +126,11 @@
    "price": 350,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "polo系列",
@@ -136,6 +170,11 @@
    "price": 233,
    "originPrice": 350,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "polo系列",
@@ -150,11 +189,100 @@
    "url": "https://www.lativ.com.tw/product/64355"
   },
   {
+   "id": "70618",
+   "name": "毛圈家居套裝-男",
+   "price": 750,
+   "originPrice": 790,
+   "material": "上衣\n主布：棉 100%\n羅紋：棉 82%、聚酯纖維 18%\n褲子\n主布：棉 100%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "厚棉系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009105hGgbyGAH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048UD5wd3IZS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70618"
+  },
+  {
+   "id": "74231",
+   "name": "毛圈家居套裝-男",
+   "price": 750,
+   "originPrice": 790,
+   "material": "上衣\n主布：棉 100%\n羅紋：棉 82%、聚酯纖維 18%\n褲子\n主布：棉 100%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "厚棉系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910z4XmNp3PH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048w7rmNp3PS"
+    },
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484Z5mNogAS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048z6580o3PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048kHL80pgPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74231"
+  },
+  {
+   "id": "73397",
+   "name": "粗紡半開襟五分袖寬版上衣-男",
+   "price": 299,
+   "originPrice": 399,
+   "material": "主布：棉 100%\n羅紋：棉 95%、聚酯纖維 5%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "厚磅系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910QcUOYUgPS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uvhFf2ZAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/73397"
+  },
+  {
    "id": "72971",
    "name": "粗紡圓領T恤-男",
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "厚磅系列",
@@ -194,6 +322,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "厚磅系列",
@@ -233,6 +366,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "厚磅系列",
@@ -256,6 +394,11 @@
    "price": 249,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "厚磅系列",
@@ -279,6 +422,11 @@
    "price": 250,
    "originPrice": 350,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "厚磅系列",
@@ -306,6 +454,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "厚磅系列",
@@ -345,6 +498,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "條紋系列",
@@ -368,6 +526,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "條紋系列",
@@ -387,6 +550,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "條紋系列",
@@ -410,6 +578,11 @@
    "price": 199,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "條紋系列",
@@ -418,6 +591,10 @@
     {
      "name": "灰粉條",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048S77gi9aYH"
+    },
+    {
+     "name": "灰藍條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048npvgEkRZH"
     }
    ],
    "size": "M",
@@ -429,6 +606,11 @@
    "price": 399,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "條紋系列",
@@ -460,6 +642,11 @@
    "price": 220,
    "originPrice": 279,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "短袖上衣",
@@ -483,6 +670,11 @@
    "price": 220,
    "originPrice": 279,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "短袖上衣",
@@ -506,6 +698,11 @@
    "price": 220,
    "originPrice": 279,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "短袖上衣",
@@ -529,6 +726,11 @@
    "price": 249,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "短袖上衣",
@@ -548,6 +750,11 @@
    "price": 179,
    "originPrice": 199,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "短袖上衣",
@@ -615,6 +822,11 @@
    "price": 179,
    "originPrice": 199,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "短袖上衣",
@@ -685,11 +897,60 @@
    "url": "https://www.lativ.com.tw/product/72035"
   },
   {
+   "id": "74295",
+   "name": "磨毛柔棉寬版五分袖T恤-男",
+   "price": 249,
+   "originPrice": 299,
+   "material": "主布：棉 100%\n羅紋：棉 68%、聚酯纖維 32%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "磨毛系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910QVVDNeqAS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485u3jJHCAS"
+    },
+    {
+     "name": "灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048I-gjJSCAS"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048iH07eHDAH"
+    },
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048UPNjeHDPS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rgNjJHDPH"
+    },
+    {
+     "name": "碳黑",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489j07eSCPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74295"
+  },
+  {
    "id": "73030",
    "name": "無側縫圓領背心(2入)-男",
    "price": 198,
    "originPrice": 249,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "背心",
@@ -713,6 +974,11 @@
    "price": 198,
    "originPrice": 249,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "背心",
@@ -736,6 +1002,11 @@
    "price": 149,
    "originPrice": 199,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "背心",
@@ -767,6 +1038,11 @@
    "price": 179,
    "originPrice": 199,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "背心",
@@ -786,6 +1062,11 @@
    "price": 199,
    "originPrice": 249,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -809,6 +1090,11 @@
    "price": 199,
    "originPrice": 249,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -827,11 +1113,164 @@
    "url": "https://www.lativ.com.tw/product/74112"
   },
   {
+   "id": "74297",
+   "name": "磨毛柔棉V領長袖T恤-男",
+   "price": 290,
+   "originPrice": 299,
+   "material": "主布：棉 100%\n羅紋：棉 64%、聚酯纖維 36%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910lPeQIHCAH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YtGQIHCAH"
+    },
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048LOeQqHDAS"
+    },
+    {
+     "name": "紅棕",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BsJQqSDAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HTJQIHCAH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048H2tVqHCPH"
+    },
+    {
+     "name": "碳黑",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AztQqSDAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74297"
+  },
+  {
+   "id": "74296",
+   "name": "磨毛柔棉圓領長袖T恤-男",
+   "price": 290,
+   "originPrice": 299,
+   "material": "主布：棉 100%\n羅紋：棉 64%、聚酯纖維 36%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009109dtevh0PH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048gcQQqSCPSS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ffVQIHDAS"
+    },
+    {
+     "name": "淺卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048x3VQqSCPS"
+    },
+    {
+     "name": "淺灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800488RwVIHDAH"
+    },
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486nwQIHCPH"
+    },
+    {
+     "name": "紅棕",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048F6wQISDAS"
+    },
+    {
+     "name": "橄欖綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048qH3QqHDPS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048WEgQqHCAS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048K-gQIHCAH"
+    },
+    {
+     "name": "碳黑",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048OG3VISDAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74296"
+  },
+  {
+   "id": "74298",
+   "name": "磨毛柔棉立領長袖T恤-男",
+   "price": 299,
+   "originPrice": 350,
+   "material": "主布：棉 100%\n配布：棉 97%、彈性纖維 3%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910lBKLLODAS",
+   "colors": [
+    {
+     "name": "麻花米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048B9QLfyDPH"
+    },
+    {
+     "name": "深灰紫",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HqVLfyCPS"
+    },
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048fXKLLODPH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048DWwfLODPS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048vTKfLyCPH"
+    },
+    {
+     "name": "碳黑",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dOgffODPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74298"
+  },
+  {
    "id": "74299",
    "name": "磨毛柔棉高領長袖T恤-男",
    "price": 330,
    "originPrice": 350,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -863,6 +1302,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -898,6 +1342,11 @@
    "price": 290,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -949,6 +1398,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "主布：棉 100%\n配布：棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -976,6 +1430,11 @@
    "price": 290,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -1023,6 +1482,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -1050,6 +1514,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -1085,6 +1554,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -1112,6 +1586,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "上衣類",
    "subcategory": "長袖上衣",
@@ -1139,6 +1618,11 @@
    "price": 790,
    "originPrice": 790,
    "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "下身類",
    "subcategory": "寬褲",
@@ -1158,6 +1642,11 @@
    "price": 750,
    "originPrice": 790,
    "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "下身類",
    "subcategory": "牛仔褲",
@@ -1185,6 +1674,11 @@
    "price": 330,
    "originPrice": 450,
    "material": "主布：棉 100%\n腰內貼：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "下身類",
    "subcategory": "短褲",
@@ -1204,6 +1698,11 @@
    "price": 350,
    "originPrice": 450,
    "material": "主布：棉 100%\n腰內貼：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "下身類",
    "subcategory": "短褲",
@@ -1259,6 +1758,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "主布：棉 100%\n羅紋：棉 95%、彈性纖維 5%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "下身類",
    "subcategory": "短褲",
@@ -1298,6 +1802,11 @@
    "price": 149,
    "originPrice": 149,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "內衣類",
    "subcategory": "內褲系列",
@@ -1317,6 +1826,11 @@
    "price": 149,
    "originPrice": 199,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "內衣類",
    "subcategory": "內褲系列",
@@ -1356,6 +1870,11 @@
    "price": 133,
    "originPrice": 149,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "內衣類",
    "subcategory": "內褲系列",
@@ -1383,6 +1902,11 @@
    "price": 149,
    "originPrice": 199,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "內衣類",
    "subcategory": "內褲系列",
@@ -1414,6 +1938,11 @@
    "price": 133,
    "originPrice": 149,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "內衣類",
    "subcategory": "內褲系列",
@@ -1444,11 +1973,40 @@
    "url": "https://www.lativ.com.tw/product/72396"
   },
   {
+   "id": "72433",
+   "name": "牛仔寬版外套-男",
+   "price": 690,
+   "originPrice": 890,
+   "material": "表布：棉 100%\n口袋裡布：聚酯纖維 65%、棉 35%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910BWgX9U3AH",
+   "colors": [
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048t6Lbu5RAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72433"
+  },
+  {
    "id": "74931",
    "name": "LINE FRIENDS拉克蘭七分袖印花T恤-02-男",
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "LINE FRIENDS",
@@ -1468,6 +2026,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "LINE FRIENDS",
@@ -1487,6 +2050,11 @@
    "price": 249,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "MARVEL",
@@ -1514,6 +2082,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "MARVEL",
@@ -1533,6 +2106,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "MARVEL",
@@ -1552,6 +2130,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "MARVEL",
@@ -1571,6 +2154,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "MARVEL",
@@ -1590,6 +2178,11 @@
    "price": 199,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "越南",
    "category": "聯名授權",
    "subcategory": "S.W.SMILEY",
@@ -1613,6 +2206,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "STAR WARS",
@@ -1632,6 +2230,11 @@
    "price": 350,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "STAR WARS",
@@ -1651,6 +2254,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "STAR WARS",
@@ -1670,6 +2278,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "STAR WARS",
@@ -1689,6 +2302,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "STAR WARS",
@@ -1708,6 +2326,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "STAR WARS",
@@ -1727,6 +2350,11 @@
    "price": 199,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠Z",
@@ -1746,6 +2374,11 @@
    "price": 350,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠Z",
@@ -1765,6 +2398,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠Z",
@@ -1784,6 +2422,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠Z",
@@ -1803,6 +2446,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠Z",
@@ -1822,6 +2470,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠Z",
@@ -1841,6 +2494,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠Z",
@@ -1860,6 +2518,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠大魔",
@@ -1879,6 +2542,11 @@
    "price": 350,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "七龍珠大魔",
@@ -1898,6 +2566,11 @@
    "price": 390,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "侏羅紀世界",
@@ -1917,6 +2590,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "侏羅紀世界",
@@ -1936,6 +2614,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "侏羅紀世界",
@@ -1955,6 +2638,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "侏羅紀世界",
@@ -1974,6 +2662,11 @@
    "price": 199,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -1993,6 +2686,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2012,6 +2710,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2031,6 +2734,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2050,6 +2758,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2064,11 +2777,40 @@
    "url": "https://www.lativ.com.tw/product/75107"
   },
   {
+   "id": "75453",
+   "name": "幽浮厚磅連帽印花T恤-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 100%\n羅紋：棉 70%、聚酯纖維 30%\n帽裡：棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009102wfP1vsAS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048NdLP1vWAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75453"
+  },
+  {
    "id": "75116",
    "name": "文字寬版長袖印花T恤-03-男",
    "price": 390,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2088,6 +2830,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2107,6 +2854,11 @@
    "price": 390,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2126,6 +2878,11 @@
    "price": 199,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "越南",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2149,6 +2906,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2172,6 +2934,11 @@
    "price": 399,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2206,11 +2973,40 @@
    "url": "https://www.lativ.com.tw/product/72409"
   },
   {
+   "id": "75454",
+   "name": "荒野行旅厚磅連帽印花T恤-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 100%\n羅紋：棉 70%、聚酯纖維 30%\n帽裡：棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910J1-P2vsAS",
+   "colors": [
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D7oP1bsAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75454"
+  },
+  {
    "id": "75108",
    "name": "貓咪拳擊長袖印花T恤-男",
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2230,6 +3026,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "創意設計",
@@ -2249,6 +3050,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "可口可樂",
@@ -2268,6 +3074,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "可口可樂",
@@ -2295,6 +3106,11 @@
    "price": 390,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "史努比",
@@ -2314,6 +3130,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "史努比",
@@ -2333,6 +3154,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "史努比",
@@ -2352,6 +3178,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "史努比",
@@ -2371,6 +3202,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "史努比",
@@ -2390,6 +3226,11 @@
    "price": 249,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "大人的圖鑑",
@@ -2409,6 +3250,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "大人的圖鑑",
@@ -2428,6 +3274,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "大人的圖鑑",
@@ -2447,6 +3298,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "大人的圖鑑",
@@ -2466,6 +3322,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "航海王",
@@ -2485,6 +3346,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "航海王",
@@ -2504,6 +3370,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "航海王",
@@ -2523,6 +3394,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "航海王",
@@ -2542,6 +3418,11 @@
    "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "航海王",
@@ -2561,6 +3442,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "蠟筆小新",
@@ -2580,6 +3466,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "蠟筆小新",
@@ -2599,6 +3490,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "蠟筆小新",
@@ -2618,6 +3514,11 @@
    "price": 199,
    "originPrice": 299,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "越南",
    "category": "聯名授權",
    "subcategory": "超人力霸王",
@@ -2645,6 +3546,11 @@
    "price": 249,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "超人力霸王",
@@ -2664,6 +3570,11 @@
    "price": 350,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "超人力霸王",
@@ -2683,6 +3594,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "超人力霸王",
@@ -2702,6 +3618,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "超人力霸王",
@@ -2721,6 +3642,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "超人力霸王",
@@ -2740,6 +3666,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "聯名授權",
    "subcategory": "迪士尼",
@@ -2759,6 +3690,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "迪士尼",
@@ -2778,6 +3714,11 @@
    "price": 350,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "台灣",
    "category": "聯名授權",
    "subcategory": "迪士尼",
@@ -2797,6 +3738,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "休閒襯衫",
@@ -2828,6 +3774,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "休閒襯衫",
@@ -2855,6 +3806,11 @@
    "price": 399,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "休閒襯衫",
@@ -2882,6 +3838,11 @@
    "price": 590,
    "originPrice": 690,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "休閒襯衫",
@@ -2909,6 +3870,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "休閒襯衫",
@@ -2928,6 +3894,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "休閒襯衫",
@@ -2959,6 +3930,11 @@
    "price": 650,
    "originPrice": 690,
    "material": "主布：棉 100%\n袋布：棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "休閒襯衫",
@@ -2982,6 +3958,11 @@
    "price": 590,
    "originPrice": 690,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "商務襯衫",
@@ -3005,6 +3986,11 @@
    "price": 350,
    "originPrice": 450,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "格紋襯衫",
@@ -3024,6 +4010,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "格紋襯衫",
@@ -3071,6 +4062,11 @@
    "price": 750,
    "originPrice": 790,
    "material": "主布：棉 100%\n帽子：棉 100%\n帽裡：棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "法蘭絨襯衫",
@@ -3094,6 +4090,11 @@
    "price": 590,
    "originPrice": 650,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛仔襯衫",
@@ -3117,6 +4118,11 @@
    "price": 490,
    "originPrice": 590,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛仔襯衫",
@@ -3140,6 +4146,11 @@
    "price": 490,
    "originPrice": 590,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛仔襯衫",
@@ -3167,6 +4178,11 @@
    "price": 490,
    "originPrice": 590,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛仔襯衫",
@@ -3189,30 +4205,16 @@
    "url": "https://www.lativ.com.tw/product/72623"
   },
   {
-   "id": "70197",
-   "name": "牛津修身長袖襯衫-男",
-   "price": 450,
-   "originPrice": 499,
-   "material": "棉 100%",
-   "origin": "中國",
-   "category": "襯衫類",
-   "subcategory": "牛津襯衫",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910DMUxMO7YS",
-   "colors": [
-    {
-     "name": "白色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048m3sM9jQYS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/70197"
-  },
-  {
    "id": "74346",
    "name": "牛津修身長袖襯衫-男",
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛津襯衫",
@@ -3244,6 +4246,11 @@
    "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛津襯衫",
@@ -3283,6 +4290,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛津襯衫",
@@ -3306,6 +4318,11 @@
    "price": 450,
    "originPrice": 499,
    "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
    "origin": "中國",
    "category": "襯衫類",
    "subcategory": "牛津襯衫",
@@ -3338,6 +4355,4158 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74345"
+  },
+  {
+   "id": "72110",
+   "name": "棉質輕便九分褲-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "九分褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009109jQBbhaAS",
+   "colors": [
+    {
+     "name": "淺卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xmY-X1OPH"
+    },
+    {
+     "name": "橄欖綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048z2A-51yAS"
+    },
+    {
+     "name": "淺灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048eWPh51OAH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Fyi-X1yAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72110"
+  },
+  {
+   "id": "74333",
+   "name": "棉質鬆緊九分牛仔褲-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "九分褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910LRTfGaQPH",
+   "colors": [
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xBtfGaQAH"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004879tf6RVPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74333"
+  },
+  {
+   "id": "72903",
+   "name": "軟牛仔九分褲-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 98%、彈性纖維 (萊卡®) 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 (萊卡®) 2%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "九分褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009108hrd3c1AH",
+   "colors": [
+    {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800480yrd3c1PS"
+    },
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048zprd3B2PH"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048vMXlgB2PH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72903"
+  },
+  {
+   "id": "68673",
+   "name": "棉質工裝束口褲-男",
+   "price": 690,
+   "originPrice": 790,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009109i0DA43ZH",
+   "colors": [
+    {
+     "name": "米卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048WUCpdvdZS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/68673"
+  },
+  {
+   "id": "72106",
+   "name": "棉質工裝束口褲-男",
+   "price": 750,
+   "originPrice": 790,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009101jrimGuPH",
+   "colors": [
+    {
+     "name": "淺灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048A7Yzsm2AS"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048voPzWm1PS"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BGPzsm2AS"
+    },
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483BiUs81AH"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pAizWm1PH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-oizWm1PH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72106"
+  },
+  {
+   "id": "72105",
+   "name": "棉質束口褲-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910K_ErQd1AH",
+   "colors": [
+    {
+     "name": "淺灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_CA4Ql2AS"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-qA4Ql2PS"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483firVl1PH"
+    },
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hKErVd2PH"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Xji4Ql1AH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800482dzrVl2AS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72105"
+  },
+  {
+   "id": "72113",
+   "name": "棉質工裝七分褲-男",
+   "price": 550,
+   "originPrice": 690,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "工裝褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ckKAew_AH",
+   "colors": [
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HYKAJK_PH"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048WhwAewuAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048X23PewuAS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048n53AJw_PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72113"
+  },
+  {
+   "id": "72112",
+   "name": "鬆緊工裝短褲-男",
+   "price": 399,
+   "originPrice": 450,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "工裝褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910hhzZGKuPH",
+   "colors": [
+    {
+     "name": "淺灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048GBzYGwuPH"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048JZUZGwuPH"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_-UYGwuAH"
+    },
+    {
+     "name": "灰色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048MyrYGKuPH"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048isrZ6K_AH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048KIrZ6wuPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72112"
+  },
+  {
+   "id": "72115",
+   "name": "輕型棉質工裝束口褲-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 2%",
+   "others": "彈性纖維 2%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "束口褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910UeFOK1YAH",
+   "colors": [
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004815gKQ82PS"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048yV3wQm2AS"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487I3wQ82PS"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048DF0KV82AS"
+    },
+    {
+     "name": "鐵灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048r00KQm2AS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048LbNwQ82AS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72115"
+  },
+  {
+   "id": "72197",
+   "name": "牛仔短褲-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "主布：棉 98%、彈性纖維 (萊卡®) 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 98.0,
+   "cottonMax": 98.0,
+   "fabric": "棉 98%、彈性纖維 (萊卡®) 2%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "牛仔褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910iQf0QZPPS",
+   "colors": [
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-IvB78dPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72197"
+  },
+  {
+   "id": "75247",
+   "name": "Skinny Fit多色窄管牛仔褲-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 97%、彈性纖維 3%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 97.0,
+   "cottonMax": 97.0,
+   "fabric": "棉 97%、彈性纖維 3%",
+   "others": "彈性纖維 3%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910H6s5kzgPH",
+   "colors": [
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048TWs5kU3AS"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048IaCX9UgAH"
+    },
+    {
+     "name": "深咖",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_oD59UgPH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-3C59UgAH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048mSQXkUgPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75247"
+  },
+  {
+   "id": "72195",
+   "name": "Skinny Fit多色窄管牛仔褲-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 97%、彈性纖維 3%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 97.0,
+   "cottonMax": 97.0,
+   "fabric": "棉 97%、彈性纖維 3%",
+   "others": "彈性纖維 3%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910xAhqmEuAS",
+   "colors": [
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Fq-q8EuPS"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048N1kq8E_PH"
+    },
+    {
+     "name": "灰色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486U9qmi_PH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72195"
+  },
+  {
+   "id": "74310",
+   "name": "法蘭絨格紋長褲-男",
+   "price": 450,
+   "originPrice": 499,
+   "material": "棉 97%、彈性纖維 3%",
+   "cotton": 97.0,
+   "cottonMax": 97.0,
+   "fabric": "棉 97%、彈性纖維 3%",
+   "others": "彈性纖維 3%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Hu8QIFVAH",
+   "colors": [
+    {
+     "name": "灰底米格",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048fhIQqFQPS"
+    },
+    {
+     "name": "黑底灰格",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800481eIVqFQPH"
+    },
+    {
+     "name": "暗桔藍格",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800482xmVqnVAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74310"
+  },
+  {
+   "id": "74320",
+   "name": "法蘭絨長褲-男",
+   "price": 450,
+   "originPrice": 499,
+   "material": "棉 97%、彈性纖維 3%",
+   "cotton": 97.0,
+   "cottonMax": 97.0,
+   "fabric": "棉 97%、彈性纖維 3%",
+   "others": "彈性纖維 3%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910TdbQInQPS",
+   "colors": [
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487HvQIFVAS"
+    },
+    {
+     "name": "灰色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sFbVInQPH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483wvVqnQAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74320"
+  },
+  {
+   "id": "72075",
+   "name": "商務彈性條紋短袖襯衫-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "條紋系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009108UR4Ql2PH",
+   "colors": [
+    {
+     "name": "深藍白條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800482ya4Vd1AH"
+    },
+    {
+     "name": "藍白條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pUR4Qd1AS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72075"
+  },
+  {
+   "id": "74381",
+   "name": "商務彈性條紋長袖襯衫-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "條紋系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910LBhR-qNPS",
+   "colors": [
+    {
+     "name": "藍色條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048nEf-fDKPH"
+    },
+    {
+     "name": "藏青條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D3f-LDwAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74381"
+  },
+  {
+   "id": "75397",
+   "name": "輕磨毛華夫格圓領九分袖上衣-男",
+   "price": 390,
+   "originPrice": 399,
+   "material": "棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ElfbB4NPS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486GXbB4NAH"
+    },
+    {
+     "name": "深咖",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800488SfbcrNPS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048EpLbcrNPH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048vKfvBr0PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75397"
+  },
+  {
+   "id": "74467",
+   "name": "棉質彈性拉克蘭袖家居套裝-男",
+   "price": 750,
+   "originPrice": 790,
+   "material": "上衣\n棉 96%、彈性纖維 4%\n褲子\n棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "家居服",
+   "subcategory": "家居套裝",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910s7zfIgVPH",
+   "colors": [
+    {
+     "name": "深灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SKULqgQAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048IZrLIgVAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74467"
+  },
+  {
+   "id": "74468",
+   "name": "史努比系列棉質彈性家居套裝-男",
+   "price": 850,
+   "originPrice": 890,
+   "material": "上衣\n棉 96%、彈性纖維 4%\n褲子\n棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "史努比",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910g8y2YUgPS",
+   "colors": [
+    {
+     "name": "咖啡",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_4O2Yz3PH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048fsO2ZUgAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74468"
+  },
+  {
+   "id": "74380",
+   "name": "商務彈性修身長袖襯衫-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "商務襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910tbNAOk0AH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048zBwF1uVAS"
+    },
+    {
+     "name": "淺灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048aQKn1uVAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74380"
+  },
+  {
+   "id": "72074",
+   "name": "商務彈性短袖襯衫-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "商務襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910TzquGw_AS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048seT_GK_PH"
+    },
+    {
+     "name": "淺灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048oxI_Gw_PH"
+    },
+    {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BUqu6KuPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72074"
+  },
+  {
+   "id": "72447",
+   "name": "彈力圓領T恤-男",
+   "price": 199,
+   "originPrice": 249,
+   "material": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "短袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Mc0te02PH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048MP3TeN2PH"
+    },
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489K3Te01AH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Qv3tJ02PH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72447"
+  },
+  {
+   "id": "72390",
+   "name": "棉彈三角褲-男",
+   "price": 99,
+   "originPrice": 149,
+   "material": "【藏青、深麻灰、黑色】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%\n【麻灰、麻花藍】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "內衣類",
+   "subcategory": "內褲系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910fvGtCAlAS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BK6TDAlPH"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048v86TCPlAS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048moeTDAdPH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Q6etCPdPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72390"
+  },
+  {
+   "id": "72389",
+   "name": "棉質三角褲-男",
+   "price": 119,
+   "originPrice": 149,
+   "material": "【藏青、黑色】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%\n【麻灰、麻花藍、深麻灰】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "內衣類",
+   "subcategory": "內褲系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910WO3tCAlPH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489JKtCAlPH"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xO3TCPlAS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q93TCAlAH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048aIgtDPdPH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048auNTDAdAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72389"
+  },
+  {
+   "id": "72393",
+   "name": "棉質中腰平口內褲(2入)-男",
+   "price": 220,
+   "originPrice": 249,
+   "material": "【麻灰、麻花藍、深麻灰】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%\n【藏青、黑色】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "內衣類",
+   "subcategory": "內褲系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910mrOqCPlAH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pexqDPlAS"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487yyICAdAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sryIDPlPS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ebOqDPdPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048yA2qDPdPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72393"
+  },
+  {
+   "id": "72394",
+   "name": "棉質中腰平口內褲-男",
+   "price": 119,
+   "originPrice": 149,
+   "material": "【麻灰、麻花藍、深麻灰】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%\n【藏青、黑色】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "內衣類",
+   "subcategory": "內褲系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910kTuICAlAH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048OtuICAdAH"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048j5dIDAlPS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048PwlICPdPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800480daICPlAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72394"
+  },
+  {
+   "id": "72395",
+   "name": "棉質中腰條紋平口內褲-男",
+   "price": 119,
+   "originPrice": 149,
+   "material": "【礦藍條、黑灰條】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%\n【灰色條】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "內衣類",
+   "subcategory": "內褲系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ntY1QPlPH",
+   "colors": [
+    {
+     "name": "灰色條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HWZ1VAlPS"
+    },
+    {
+     "name": "黑灰條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jLA2VPdPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72395"
+  },
+  {
+   "id": "72391",
+   "name": "棉質低腰平口內褲-男",
+   "price": 119,
+   "originPrice": 149,
+   "material": "【藏青、深麻灰、黑色】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%\n【麻灰、麻花藍】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "內衣類",
+   "subcategory": "內褲系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910yeITDPdPH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-oqTCPdPS"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048INqTCPlPH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048R78TCAdAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72391"
+  },
+  {
+   "id": "72392",
+   "name": "棉質低腰條紋平口內褲-男",
+   "price": 119,
+   "originPrice": 149,
+   "material": "【藍色條、黑灰條】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%\n【灰綠條】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%",
+   "cotton": 95.0,
+   "cottonMax": 95.0,
+   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
+   "others": "",
+   "tier": "high",
+   "origin": "中國",
+   "category": "內衣類",
+   "subcategory": "內褲系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009107WcIDPdAH",
+   "colors": [
+    {
+     "name": "灰綠條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489icIDPlAS"
+    },
+    {
+     "name": "藍色條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489kcqDPlAH"
+    },
+    {
+     "name": "黑灰條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sdSICPlPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72392"
+  },
+  {
+   "id": "70614",
+   "name": "毛圈束口長褲-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 90%、聚酯纖維 10%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 90.0,
+   "cottonMax": 90.0,
+   "fabric": "棉 90%、聚酯纖維 10%",
+   "others": "聚酯纖維 10%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910wilGqT6YS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BqeUNlNZH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70614"
+  },
+  {
+   "id": "74227",
+   "name": "毛圈束口長褲-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 90%、聚酯纖維 10%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 90.0,
+   "cottonMax": 90.0,
+   "fabric": "棉 90%、聚酯纖維 10%",
+   "others": "聚酯纖維 10%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910TGwLx0VPS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sCKfxNQAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048n2gLMNVAS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485L3fM0VPH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048mC3LM0VAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74227"
+  },
+  {
+   "id": "70616",
+   "name": "毛圈休閒束口褲-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/0760091017i0X9GYH",
+   "colors": [
+    {
+     "name": "米卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004808i0X9GZH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70616"
+  },
+  {
+   "id": "74229",
+   "name": "毛圈休閒束口褲-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/0760091080G6lZgPHS",
+   "colors": [
+    {
+     "name": "淺灰米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048tmiWHNVPH"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048k4UsSNVAS"
+    },
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485CUsH0VAS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048WqzsHNVAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74229"
+  },
+  {
+   "id": "74943",
+   "name": "LINE FRIENDS毛圈印花圓領衫-02-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "LINE FRIENDS",
+   "image": "https://cdx.lativ.com.tw/upload-v1/0760091099-e559AH",
+   "colors": [
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048TXheX5kPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74943"
+  },
+  {
+   "id": "74109",
+   "name": "漫威系列毛圈印花圓領衫-02-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "MARVEL",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910SdfjaEFPH",
+   "colors": [
+    {
+     "name": "淺灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jt57ainAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74109"
+  },
+  {
+   "id": "74105",
+   "name": "S.W.SMILEY®毛圈印花圓領衫-01-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "S.W.SMILEY",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910RdLQay9ASS",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048B7RWTO9AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74105"
+  },
+  {
+   "id": "74107",
+   "name": "七龍珠Z毛圈印花圓領衫-05-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910nobpZOkPH",
+   "colors": [
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rUvpZO9AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74107"
+  },
+  {
+   "id": "74108",
+   "name": "七龍珠大魔毛圈印花圓領衫-02-男",
+   "price": 390,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠大魔",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009107--9xEhAH",
+   "colors": [
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048LMhkMEhPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74108"
+  },
+  {
+   "id": "75004",
+   "name": "文字毛圈印花圓領衫-01-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910JQ4AWuoAS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048DY4AWupAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75004"
+  },
+  {
+   "id": "74945",
+   "name": "文字毛圈電繡圓領衫-03-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Qtbom3pAS",
+   "colors": [
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048gQbp8gpPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74945"
+  },
+  {
+   "id": "74106",
+   "name": "可口可樂毛圈印花圓領衫-04-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "可口可樂",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910UQwV-gfPH",
+   "colors": [
+    {
+     "name": "紅色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048gCwQh3LAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74106"
+  },
+  {
+   "id": "75146",
+   "name": "史努比系列毛圈印花圓領衫-02-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "史努比",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910CwhPs_oPH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ri-PW_oAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75146"
+  },
+  {
+   "id": "75147",
+   "name": "史努比系列毛圈印花圓領衫-06-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "史努比",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910bU6dG_9PH",
+   "colors": [
+    {
+     "name": "天藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048716l6u9PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75147"
+  },
+  {
+   "id": "74104",
+   "name": "航海王毛圈印花圓領衫-01-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "航海王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910rRVV-3LPS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486dQQh3LPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74104"
+  },
+  {
+   "id": "74110",
+   "name": "蠟筆小新毛圈印花圓領衫-02-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "蠟筆小新",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910I-WkxihAH",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048WUskxE-PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74110"
+  },
+  {
+   "id": "74944",
+   "name": "超人力霸王毛圈印花圓領衫-01-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "超人力霸王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910t8K9xi-AH",
+   "colors": [
+    {
+     "name": "亮藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_6wkME-AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74944"
+  },
+  {
+   "id": "75001",
+   "name": "迪士尼系列毛圈印花圓領衫-01-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
+   "cotton": 88.0,
+   "cottonMax": 88.0,
+   "fabric": "棉 88%、聚酯纖維 12%",
+   "others": "聚酯纖維 12%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910frG9xi-PS",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048mdG9xEhPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75001"
+  },
+  {
+   "id": "74221",
+   "name": "毛圈連帽外套-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 85%、聚酯纖維 15%\n羅紋：棉 87%、聚酯纖維 13%\n帽裡：棉 60%、聚酯纖維 40%",
+   "cotton": 85.0,
+   "cottonMax": 85.0,
+   "fabric": "棉 85%、聚酯纖維 15%",
+   "others": "聚酯纖維 15%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910LPT45OGPS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048NKJrXyGPS"
+    },
+    {
+     "name": "淺卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048TjJ4Xy6AS"
+    },
+    {
+     "name": "深灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SaT4XOGAS"
+    },
+    {
+     "name": "暗紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rTT4XOGPS"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YHqrXyGAH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AZq45yGAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74221"
+  },
+  {
+   "id": "70610",
+   "name": "毛圈假兩件寬版上衣-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "主布：棉 84%、聚酯纖維 16%\n配布：棉 100%\n羅紋：棉 97%、彈性纖維 3%",
+   "cotton": 84.0,
+   "cottonMax": 84.0,
+   "fabric": "棉 84%、聚酯纖維 16%",
+   "others": "聚酯纖維 16%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910A-DnbEmYH",
+   "colors": [
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dHsjQBTYH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70610"
+  },
+  {
+   "id": "70206",
+   "name": "彈性仿針織牛仔褲-男",
+   "price": 690,
+   "originPrice": 790,
+   "material": "主布：棉 82%、萊賽爾纖維 9%、聚酯纖維 8%、彈性纖維 1%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 82.0,
+   "cottonMax": 82.0,
+   "fabric": "棉 82%、萊賽爾纖維 9%、聚酯纖維 8%、彈性纖維 1%",
+   "others": "萊賽爾纖維 9%、聚酯纖維 8%、彈性纖維 1%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009101l4381YPS",
+   "colors": [
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YqLfa70ZH"
+    },
+    {
+     "name": "黑灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048R2Ffa7NYH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70206"
+  },
+  {
+   "id": "74334",
+   "name": "彈性仿針織牛仔褲-男",
+   "price": 690,
+   "originPrice": 790,
+   "material": "主布：棉 82%、萊賽爾纖維 9%、聚酯纖維 8%、彈性纖維 1%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 82.0,
+   "cottonMax": 82.0,
+   "fabric": "棉 82%、萊賽爾纖維 9%、聚酯纖維 8%、彈性纖維 1%",
+   "others": "萊賽爾纖維 9%、聚酯纖維 8%、彈性纖維 1%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Gl80P70AH",
+   "colors": [
+    {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048gN8fGRVPS"
+    },
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pZjL6RQPH"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Wpjf6aQAS"
+    },
+    {
+     "name": "黑灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484N7f6RQAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74334"
+  },
+  {
+   "id": "74228",
+   "name": "毛絨束口長褲-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "表面：棉 78%、聚酯纖維 22%\n內面：聚酯纖維 100%\n羅紋：棉 97%、彈性纖維 3%",
+   "cotton": 78.0,
+   "cottonMax": 78.0,
+   "fabric": "棉 78%、聚酯纖維 22%",
+   "others": "聚酯纖維 22%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009101wimNp3PH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048W8Pm0ogPS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uZi8No3PS"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AkE8Np3PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048NHUm0pgAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74228"
+  },
+  {
+   "id": "72193",
+   "name": "輕量牛仔束口褲-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 78%、聚酯纖維 20%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 78.0,
+   "cottonMax": 78.0,
+   "fabric": "棉 78%、聚酯纖維 20%、彈性纖維 2%",
+   "others": "聚酯纖維 20%、彈性纖維 2%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "束口褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910mdHygq_PS",
+   "colors": [
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uXoVX81AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72193"
+  },
+  {
+   "id": "72200",
+   "name": "工裝牛仔束口褲-男",
+   "price": 690,
+   "originPrice": 790,
+   "material": "主布：棉 78%、聚酯纖維 20%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 78.0,
+   "cottonMax": 78.0,
+   "fabric": "棉 78%、聚酯纖維 20%、彈性纖維 2%",
+   "others": "聚酯纖維 20%、彈性纖維 2%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "牛仔褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910DQwD2laPH",
+   "colors": [
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800481VKD2laPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72200"
+  },
+  {
+   "id": "68136",
+   "name": "快乾棉V領T恤-男",
+   "price": 159,
+   "originPrice": 190,
+   "material": "棉 76%、聚酯纖維 24%",
+   "cotton": 76.0,
+   "cottonMax": 76.0,
+   "fabric": "棉 76%、聚酯纖維 24%",
+   "others": "聚酯纖維 24%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "短袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910RPPUoutZS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Ykbj2elZS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ttv72elYH"
+    },
+    {
+     "name": "深灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Shcb1JlYH"
+    },
+    {
+     "name": "深灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048TJBv1elZS"
+    },
+    {
+     "name": "橄欖綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048L2Hv1elYH"
+    },
+    {
+     "name": "紅色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048N-xb1edZH"
+    },
+    {
+     "name": "綠色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048UOOv2elYH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-VOb1JdZH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484byb1JdYH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048JA1b1elZS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/68136"
+  },
+  {
+   "id": "68135",
+   "name": "快乾棉圓領T恤-男",
+   "price": 159,
+   "originPrice": 190,
+   "material": "棉 76%、聚酯纖維 24%",
+   "cotton": 76.0,
+   "cottonMax": 76.0,
+   "fabric": "棉 76%、聚酯纖維 24%",
+   "others": "聚酯纖維 24%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "短袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910_oYLwPZPS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hQzyoedYS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uvzypJlZS"
+    },
+    {
+     "name": "淺麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048KY4yoelYS"
+    },
+    {
+     "name": "麻花淺綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Aj4OoelZH"
+    },
+    {
+     "name": "橄欖綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048eTXOpJlYH"
+    },
+    {
+     "name": "黃色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048I_dqzqoYH"
+    },
+    {
+     "name": "桔色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048--dIUqoYS"
+    },
+    {
+     "name": "綠色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048DQnOoJdYS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048yvnypJlYH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xPpOoelZS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048VspypJlZS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/68135"
+  },
+  {
+   "id": "72893",
+   "name": "棉麻休閒長褲-男",
+   "price": 550,
+   "originPrice": 690,
+   "material": "【麻花深藍】\n主布：棉 77%、亞麻 15%、聚酯纖維 8%\n袋布：聚酯纖維 65%、棉 35%\n【其餘各色】\n主布：棉 74%、亞麻 15%、聚酯纖維 11%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 74.0,
+   "cottonMax": 77.0,
+   "fabric": "棉 74%、亞麻 15%、聚酯纖維 11%",
+   "others": "亞麻 15%、聚酯纖維 11%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910EW002XaPH",
+   "colors": [
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048T9NN1XaAS"
+    },
+    {
+     "name": "麻花深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048EH601XaAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_PG02XaAS"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048WhG02XaAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72893"
+  },
+  {
+   "id": "72388",
+   "name": "涼感棉質襯衫式polo衫-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "棉 73%、聚酯纖維 27%",
+   "cotton": 73.0,
+   "cottonMax": 73.0,
+   "fabric": "棉 73%、聚酯纖維 27%",
+   "others": "聚酯纖維 27%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "polo系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910yw6Pw6uAH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004877gAKG_PS"
+    },
+    {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uF0AKGuPH"
+    },
+    {
+     "name": "深灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048J4GPK6_AH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483C6AK6uAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72388"
+  },
+  {
+   "id": "68780",
+   "name": "快乾網眼polo衫-男",
+   "price": 290,
+   "originPrice": 350,
+   "material": "棉 72%、聚酯纖維 28%",
+   "cotton": 72.0,
+   "cottonMax": 72.0,
+   "fabric": "棉 72%、聚酯纖維 28%",
+   "others": "聚酯纖維 28%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "polo系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910QExlTeKYH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Id8GAS_YH"
+    },
+    {
+     "name": "淺黃",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489tmGAHuYS"
+    },
+    {
+     "name": "灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_l76AH_ZH"
+    },
+    {
+     "name": "紅色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048kDv6AH_ZS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pZcePH_ZH"
+    },
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AjBJPS_YH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rZHeAH_YS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048c9HJASuZH"
+    },
+    {
+     "name": "天藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048DcKslslAH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048wPwslWdPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/68780"
+  },
+  {
+   "id": "72114",
+   "name": "快乾棉質輕便短褲-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "主布：棉 72%、聚酯纖維 28%\n袋布：聚酯纖維 80%、棉 20%",
+   "cotton": 72.0,
+   "cottonMax": 72.0,
+   "fabric": "棉 72%、聚酯纖維 28%",
+   "others": "聚酯纖維 28%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "短褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910S_xt1PYPS",
+   "colors": [
+    {
+     "name": "淺灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048N7bzfyRAH"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D_B4fyaAH"
+    },
+    {
+     "name": "灰紫",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hSS4fOaPH"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048H-H4LyaAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72114"
+  },
+  {
+   "id": "72149",
+   "name": "快乾棉休閒套裝-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "上衣\n棉 71%、聚酯纖維 25%、彈性纖維 4%\n褲子\n棉 71%、聚酯纖維 25%、彈性纖維 4%",
+   "cotton": 71.0,
+   "cottonMax": 71.0,
+   "fabric": "棉 71%、聚酯纖維 25%、彈性纖維 4%",
+   "others": "聚酯纖維 25%、彈性纖維 4%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "快乾系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910fpUGuJeAS",
+   "colors": [
+    {
+     "name": "淺灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ve-XAbRPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048zwk5PbRAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72149"
+  },
+  {
+   "id": "74360",
+   "name": "寬版工裝長褲-男",
+   "price": 790,
+   "originPrice": 790,
+   "material": "主布：棉 69%、聚醯胺纖維 31%\n袋布：聚酯纖維 66%、棉 34%",
+   "cotton": 69.0,
+   "cottonMax": 69.0,
+   "fabric": "棉 69%、聚醯胺纖維 31%",
+   "others": "聚醯胺纖維 31%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "束口褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910gUXiJRVPS",
+   "colors": [
+    {
+     "name": "深卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ku5iJaVAS"
+    },
+    {
+     "name": "深棕",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048W35EJaQAS"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SbXieRVAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74360"
+  },
+  {
+   "id": "74230",
+   "name": "毛圈家居長褲-男",
+   "price": 450,
+   "originPrice": 499,
+   "material": "棉 68%、聚酯纖維 32%",
+   "cotton": 68.0,
+   "cottonMax": 68.0,
+   "fabric": "棉 68%、聚酯纖維 32%",
+   "others": "聚酯纖維 32%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ve5WH0QAH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048g55WH0QPHS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048S0XsHNQPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_RfWHNVAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74230"
+  },
+  {
+   "id": "68137",
+   "name": "快乾棉羅紋背心-男",
+   "price": 159,
+   "originPrice": 190,
+   "material": "棉 67%、聚酯纖維 33%",
+   "cotton": 67.0,
+   "cottonMax": 67.0,
+   "fabric": "棉 67%、聚酯纖維 33%",
+   "others": "聚酯纖維 33%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "快乾系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910CZyOBuZPH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004865uolbdYH"
+    },
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048IguolvdZS"
+    },
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048yMdplvlZH"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048PKdolblYS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048aPRpdblZH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/68137"
+  },
+  {
+   "id": "73528",
+   "name": "棉麻寬版條紋短袖襯衫-男",
+   "price": 399,
+   "originPrice": 550,
+   "material": "棉 66%、亞麻 34%",
+   "cotton": 66.0,
+   "cottonMax": 66.0,
+   "fabric": "棉 66%、亞麻 34%",
+   "others": "亞麻 34%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "條紋系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910vfxso5zAS",
+   "colors": [
+    {
+     "name": "白灰條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048aQmLhFEAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/73528"
+  },
+  {
+   "id": "72161",
+   "name": "棉麻短袖襯衫-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "棉 66%、亞麻 34%",
+   "cotton": 66.0,
+   "cottonMax": 66.0,
+   "fabric": "棉 66%、亞麻 34%",
+   "others": "亞麻 34%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "休閒襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009104KawHkJAS",
+   "colors": [
+    {
+     "name": "米白",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048slDAZZ3AS"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048GhYv2VaAS"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Y2Ab2VaAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048iVPv1VaPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72161"
+  },
+  {
+   "id": "72160",
+   "name": "棉麻立領短袖襯衫-男",
+   "price": 330,
+   "originPrice": 499,
+   "material": "棉 66%、亞麻 34%",
+   "cotton": 66.0,
+   "cottonMax": 66.0,
+   "fabric": "棉 66%、亞麻 34%",
+   "others": "亞麻 34%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "休閒襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009100Y4zWm2PH",
+   "colors": [
+    {
+     "name": "麻花米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AU9C1lRPS"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048n1sC1lRPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72160"
+  },
+  {
+   "id": "72162",
+   "name": "棉麻立領長袖襯衫-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "棉 66%、亞麻 34%",
+   "cotton": 66.0,
+   "cottonMax": 66.0,
+   "fabric": "棉 66%、亞麻 34%",
+   "others": "亞麻 34%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "休閒襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/0760091075abu5aAH",
+   "colors": [
+    {
+     "name": "藍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hXav_XaAH"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jTRvu5aPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72162"
+  },
+  {
+   "id": "72163",
+   "name": "棉麻長袖襯衫-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "棉 66%、亞麻 34%",
+   "cotton": 66.0,
+   "cottonMax": 66.0,
+   "fabric": "棉 66%、亞麻 34%",
+   "others": "亞麻 34%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "休閒襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910xFNiaxZAH",
+   "colors": [
+    {
+     "name": "米白",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uKEb_5RPS"
+    },
+    {
+     "name": "淺綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-biv_5RPS"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048eVzv_5RPS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dY4buXRAS"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048i-rb_XaPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72163"
+  },
+  {
+   "id": "74403",
+   "name": "運動空氣層圓領上衣-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 62%、聚酯纖維 38%\n配布：聚酯纖維 100%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Hlknc9QAS",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sJ-FckVPHS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485SkFc9VAH"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Do9nc9QPH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SGknckQAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74403"
+  },
+  {
+   "id": "74404",
+   "name": "運動空氣層連帽上衣-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 62%、聚酯纖維 38%\n配布：聚酯纖維 100%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910hVjzja3AH",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048scqSoQVAH"
+    },
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048yXIHpQQAS"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487vqHpVQPH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048fZmHpQVAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74404"
+  },
+  {
+   "id": "70639",
+   "name": "運動空氣層休閒長褲-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 62%、聚酯纖維 38%\n配布：聚酯纖維 100%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910tg41876YS",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ylV28j6ZH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bjV2mjGZS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70639"
+  },
+  {
+   "id": "74405",
+   "name": "運動空氣層休閒長褲-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 62%、聚酯纖維 38%\n配布：聚酯纖維 100%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910_UQFc9QAH",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048RgDnBkQPS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048a7CFB9VPS"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sRQFckVPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048yQQFBkVAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74405"
+  },
+  {
+   "id": "72147",
+   "name": "快乾棉休閒短褲-男",
+   "price": 299,
+   "originPrice": 350,
+   "material": "主布：棉 62%、聚酯纖維 38%\n袋布：棉 100%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "短褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910_hzQPfrZH",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048j8R60nRPH"
+    },
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486mZ60naAS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485FA60naAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72147"
+  },
+  {
+   "id": "72146",
+   "name": "快乾棉抗UV立領外套-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "棉 62%、聚酯纖維 38%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Uf1yOf3AH",
+   "colors": [
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ia9zEPZPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72146"
+  },
+  {
+   "id": "74402",
+   "name": "運動空氣層連帽外套-男",
+   "price": 690,
+   "originPrice": 790,
+   "material": "主布：棉 62%、聚酯纖維 38%\n配布：聚酯纖維 100%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910YgLFc9VPS",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YhLFckVPH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hMFFB9VPH"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rfFnB9QPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048XsFFc9VAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74402"
+  },
+  {
+   "id": "72145",
+   "name": "快乾棉抗UV連帽外套-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "棉 62%、聚酯纖維 38%",
+   "cotton": 62.0,
+   "cottonMax": 62.0,
+   "fabric": "棉 62%、聚酯纖維 38%",
+   "others": "聚酯纖維 38%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "抗UV系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910_yr6NnRPS",
+   "colors": [
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048nglnf1YAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72145"
+  },
+  {
+   "id": "75201",
+   "name": "刷毛假兩件寬版上衣-男",
+   "price": 450,
+   "originPrice": 499,
+   "material": "主布：棉 60%、聚酯纖維 40%\n配布：棉 100%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910xVC-DpGPS",
+   "colors": [
+    {
+     "name": "淺灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048suC-Dp6PHS"
+    },
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048tLChDo6PS"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800482MV-DoGPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048QiQhCoGAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75201"
+  },
+  {
+   "id": "74226",
+   "name": "刷毛側邊線條圓領衫-男",
+   "price": 450,
+   "originPrice": 499,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 58%、聚酯纖維 38%、彈性纖維 4%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910h9ae8CbAS",
+   "colors": [
+    {
+     "name": "淺灰米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048M4ZItGgAH"
+    },
+    {
+     "name": "深灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483PPqt6gAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74226"
+  },
+  {
+   "id": "74232",
+   "name": "刷毛半開襟寬版上衣-男",
+   "price": 590,
+   "originPrice": 650,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910bsGmbe3PH",
+   "colors": [
+    {
+     "name": "咖啡",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rU68bJ3PS"
+    },
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pxJ8vJ3PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sUembJ3AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74232"
+  },
+  {
+   "id": "70609",
+   "name": "刷毛圓領衫-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 58%、聚酯纖維 38%、彈性纖維 4%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/0760091018Y3zyPPS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004850srJs0YH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q6V4esNZH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Nzw4JWNZH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70609"
+  },
+  {
+   "id": "74223",
+   "name": "刷毛圓領衫-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 58%、聚酯纖維 38%、彈性纖維 4%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910S-Xz75qPS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004833TLrQGPS"
+    },
+    {
+     "name": "天藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SOIfrV6AS"
+    },
+    {
+     "name": "淺黃",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048XfqfrQGPS"
+    },
+    {
+     "name": "麻花卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048XcmLrVGPH"
+    },
+    {
+     "name": "深灰桔",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800480P8frQ6AS"
+    },
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Y-8L4V6AH"
+    },
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ae8f4VGAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uO7f4V6PH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048P47f4Q6PH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74223"
+  },
+  {
+   "id": "70611",
+   "name": "刷毛連帽衫-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910r6wU0dNYH",
+   "colors": [
+    {
+     "name": "米白",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bzQzNd0ZS"
+    },
+    {
+     "name": "淺卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AsVU0l0YS"
+    },
+    {
+     "name": "麻花紫",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800482ywUNlNZS"
+    },
+    {
+     "name": "麻花綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048TNKz0lNZS"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048EWgz0dNYH"
+    },
+    {
+     "name": "磚桔",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048XTgU0d0YH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048X10U0dNZS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70611"
+  },
+  {
+   "id": "74225",
+   "name": "刷毛連帽衫-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910fLvdHfIAH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048FlkfMNQASS"
+    },
+    {
+     "name": "淺灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YokLx0VASS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dt9Lx0VAS"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048EHWLMNQAH"
+    },
+    {
+     "name": "深灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xCsLxNVAH"
+    },
+    {
+     "name": "暗紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HjsfM0VPS"
+    },
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jOCfxNQAH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048S4DLM0VPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74225"
+  },
+  {
+   "id": "74447",
+   "name": "華夫格亨利領長袖T恤-男",
+   "price": 490,
+   "originPrice": 499,
+   "material": "棉 60%、聚酯纖維 40%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910iW4o4kVAH",
+   "colors": [
+    {
+     "name": "麻花米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048nfrorkQPH"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048OO5o4kVAS"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048VzXo4kVAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74447"
+  },
+  {
+   "id": "70281",
+   "name": "華夫格圓領長袖T恤-男",
+   "price": 350,
+   "originPrice": 499,
+   "material": "棉 60%、聚酯纖維 40%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910oJWlIbePS",
+   "colors": [
+    {
+     "name": "深灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004832mU4i6ZS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70281"
+  },
+  {
+   "id": "74446",
+   "name": "華夫格圓領長袖T恤-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "棉 60%、聚酯纖維 40%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910QzyMoQQPS",
+   "colors": [
+    {
+     "name": "麻花米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048G7xxoVQAS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048nRyxpVQAH"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048V6OMoVVPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74446"
+  },
+  {
+   "id": "74641",
+   "name": "麻花圓領毛衣-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "棉 60%、亞克力纖維 38%、尼龍 1%、彈性纖維 1%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、亞克力纖維 38%、尼龍 1%、彈性纖維 1%",
+   "others": "亞克力纖維 38%、尼龍 1%、彈性纖維 1%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910GpqNsp3AS",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rOq0Wo3AS"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048kUq0so3PS"
+    },
+    {
+     "name": "深咖啡",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048beqNso3PH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74641"
+  },
+  {
+   "id": "74220",
+   "name": "刷毛休閒開襟外套-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910RZs0r5gAS",
+   "colors": [
+    {
+     "name": "深灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800488w90r53ASS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048iysNr5gPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048V9s0rXgPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74220"
+  },
+  {
+   "id": "70607",
+   "name": "刷毛棒球外套-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 83%、聚酯纖維 15%、彈性纖維 2%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009103eOb7DgZH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048wwGKcDgYS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70607"
+  },
+  {
+   "id": "70606",
+   "name": "毛絨連帽外套-男",
+   "price": 690,
+   "originPrice": 790,
+   "material": "表布：棉 60%、聚酯纖維 40%\n裡布：聚酯纖維 100%\n羅紋：棉 97%、彈性纖維 3%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009107hGxr_7YH",
+   "colors": [
+    {
+     "name": "淺卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048r6wgzYTYS"
+    },
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SGggUZtZS"
+    },
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800483HNgUYtZH"
+    },
+    {
+     "name": "棕色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xE03UYTYH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70606"
+  },
+  {
+   "id": "74222",
+   "name": "毛絨連帽外套-男",
+   "price": 690,
+   "originPrice": 790,
+   "material": "表布：棉 60%、聚酯纖維 40%\n裡布：聚酯纖維 100%\n羅紋：棉 97%、彈性纖維 3%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910z_i0UhNPH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048b3A0z-0PH"
+    },
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bxi0zh0AH"
+    },
+    {
+     "name": "咖啡",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048DeENz-NPH"
+    },
+    {
+     "name": "深藍紫",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048RMz0Uh0PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hDzNzhNPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74222"
+  },
+  {
+   "id": "74822",
+   "name": "舒適西裝外套-男",
+   "price": 1190,
+   "originPrice": 1290,
+   "material": "表布：棉 60%、聚酯纖維 40%\n裡布：聚酯纖維 100%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910AVG4fN3PS",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Lj04LNgPH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048p-GrLN3PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74822"
+  },
+  {
+   "id": "74103",
+   "name": "LINE FRIENDS刷毛印花連帽衫-01-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "LINE FRIENDS",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910hXlxF9VPH",
+   "colors": [
+    {
+     "name": "淺棕",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048k2lMF9VPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74103"
+  },
+  {
+   "id": "74094",
+   "name": "漫威系列刷毛印花圓領衫-01-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "MARVEL",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910bgqdiSoPH",
+   "colors": [
+    {
+     "name": "淺卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rgIdiSoPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74094"
+  },
+  {
+   "id": "70805",
+   "name": "漫威系列刷毛印花圓領衫-02-男",
+   "price": 390,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "MARVEL",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Xh-j9A-AS",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hK-xpKQYS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70805"
+  },
+  {
+   "id": "74101",
+   "name": "漫威系列刷毛印花連帽衫-05-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "MARVEL",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910De67W7WAH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048fV67sjsAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74101"
+  },
+  {
+   "id": "74183",
+   "name": "S.W.SMILEY®刷毛印花織帶連帽衫-04-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "S.W.SMILEY",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910RXEdkbLAH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048srEl9vfPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74183"
+  },
+  {
+   "id": "74097",
+   "name": "S.W.SMILEY®刷毛印花連帽衫-02-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "S.W.SMILEY",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910duhBcEhAH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YzpBcEhPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74097"
+  },
+  {
+   "id": "74087",
+   "name": "S.W.SMILEY®刷毛電繡圓領衫-05-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "S.W.SMILEY",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910CbuBcihAS",
+   "colors": [
+    {
+     "name": "淺灰米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048MGucBE-PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74087"
+  },
+  {
+   "id": "74167",
+   "name": "S.W.SMILEY®配色印花刷毛連帽衫-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%\n帽裡：棉 60%、聚酯纖維 40%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "S.W.SMILEY",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Kdp4fdGPH",
+   "colors": [
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-corLl6AS"
+    },
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048PtorflGAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74167"
+  },
+  {
+   "id": "70764",
+   "name": "七龍珠刷毛印花圓領衫-01-男",
+   "price": 350,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910NJh3e-sYH",
+   "colors": [
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_J-3e-sYH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70764"
+  },
+  {
+   "id": "70766",
+   "name": "七龍珠刷毛印花圓領衫-03-男",
+   "price": 350,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910aNCj7AhAS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048RsqAX2QZH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70766"
+  },
+  {
+   "id": "70789",
+   "name": "七龍珠刷毛印花連帽衫-04-男",
+   "price": 450,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910joiDuA0YH",
+   "colors": [
+    {
+     "name": "深灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048XoiC_A0YH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70789"
+  },
+  {
+   "id": "74091",
+   "name": "七龍珠Z刷毛印花圓領衫-02-男",
+   "price": 350,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009100xrxX_VPH",
+   "colors": [
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800480TzxXuQPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74091"
+  },
+  {
+   "id": "74090",
+   "name": "七龍珠Z刷毛印花圓領衫-03-男",
+   "price": 350,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Azix5_QPS",
+   "colors": [
+    {
+     "name": "淺灰米",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048lmAM5_QASS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74090"
+  },
+  {
+   "id": "74089",
+   "name": "七龍珠Z刷毛印花圓領衫-04-男",
+   "price": 350,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910zrUcBi-AS",
+   "colors": [
+    {
+     "name": "咖啡",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-jiBBihPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74089"
+  },
+  {
+   "id": "74093",
+   "name": "七龍珠Z刷毛印花圓領衫-06-男",
+   "price": 350,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ByQNRAKPS",
+   "colors": [
+    {
+     "name": "亮藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048qtCNaAKAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74093"
+  },
+  {
+   "id": "74092",
+   "name": "七龍珠Z刷毛壓印圓領衫-01-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910JIVbA2GAS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048FK37WjWPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74092"
+  },
+  {
+   "id": "74100",
+   "name": "七龍珠大魔刷毛印花連帽衫-01-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠大魔",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910IGVcBi-AH",
+   "colors": [
+    {
+     "name": "深灰紫",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048X1QBBE-AS"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800488QQBBEhAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74100"
+  },
+  {
+   "id": "70795",
+   "name": "復古汽車刷毛印花連帽衫-男",
+   "price": 450,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910KzR0_ANZS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800481zR0uA0YH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70795"
+  },
+  {
+   "id": "75117",
+   "name": "探索戶外刷毛印花圓領衫-男",
+   "price": 550,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910WGKbarDAS",
+   "colors": [
+    {
+     "name": "天藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048PPwva4CAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75117"
+  },
+  {
+   "id": "74998",
+   "name": "文字刷毛印花連帽衫-04-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910syYtlbWAS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487tRTdvsAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74998"
+  },
+  {
+   "id": "75120",
+   "name": "文字刷毛壓印圓領衫-05-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009106rFri0pAS",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485aFriNpPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75120"
+  },
+  {
+   "id": "74088",
+   "name": "可口可樂刷毛印花圓領衫-01-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "可口可樂",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910h8YcBihAS",
+   "colors": [
+    {
+     "name": "淺灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048WOYBBEhPH"
+    },
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048CrZBBi-PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AeZBcE-AS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74088"
+  },
+  {
+   "id": "74099",
+   "name": "可口可樂刷毛印花連帽衫-03-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "可口可樂",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009106nq1xAnPS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ylCRhvLPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74099"
+  },
+  {
+   "id": "74098",
+   "name": "可口可樂刷毛電繡連帽衫-02-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "可口可樂",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910rcfeX5kPS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048LGXJXXkAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74098"
+  },
+  {
+   "id": "75121",
+   "name": "史努比系列刷毛印花圓領衫-15-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "史努比",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910dyaP1vsAH",
+   "colors": [
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048vIdA2vsPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75121"
+  },
+  {
+   "id": "75148",
+   "name": "史努比系列刷毛印花圓領衫-17-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "史努比",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910MhAP2vWPS",
+   "colors": [
+    {
+     "name": "深灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048fxPP1vsPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75148"
+  },
+  {
+   "id": "75149",
+   "name": "史努比系列刷毛印花織帶連帽衫-01-男",
+   "price": 650,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "史努比",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910PvDvmO9PH",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hDDb8OkAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75149"
+  },
+  {
+   "id": "75003",
+   "name": "皮克斯系列刷毛電繡圓領衫-01-男",
+   "price": 590,
+   "originPrice": 650,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "皮克斯",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910FbyA2bWPH",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004846yA1bWAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75003"
+  },
+  {
+   "id": "74086",
+   "name": "航海王刷毛印花圓領衫-03-男",
+   "price": 490,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "航海王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910v9yBBE-PS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048K7xcci-PH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74086"
+  },
+  {
+   "id": "74096",
+   "name": "航海王刷毛印花連帽衫-02-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "航海王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910yl8pYy9PS",
+   "colors": [
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048o7IoYy9PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74096"
+  },
+  {
+   "id": "74095",
+   "name": "蠟筆小新刷毛印花圓領衫-01-男",
+   "price": 450,
+   "originPrice": 590,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "蠟筆小新",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009101OLcBi-AS",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D8XBcE-AS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74095"
+  },
+  {
+   "id": "74102",
+   "name": "蠟筆小新刷毛印花連帽衫-03-男",
+   "price": 490,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "蠟筆小新",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ruNcci-AS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489BNBBi-AS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74102"
+  },
+  {
+   "id": "74946",
+   "name": "超人力霸王刷毛電繡連帽衫-05-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "超人力霸王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910TlJlmypPH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048etGd8OpPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74946"
+  },
+  {
+   "id": "74947",
+   "name": "迪士尼系列刷毛印花連帽衫-17-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910lsZrb9VAS",
+   "colors": [
+    {
+     "name": "咖啡",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048gKarb9QPSS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74947"
+  },
+  {
+   "id": "74997",
+   "name": "迪士尼系列刷毛壓印連帽衫-02-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910gs0MFl6PS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048lg_BlvsAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74997"
+  },
+  {
+   "id": "74278",
+   "name": "防風保暖長褲-男",
+   "price": 850,
+   "originPrice": 890,
+   "material": "表布：棉 58%、聚酯纖維 40%、彈性纖維 2%\n裡布：聚酯纖維 100%\n袋布：聚酯纖維 100%",
+   "cotton": 58.0,
+   "cottonMax": 58.0,
+   "fabric": "棉 58%、聚酯纖維 40%、彈性纖維 2%",
+   "others": "聚酯纖維 40%、彈性纖維 2%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "休閒長褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910nSFw1YsPS",
+   "colors": [
+    {
+     "name": "卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048vGfw2YWAS"
+    },
+    {
+     "name": "深軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hnFK2ZWPH"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048i0nw2ZWPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048CbFK1YWAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74278"
+  },
+  {
+   "id": "72385",
+   "name": "涼感網眼polo衫-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 57%、尼龍 43%",
+   "cotton": 57.0,
+   "cottonMax": 57.0,
+   "fabric": "棉 57%、尼龍 43%",
+   "others": "尼龍 43%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "polo系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910GNYz8b1PH",
+   "colors": [
+    {
+     "name": "淺卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048vslUmb2AH"
+    },
+    {
+     "name": "湖水藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048b1Rzmv2PS"
+    },
+    {
+     "name": "暮紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048m4Rzmv2PS"
+    },
+    {
+     "name": "寶藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048kaYz8b2PH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048EoYU8v1AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72385"
+  },
+  {
+   "id": "72579",
+   "name": "輕涼棉質寬版T恤-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 53%、聚酯纖維 47%",
+   "cotton": 53.0,
+   "cottonMax": 53.0,
+   "fabric": "棉 53%、聚酯纖維 47%",
+   "others": "聚酯纖維 47%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "輕涼系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910mz8LXuPAS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048NPJVsm1PS"
+    },
+    {
+     "name": "淺粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048KpeQsm1AS"
+    },
+    {
+     "name": "灰卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048c6TQWm2AS"
+    },
+    {
+     "name": "淺灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048UHqQWm1AH"
+    },
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048mYIQW81AH"
+    },
+    {
+     "name": "棗紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048B9qVsm1AH"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048lU8VW82PH"
+    },
+    {
+     "name": "深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048zDmQW82PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485ImQWm2AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72579"
+  },
+  {
+   "id": "72580",
+   "name": "輕涼棉質背心-男",
+   "price": 199,
+   "originPrice": 299,
+   "material": "棉 53%、聚酯纖維 47%",
+   "cotton": 53.0,
+   "cottonMax": 53.0,
+   "fabric": "棉 53%、聚酯纖維 47%",
+   "others": "聚酯纖維 47%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "輕涼系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009107QiL0q_AS",
+   "colors": [
+    {
+     "name": "淺粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048LGGOeRuPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72580"
+  },
+  {
+   "id": "68316",
+   "name": "涼感網眼鈕釦領polo衫-男",
+   "price": 249,
+   "originPrice": 399,
+   "material": "【其他色】\n棉 51%、尼龍 49%\n【白色】\n棉 57%、尼龍 43%",
+   "cotton": 51.0,
+   "cottonMax": 57.0,
+   "fabric": "棉 51%、尼龍 49%",
+   "others": "尼龍 49%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "polo系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Kc3uclEZH",
+   "colors": [
+    {
+     "name": "灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048FbX6ASuYH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/68316"
+  },
+  {
+   "id": "72386",
+   "name": "涼感網眼鈕釦領polo衫-男",
+   "price": 299,
+   "originPrice": 399,
+   "material": "【其他色】\n棉 51%、尼龍 49%\n【白色】\n棉 57%、尼龍 43%",
+   "cotton": 51.0,
+   "cottonMax": 57.0,
+   "fabric": "棉 51%、尼龍 49%",
+   "others": "尼龍 49%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "polo系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009103Di5ewuAS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048mbR5ewuPS"
+    },
+    {
+     "name": "淺灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048lPY5eK_PS"
+    },
+    {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bhY5ew_AS"
+    },
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uGY5ew_AS"
+    },
+    {
+     "name": "橄欖綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dOrhFxaAH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pmPXJwuPS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800481CE5ew_AS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72386"
+  },
+  {
+   "id": "72607",
+   "name": "涼感網眼圓領T恤-男",
+   "price": 199,
+   "originPrice": 299,
+   "material": "棉 51%、尼龍 49%",
+   "cotton": 51.0,
+   "cottonMax": 51.0,
+   "fabric": "棉 51%、尼龍 49%",
+   "others": "尼龍 49%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "短袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009108NQ2rO9PS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rH_v9m2PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72607"
   }
  ]
 }
