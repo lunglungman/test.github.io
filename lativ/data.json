@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-06T07:40:51+00:00",
+ "updated": "2026-12-06T17:56:04+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 502,
- "count": 277,
+ "scanned": 499,
+ "count": 276,
  "tierCounts": {
   "pure": 142,
   "high": 51,
-  "blend": 84
+  "blend": 83
  },
  "tiers": [
   {
@@ -228,14 +228,6 @@
    "subcategory": "厚棉系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910z4XmNp3PH",
    "colors": [
-    {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048w7rmNp3PS"
-    },
-    {
-     "name": "灰藍",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484Z5mNogAS"
-    },
     {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048z6580o3PS"
@@ -5185,10 +5177,6 @@
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910kTuICAlAH",
    "colors": [
     {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048OtuICAdAH"
-    },
-    {
      "name": "麻花藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048j5dIDAlPS"
     },
@@ -6909,10 +6897,6 @@
    "image": "https://cdx.lativ.com.tw/upload-v1/0760091018Y3zyPPS",
    "colors": [
     {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004850srJs0YH"
-    },
-    {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q6V4esNZH"
     },
@@ -7111,30 +7095,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74447"
-  },
-  {
-   "id": "70281",
-   "name": "華夫格圓領長袖T恤-男",
-   "price": 350,
-   "originPrice": 499,
-   "material": "棉 60%、聚酯纖維 40%",
-   "cotton": 60.0,
-   "cottonMax": 60.0,
-   "fabric": "棉 60%、聚酯纖維 40%",
-   "others": "聚酯纖維 40%",
-   "tier": "blend",
-   "origin": "中國",
-   "category": "上衣類",
-   "subcategory": "長袖上衣",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910oJWlIbePS",
-   "colors": [
-    {
-     "name": "深灰藍",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004832mU4i6ZS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/70281"
   },
   {
    "id": "74446",
