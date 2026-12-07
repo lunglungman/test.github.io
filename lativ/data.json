@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T00:18:10+00:00",
+ "updated": "2026-12-07T13:36:59+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 499,
+ "scanned": 504,
  "count": 276,
  "tierCounts": {
   "pure": 142,
@@ -555,38 +555,10 @@
     {
      "name": "白黑條",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Z6MklRuAH"
-    },
-    {
-     "name": "藍紅條",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484MO9dRuAH"
     }
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72231"
-  },
-  {
-   "id": "68826",
-   "name": "純棉條紋圓領T恤-男",
-   "price": 199,
-   "originPrice": 299,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "上衣類",
-   "subcategory": "條紋系列",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910GMLC2dEYH",
-   "colors": [
-    {
-     "name": "灰粉條",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048S77gi9aYH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/68826"
   },
   {
    "id": "72408",
@@ -761,7 +733,7 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048wq_OoedZS"
     },
     {
-     "name": "灰綠",
+     "name": "淺灰綠",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048yolOoedZS"
     },
     {
@@ -837,11 +809,11 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xSSzs82AS"
     },
     {
-     "name": "淺藍",
+     "name": "淺水藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486pHUWm2PS"
     },
     {
-     "name": "復古藍",
+     "name": "藍色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q6Hzsm1AS"
     },
     {
@@ -857,7 +829,7 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xWMzW82PS"
     },
     {
-     "name": "復古紅",
+     "name": "棗紅",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jexUs81PS"
     },
     {
@@ -1599,30 +1571,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74432"
-  },
-  {
-   "id": "75324",
-   "name": "棉質寬版工裝長褲-男",
-   "price": 790,
-   "originPrice": 790,
-   "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "下身類",
-   "subcategory": "寬褲",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910jXXZ_kNPH",
-   "colors": [
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BCH4nhCPH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/75324"
   },
   {
    "id": "75321",
@@ -3529,6 +3477,30 @@
    "url": "https://www.lativ.com.tw/product/73101"
   },
   {
+   "id": "73108",
+   "name": "超人力霸王口袋印花T恤-10-男",
+   "price": 199,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "超人力霸王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910CexhOBOPS",
+   "colors": [
+    {
+     "name": "寶藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048PJxhyBOAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/73108"
+  },
+  {
    "id": "74933",
    "name": "超人力霸王長袖印花T恤-02-男",
    "price": 350,
@@ -3963,6 +3935,30 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72336"
+  },
+  {
+   "id": "70167",
+   "name": "法蘭絨格紋襯衫-男",
+   "price": 399,
+   "originPrice": 499,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "襯衫類",
+   "subcategory": "格紋襯衫",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910a5_N0IWAH",
+   "colors": [
+    {
+     "name": "黑灰格",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048z6ELRj0YH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70167"
   },
   {
    "id": "74282",
@@ -5359,6 +5355,10 @@
     {
      "name": "米卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004808i0X9GZH"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ohzN5kGYH"
     }
    ],
    "size": "M",
@@ -6511,10 +6511,6 @@
     {
      "name": "米白",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uKEb_5RPS"
-    },
-    {
-     "name": "淺綠",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-biv_5RPS"
     },
     {
      "name": "麻花藍",
