@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2f6f73">
+    <title>Claude 增益集錯誤排除</title>
+    <meta name="description" content="Office 裡的 Claude 出現「增益集錯誤」時的自助排除步驟與可複製指令">
+    <style>
+        :root {
+            --bg: #f4f6f5; --surface: #fff; --surface-2: #eef2f1; --border: #dbe2e0;
+            --text: #1d2a2c; --muted: #63716f; --primary: #2f6f73; --primary-soft: #e1efef;
+            --accent: #b4532a; --accent-soft: #f8e9e1; --bad: #b8392f; --grey: #63716f;
+            --term: #1b1f24; --term-head: #2d333b; --code: #79c0ff;
+            --shadow: 0 1px 2px rgba(20,40,40,.06), 0 8px 24px rgba(20,40,40,.08);
+            color-scheme: light;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111716; --surface: #182120; --surface-2: #1f2a29; --border: #2c3a38;
+                --text: #e4ecea; --muted: #92a19e; --primary: #5fb3b3; --primary-soft: #1c3434;
+                --accent: #e58e62; --accent-soft: #3a2519; --bad: #ef7d72; --grey: #7d8c89;
+                --term: #0b0f0f; --term-head: #1d2524;
+                --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.3);
+                color-scheme: dark;
+            }
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+            line-height: 1.7;
+        }
+        main { max-width: 880px; margin: 0 auto; padding: 28px 20px 56px; }
+        .back {
+            display: inline-flex; align-items: center; gap: 6px; color: var(--muted);
+            text-decoration: none; font-size: .9rem; padding: 6px 10px 6px 6px; border-radius: 10px;
+        }
+        .back:hover { background: var(--surface-2); color: var(--text); }
+        header { margin: 22px 0 8px; }
+        h1 { margin: 0; font-size: 2.1rem; line-height: 1.3; letter-spacing: .02em; }
+        .sub { margin: 8px 0 0; color: var(--muted); }
+        section { padding-top: 40px; }
+        h2 { display: flex; align-items: center; gap: 12px; font-size: 1.45rem; line-height: 1.35; margin: 0 0 16px; }
+        h3 { font-size: 1.05rem; margin: 26px 0 10px; }
+        .muted { color: var(--muted); }
+        .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px; margin: 14px 0; }
+        .tip { background: var(--accent-soft); border-radius: 14px; padding: 14px 18px; margin: 14px 0; }
+        .tip b { color: var(--accent); }
+        .num {
+            display: inline-grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%;
+            background: var(--accent); color: #fff; font-weight: 700; font-size: 1.1rem;
+        }
+        .num.grey { background: var(--grey); }
+        .num.sm { width: 26px; height: 26px; font-size: .85rem; background: var(--text); color: var(--bg); }
+
+        /* 狀況確認 */
+        .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+        .dialog {
+            background: #fff; color: #1d2a2c; border: 1px solid #c9d1d9; border-radius: 6px;
+            box-shadow: 0 6px 20px rgba(0,0,0,.15); padding: 20px 22px 18px;
+        }
+        .dialog .t { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.15rem; }
+        .dialog p { color: #5b6670; font-size: .93rem; margin: 12px 0 16px; }
+        .dialog .btn { display: block; width: fit-content; margin-left: auto; background: #2b6cb0; color: #fff; border-radius: 6px; padding: 6px 18px; font-weight: 700; font-size: .88rem; }
+        .cap { font-size: .8rem; color: var(--muted); margin-top: 8px; }
+        .checks { list-style: none; padding: 0; margin: 0; }
+        .checks li { display: flex; gap: 12px; align-items: center; margin: 9px 0; }
+        .ck { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; flex: none; font-size: .85rem; background: var(--primary); }
+        .ck.x { background: var(--bad); }
+
+        /* 流程 */
+        .flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 28px 0 12px; }
+        .flow a {
+            display: block; text-align: center; text-decoration: none; color: inherit; padding: 16px 8px;
+            background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+            transition: transform .15s, box-shadow .15s;
+        }
+        @media (hover: hover) { .flow a:hover { transform: translateY(-2px); box-shadow: var(--shadow); } }
+        .flow b { display: block; margin-top: 8px; }
+        .flow span:not(.num) { display: block; font-size: .8rem; color: var(--muted); line-height: 1.4; }
+        .loop { display: flex; gap: 14px; align-items: center; background: var(--primary-soft); border-radius: 16px; padding: 14px 18px; }
+        .loop .ic { width: 38px; height: 38px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-size: 1.3rem; flex: none; }
+        .loop b { color: var(--primary); }
+
+        /* 步驟與終端機 */
+        ol.steps { list-style: none; padding: 0; margin: 0; }
+        ol.steps li { display: flex; gap: 12px; align-items: flex-start; margin: 10px 0; }
+        ol.steps li .num { margin-top: 1px; }
+        .term { background: var(--term); border-radius: 12px; overflow: hidden; margin: 14px 0; }
+        .term .head { display: flex; align-items: center; gap: 8px; background: var(--term-head); padding: 8px 10px 8px 12px; color: #c9d1d9; font-size: .8rem; }
+        .dot { width: 11px; height: 11px; border-radius: 50%; }
+        .term .ttl { flex: 1; margin-left: 4px; }
+        .copy {
+            border: 0; background: var(--accent); color: #fff; font: inherit; font-size: .85rem; font-weight: 700;
+            border-radius: 8px; padding: 6px 14px; cursor: pointer; min-width: 92px;
+        }
+        .copy:hover { filter: brightness(1.08); }
+        .copy:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+        .copy.done { background: #2f8f6a; }
+        .term pre {
+            margin: 0; padding: 14px 16px; color: var(--code); font-family: Consolas, "Cascadia Mono", monospace;
+            font-size: .88rem; line-height: 1.6; white-space: pre-wrap; word-break: break-all;
+        }
+        kbd { background: var(--surface-2); border: 1px solid var(--border); border-radius: 5px; padding: 0 6px; font-family: inherit; font-size: .85rem; }
+
+        /* 結果判讀 */
+        .ref { border: 1px dashed var(--border); border-radius: 12px; padding: 12px 16px; margin: 14px 0; font-size: .93rem; }
+        .ref code { font-family: Consolas, monospace; color: var(--primary); font-weight: 700; }
+        .rows { display: grid; gap: 8px; }
+        .row { display: grid; grid-template-columns: 38% 1fr; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; }
+        .row > :first-child { font-weight: 700; display: flex; gap: 8px; align-items: baseline; }
+        .tag { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; }
+        .chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0; }
+        .chip { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 7px 13px; font-size: .92rem; }
+        .chip.end { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+        .chip.end.ok { background: var(--primary); border-color: var(--primary); }
+        .arrow { color: var(--muted); }
+
+        .four { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .four .panel { display: flex; gap: 14px; align-items: center; margin: 0; }
+        footer { margin-top: 48px; text-align: center; font-size: .8rem; color: var(--muted); }
+
+        @media (max-width: 700px) {
+            .flow { grid-template-columns: 1fr 1fr; }
+            .flow a:last-child { grid-column: span 2; }
+            .two, .four { grid-template-columns: 1fr; }
+            .row { grid-template-columns: 1fr; gap: 2px; }
+        }
+        @media (max-width: 560px) {
+            main { padding: 20px 16px 32px; }
+            h1 { font-size: 1.6rem; }
+            h2 { font-size: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <a class="back" href="../" aria-label="回入口首頁" title="回入口首頁">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        我的工具箱
+    </a>
+    <header>
+        <h1>Claude 增益集錯誤排除</h1>
+        <p class="sub">Office 裡的 Claude 出現「增益集錯誤」？照 4 個步驟自己排除，指令按一下就能複製。</p>
+    </header>
+
+    <section id="check" style="padding-top:28px">
+        <h2>你遇到的是這個狀況嗎？</h2>
+        <div class="two">
+            <div>
+                <div class="dialog" role="img" aria-label="增益集錯誤視窗示意">
+                    <div class="t">
+                        <svg width="26" height="23" viewBox="0 0 26 23" aria-hidden="true"><path d="M13 1 L25 22 H1 Z" fill="#c8443a"/><text x="13" y="19" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">!</text></svg>
+                        增益集錯誤
+                    </div>
+                    <p>發生錯誤，無法啟動此增益集。請稍後再試，或聯絡您的系統管理員。</p>
+                    <span class="btn">重新啟動</span>
+                </div>
+                <div class="cap">▲ 示意畫面，實際文字可能略有不同</div>
+            </div>
+            <div>
+                <ul class="checks">
+                    <li><span class="ck">✓</span>用公司 Microsoft 365 帳號登入 Office</li>
+                    <li><span class="ck">✓</span>在別台電腦上可以正常用 Claude</li>
+                    <li><span class="ck">✓</span>增益集清單裡看得到 Claude</li>
+                    <li><span class="ck x">✕</span>但一開啟就跳「增益集錯誤」，要你重新啟動</li>
+                </ul>
+                <div class="tip"><b>結論：</b>帳號、權限都沒問題，問題出在這台電腦本身（快取、版本、元件）。</div>
+            </div>
+        </div>
+
+        <nav class="flow" aria-label="排除流程">
+            <a href="#step1"><span class="num">1</span><b>清除快取</b><span>最常見，先做這步</span></a>
+            <a href="#step2"><span class="num">2</span><b>檢查版本</b><span>Office 太舊或缺 WebView2</span></a>
+            <a href="#step3"><span class="num">3</span><b>校正時間</b><span>時間不準會驗證失敗</span></a>
+            <a href="#step4"><span class="num">4</span><b>檢查網路</b><span>防毒或防火牆擋住</span></a>
+            <a href="#help"><span class="num grey">?</span><b>還是不行</b><span>收集 4 項資訊給 IT</span></a>
+        </nav>
+        <div class="loop">
+            <div class="ic" aria-hidden="true">↻</div>
+            <div><b>每做完一步：</b>關掉所有 Office 程式 → 重新開啟 → 再試一次 Claude。<br><span class="muted">能用了就停，不必繼續往下做。</span></div>
+        </div>
+    </section>
+
+    <section id="step1">
+        <h2><span class="num">1</span>清除增益集快取</h2>
+        <ol class="steps">
+            <li><span class="num sm">1</span><div><b>關閉所有 Office 程式</b> <span class="muted">（Excel、Word、PowerPoint、Outlook 都要關）</span></div></li>
+            <li><span class="num sm">2</span><div>按 <kbd>開始</kbd>，輸入 <b>PowerShell</b>，開啟「Windows PowerShell」</div></li>
+            <li><span class="num sm">3</span><div>按下方 <b>複製</b>，在 PowerShell 視窗<b>按滑鼠右鍵</b>貼上，再按 <kbd>Enter</kbd></div></li>
+            <li><span class="num sm">4</span><div>重新開啟 Office → <b>插入 → 我的增益集 → Claude</b></div></li>
+        </ol>
+        <div class="term">
+            <div class="head"><span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span><span class="ttl">Windows PowerShell</span><button class="copy" type="button" data-target="cmd1">複製</button></div>
+            <pre id="cmd1">Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Microsoft\Office\16.0\Wef\*"</pre>
+        </div>
+        <p class="muted" style="margin:0">沒有任何訊息 = 成功。出現紅字「找不到路徑」也沒關係，代表本來就沒有快取；出現「無法存取」代表還有 Office 沒關，關掉後再執行一次。</p>
+        <div class="panel">
+            <b style="color:var(--accent)">這樣做安全嗎？</b> 這個資料夾只放增益集的暫存檔，<b>不會刪到你的文件</b>，Claude 會在重開 Office 時自動重新下載。第一次開啟會稍慢，可能需要重新登入 Claude。
+        </div>
+        <div class="panel">
+            <b style="color:var(--accent)">不想用指令？</b> 開啟檔案總管，在網址列貼上下面路徑按 <kbd>Enter</kbd>，再按 <kbd>Ctrl</kbd>+<kbd>A</kbd> 全選 → 刪除。
+            <div class="term" style="margin-bottom:0">
+                <div class="head"><span class="ttl">檔案總管網址列</span><button class="copy" type="button" data-target="path1">複製</button></div>
+                <pre id="path1">%LOCALAPPDATA%\Microsoft\Office\16.0\Wef</pre>
+            </div>
+        </div>
+    </section>
+
+    <section id="step2">
+        <h2><span class="num">2</span>檢查 Office 與 WebView2 版本</h2>
+        <p>在 PowerShell 貼上這兩行（一起複製、一起貼上），會顯示兩個版本號。</p>
+        <div class="term">
+            <div class="head"><span class="dot" style="background:#ff5f56"></span><span class="dot" style="background:#ffbd2e"></span><span class="dot" style="background:#27c93f"></span><span class="ttl">Windows PowerShell</span><button class="copy" type="button" data-target="cmd2">複製</button></div>
+            <pre id="cmd2">"Office: " + (Get-ItemProperty -EA 0 "HKLM:\SOFTWARE\Microsoft\Office\ClickToRun\Configuration").VersionToReport
+"WebView2: " + (Get-ItemProperty -EA 0 "HKLM:\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}").pv</pre>
+        </div>
+        <div class="ref">
+            <b>對照用：可正常使用的電腦版本</b>（2026/12/08 測試）<br>
+            Office：<code>16.0.20625.20174</code>　WebView2：<code>158.0.4370.61</code><br>
+            <span class="muted">你的數字比這個小很多，就代表需要更新。</span>
+        </div>
+
+        <h3>看結果，決定下一步</h3>
+        <div class="rows">
+            <div class="row"><div><span class="tag" style="background:var(--bad)"></span>WebView2 後面空白</div><div>缺少網頁元件 → <b style="color:var(--bad)">安裝 WebView2</b>（見下方 B）</div></div>
+            <div class="row"><div><span class="tag" style="background:var(--accent)"></span>Office 版本號比參考版本舊</div><div>Office 太久沒更新 → <b style="color:var(--accent)">更新 Office</b>（見下方 A）</div></div>
+            <div class="row"><div><span class="tag" style="background:var(--grey)"></span>Office 後面空白</div><div>可能不是 Microsoft 365 訂閱版 → <b>請 IT 改裝 Microsoft 365</b></div></div>
+        </div>
+
+        <h3>A．更新 Office</h3>
+        <div class="chips"><span class="chip">開啟 Excel</span><span class="arrow">➜</span><span class="chip">檔案</span><span class="arrow">➜</span><span class="chip">帳戶</span><span class="arrow">➜</span><span class="chip">更新選項</span><span class="arrow">➜</span><span class="chip end">立即更新</span></div>
+
+        <h3>B．安裝 WebView2</h3>
+        <div class="chips"><span class="chip">搜尋「WebView2 Runtime」</span><span class="arrow">➜</span><span class="chip">進入 microsoft.com 官方頁</span><span class="arrow">➜</span><span class="chip">下載 Evergreen Bootstrapper</span><span class="arrow">➜</span><span class="chip end ok">安裝完重新開機</span></div>
+        <div class="tip"><b>注意：</b>WebView2 只從 microsoft.com 下載；公司電腦若不能安裝軟體，請直接請 IT 處理。</div>
+    </section>
+
+    <section id="step3">
+        <div class="two">
+            <div class="panel" style="margin:0">
+                <h2 style="font-size:1.25rem"><span class="num">3</span>校正系統時間</h2>
+                <p class="muted" style="margin-top:-6px">電腦時間差太多，登入驗證會失敗。</p>
+                <ol class="steps">
+                    <li><span class="num sm">1</span><div>設定 → 時間與語言 → 日期和時間</div></li>
+                    <li><span class="num sm">2</span><div>開啟「自動設定時間」</div></li>
+                    <li><span class="num sm">3</span><div>按一下「立即同步」</div></li>
+                </ol>
+            </div>
+            <div class="panel" style="margin:0" id="step4">
+                <h2 style="font-size:1.25rem"><span class="num">4</span>排除防毒與網路</h2>
+                <p class="muted" style="margin-top:-6px">公司外網路或防毒的「網頁防護」可能擋住連線。</p>
+                <ol class="steps">
+                    <li><span class="num sm">1</span><div>改用手機熱點再試一次</div></li>
+                    <li><span class="num sm">2</span><div>熱點可以用 → 請 IT 開放 claude.ai</div></li>
+                    <li><span class="num sm">3</span><div>防毒的「HTTPS 掃描」請 IT 協助調整</div></li>
+                </ol>
+                <div class="tip" style="margin-bottom:0"><b>公司電腦請勿自行關閉防毒</b>，交給 IT 處理。</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="help">
+        <h2><span class="num grey">?</span>還是不行？把這 4 項交給 IT</h2>
+        <div class="four">
+            <div class="panel"><span class="num">1</span><div><b>錯誤畫面截圖</b><br><span class="muted">按 <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> 框選錯誤視窗</span></div></div>
+            <div class="panel"><span class="num">2</span><div><b>步驟 2 的指令結果</b><br><span class="muted">Office 與 WebView2 兩行版本號</span></div></div>
+            <div class="panel"><span class="num">3</span><div><b>哪個程式出錯</b><br><span class="muted">Excel、Word 或 PowerPoint（或全部）</span></div></div>
+            <div class="panel"><span class="num">4</span><div><b>已做過哪些步驟</b><br><span class="muted">例如：已清快取、已更新 Office</span></div></div>
+        </div>
+    </section>
+
+    <footer>最後更新 2026/12/08 · lunglungman.github.io</footer>
+</main>
+<script>
+    document.querySelectorAll('.copy').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const text = document.getElementById(btn.dataset.target).innerText;
+            const done = () => {
+                btn.textContent = '已複製 ✓';
+                btn.classList.add('done');
+                setTimeout(() => { btn.textContent = '複製'; btn.classList.remove('done'); }, 1800);
+            };
+            const fallback = () => {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                try { document.execCommand('copy'); done(); } catch { /* ignore */ }
+                ta.remove();
+            };
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(done, fallback);
+            } else {
+                fallback();
+            }
+        });
+    });
+</script>
+</body>
+</html>
