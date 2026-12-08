@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T13:36:59+00:00",
+ "updated": "2026-12-08T04:26:28+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 504,
- "count": 276,
+ "scanned": 503,
+ "count": 277,
  "tierCounts": {
-  "pure": 142,
+  "pure": 143,
   "high": 51,
   "blend": 83
  },
@@ -775,6 +775,66 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/68043"
+  },
+  {
+   "id": "76517",
+   "name": "純棉V領T恤-男",
+   "price": 179,
+   "originPrice": 199,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "短袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910eC6Zt0BiHS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048g56ZT0ciS"
+    },
+    {
+     "name": "米卡其",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ALGYTNBiH"
+    },
+    {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048PL6ZTNBEHS"
+    },
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dDGYt0BEH"
+    },
+    {
+     "name": "灰粉紫",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048GDGYt0BiH"
+    },
+    {
+     "name": "水藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486DGYtNcESS"
+    },
+    {
+     "name": "紫色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048JC6ZtNcEH"
+    },
+    {
+     "name": "復古紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487BJYtNBEH"
+    },
+    {
+     "name": "深藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bBJYT0BEH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048P5JZT0cES"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76517"
   },
   {
    "id": "72035",
@@ -4459,10 +4519,6 @@
     {
      "name": "軍綠",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BGPzsm2AS"
-    },
-    {
-     "name": "深灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pAizWm1PH"
     },
     {
      "name": "黑色",
