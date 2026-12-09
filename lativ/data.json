@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T18:36:39+00:00",
+ "updated": "2026-12-09T05:51:38+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 504,
- "count": 281,
+ "scanned": 502,
+ "count": 280,
  "tierCounts": {
-  "pure": 145,
+  "pure": 144,
   "high": 51,
   "blend": 85
  },
@@ -228,10 +228,6 @@
    "subcategory": "厚棉系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910z4XmNp3PH",
    "colors": [
-    {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048w7rmNp3PS"
-    },
     {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048z6580o3PS"
@@ -2441,30 +2437,6 @@
    "url": "https://www.lativ.com.tw/product/74764"
   },
   {
-   "id": "72824",
-   "name": "七龍珠Z印花T恤-04-男",
-   "price": 199,
-   "originPrice": 299,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "聯名授權",
-   "subcategory": "七龍珠Z",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910VunAAuxPS",
-   "colors": [
-    {
-     "name": "藍綠",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048P_nPPuMPS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/72824"
-  },
-  {
    "id": "74815",
    "name": "七龍珠Z寬版長袖印花T恤-06-男",
    "price": 350,
@@ -3015,10 +2987,6 @@
     {
      "name": "灰綠",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rMZNMCdAH"
-    },
-    {
-     "name": "藏青",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Y-Y0xCdPS"
     }
    ],
    "size": "M",
@@ -5511,10 +5479,6 @@
     {
      "name": "米卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004808i0X9GZH"
-    },
-    {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ohzN5kGYH"
     }
    ],
    "size": "M",
