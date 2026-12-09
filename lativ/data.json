@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T05:51:38+00:00",
+ "updated": "2026-12-09T21:09:45+00:00",
  "category": "男裝",
  "size": "M",
  "scanned": 502,
  "count": 280,
  "tierCounts": {
-  "pure": 144,
-  "high": 51,
+  "pure": 143,
+  "high": 52,
   "blend": 85
  },
  "tiers": [
@@ -324,6 +324,10 @@
    "subcategory": "厚磅系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910lPEn9z3AS",
    "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485Cq5yPlAH"
+    },
     {
      "name": "卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_mqXOPlAH"
@@ -1549,6 +1553,14 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048tYs21L9PS"
     },
     {
+     "name": "黃棕",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048soW11L9PS"
+    },
+    {
+     "name": "深灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ugW21L9PH"
+    },
+    {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ocC21f9AS"
     },
@@ -1719,10 +1731,6 @@
     {
      "name": "軍綠",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048C2S4FhCAS"
-    },
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BCH4nhCPH"
     }
    ],
    "size": "M",
@@ -3989,30 +3997,6 @@
    "url": "https://www.lativ.com.tw/product/70264"
   },
   {
-   "id": "71307",
-   "name": "商務防皺長袖襯衫-男",
-   "price": 590,
-   "originPrice": 690,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "襯衫類",
-   "subcategory": "商務襯衫",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910GI2YfuxAH",
-   "colors": [
-    {
-     "name": "藍色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484q2Zf_MAS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/71307"
-  },
-  {
    "id": "74379",
    "name": "商務防皺長袖襯衫-男",
    "price": 590,
@@ -4951,6 +4935,30 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72075"
+  },
+  {
+   "id": "71309",
+   "name": "商務彈性條紋長袖襯衫-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "棉 96%、彈性纖維 4%",
+   "cotton": 96.0,
+   "cottonMax": 96.0,
+   "fabric": "棉 96%、彈性纖維 4%",
+   "others": "彈性纖維 4%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "條紋系列",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910VqmfbMMAH",
+   "colors": [
+    {
+     "name": "深藍白條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048EImfbxxPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/71309"
   },
   {
    "id": "74381",
@@ -6964,6 +6972,10 @@
    "subcategory": "休閒外套",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910Uf1yOf3AH",
    "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rK-UiAZPS"
+    },
     {
      "name": "礦藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ia9zEPZPS"
