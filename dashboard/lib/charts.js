@@ -87,22 +87,53 @@ function attachTip({ svg, tip, W, pad, n, x, labels, rows, guideTop, guideBottom
 
 const signCls = v => (v > 0 ? 'up' : v < 0 ? 'down' : 'flat');
 
-/** 折線圖 */
+/** 折線圖。opts.log = true 時用對數刻度：values 為報酬率 %（例：+250 代表 3.5 倍），
+ *  畫圖時換成 log10(1 + v/100)，刻度標在 1、2、5、10 倍這類整數倍上，文字仍用 yFormat(報酬率)。 */
 export function lineChart(el, opts) {
     const draw = () => {
-        const { labels, series, yFormat = v => String(v), height = 280, dotsBelow = 12 } = opts;
+        const { labels, series, yFormat = v => String(v), height = 280, dotsBelow = 12, log = false } = opts;
         const { svg, tip, W, H } = frame(el, height);
-        const pad = { l: 48, r: 12, t: 10, b: 24 };
-        const { lo, hi, step } = niceRange(series.flatMap(s => s.values));
+        const pad = { l: 56, r: 12, t: 10, b: 24 };
+        const toY = v => (v == null || Number.isNaN(v) ? null : log ? (1 + v / 100 > 0 ? Math.log10(1 + v / 100) : null) : v);
+        const plotted = series.map(s => s.values.map(toY));
         const n = labels.length;
         const inset = n <= dotsBelow ? 16 : 0;
         const x = i => pad.l + inset + (n > 1 ? i / (n - 1) : 0.5) * (W - pad.l - pad.r - inset * 2);
-        const y = v => pad.t + (hi - v) / (hi - lo) * (H - pad.t - pad.b);
-        let body = axes({ W, H, pad, lo, hi, step, y, labels, x, yFormat });
-        for (const s of series) {
-            const pts = s.values.map((v, i) => (v == null ? null : `${x(i).toFixed(1)},${y(v).toFixed(1)}`)).filter(Boolean).join(' ');
-            body += `<polyline class="line" points="${pts}" style="stroke:${s.color}"/>`;
-            if (n <= dotsBelow) body += s.values.map((v, i) => (v == null ? '' : `<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${s.color}"/>`)).join('');
+        let lo, hi, body;
+        if (log) {
+            const vals = plotted.flat().filter(v => v != null);
+            lo = Math.min(0, ...vals); hi = Math.max(0, ...vals);
+            const span = hi - lo || 1;
+            lo -= span * 0.04; hi += span * 0.04;
+            const y = v => pad.t + (hi - v) / (hi - lo) * (H - pad.t - pad.b);
+            // 刻度候選：0.01 倍 ~ 10 萬倍的 1、2、5 序列，取落在範圍內的，太多就間隔取
+            let ticks = [];
+            for (let e = -2; e <= 5; e++) for (const m of [1, 2, 5]) {
+                const t = Math.log10(m * 10 ** e);
+                if (t >= lo && t <= hi) ticks.push(t);
+            }
+            while (ticks.length > 8) ticks = ticks.filter((_, i) => i % 2 === 0 || Math.abs(ticks[i]) < 1e-9);
+            body = '';
+            for (const t of ticks) {
+                const pct = (10 ** t - 1) * 100;
+                body += `<line class="grid ${Math.abs(t) < 1e-9 ? 'zero' : ''}" x1="${pad.l}" x2="${W - pad.r}" y1="${y(t)}" y2="${y(t)}"/>`;
+                body += `<text class="tick" x="${pad.l - 6}" y="${y(t) + 4}" text-anchor="end">${esc(yFormat(Math.round(pct)))}</text>`;
+            }
+            body += axes({ W, H, pad, lo: 0, hi: -1, step: 1, y, labels, x, yFormat });   // 只畫 x 軸文字
+            plotted.forEach((vals, k) => {
+                const pts = vals.map((v, i) => (v == null ? null : `${x(i).toFixed(1)},${y(v).toFixed(1)}`)).filter(Boolean).join(' ');
+                body += `<polyline class="line" points="${pts}" style="stroke:${series[k].color}"/>`;
+            });
+        } else {
+            const r = niceRange(series.flatMap(s => s.values));
+            lo = r.lo; hi = r.hi;
+            const y = v => pad.t + (hi - v) / (hi - lo) * (H - pad.t - pad.b);
+            body = axes({ W, H, pad, lo, hi, step: r.step, y, labels, x, yFormat });
+            for (const s of series) {
+                const pts = s.values.map((v, i) => (v == null ? null : `${x(i).toFixed(1)},${y(v).toFixed(1)}`)).filter(Boolean).join(' ');
+                body += `<polyline class="line" points="${pts}" style="stroke:${s.color}"/>`;
+                if (n <= dotsBelow) body += s.values.map((v, i) => (v == null ? '' : `<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${s.color}"/>`)).join('');
+            }
         }
         svg.innerHTML = body;
         attachTip({
