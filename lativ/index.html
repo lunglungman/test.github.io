@@ -111,6 +111,12 @@
         }
         .cot.pure { background: #6b3a1c; color: #fff; }
 
+        .lens { display: inline-flex; gap: 4px; padding: 3px; margin-bottom: 14px; border-radius: 10px; background: var(--surface-2); flex-wrap: wrap; }
+        .lens button { border: 0; background: transparent; color: var(--muted); padding: 6px 14px; border-radius: 8px; font: inherit; font-size: .88rem; cursor: pointer; white-space: nowrap; }
+        .lens button small { margin-left: 4px; opacity: .75; }
+        .lens button.active { background: var(--surface); color: var(--accent); font-weight: 700; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+        .len-tag { font-size: .72rem; padding: 0 6px; border-radius: 5px; border: 1px solid var(--border); color: var(--muted); margin-left: 4px; }
+
         .empty { text-align: center; padding: 60px 0; color: var(--muted); }
         footer { margin-top: 40px; text-align: center; font-size: .8rem; color: var(--muted); }
         footer a { color: var(--accent); }
@@ -142,6 +148,7 @@
         </div>
         <p class="stale" id="stale" hidden></p>
         <div class="tiers" id="tiers" role="tablist" aria-label="棉比例專區"></div>
+        <div class="lens" id="lens" role="tablist" aria-label="長短"></div>
         <div class="toolbar">
             <input type="search" class="search" id="q" placeholder="搜尋商品名稱（例如：polo、T恤、襯衫）">
             <select class="select" id="sort" aria-label="排序">
@@ -174,6 +181,22 @@
         const tierOf = p => p.tier || 'pure';   // 舊資料沒有 tier 欄位時視為純棉
         const inTier = p => tier === 'all' || tierOf(p) === tier;
 
+        // 長短：依商品名稱與官網分類判斷。long＝長袖／長褲（含七分、九分、外套、連帽衫、圓領衫），short＝短袖／短褲／背心／五分袖；
+        // 內褲、套裝等無法區分的歸 null，只在「全部」出現。
+        let len = 'all';
+        const LENS = [['all', '全部'], ['long', '長袖・長褲'], ['short', '短袖・短褲']];
+        function lengthOf(p) {
+            const n = p.name, sub = p.subcategory || '';
+            if (/短袖|五分袖|短褲|背心|無袖/.test(n) || /短袖|短褲/.test(sub)) return 'short';
+            if (/長袖|七分|九分|長褲|牛仔褲|束口褲|工裝褲|外套|連帽衫|圓領衫|毛衣/.test(n) || /長袖|長褲|九分|牛仔褲|束口褲|工裝褲|外套/.test(sub)) return 'long';
+            if (/套裝|內褲|四角褲|三角褲|平口/.test(n)) return null;
+            if (/T恤|polo|襯衫/i.test(n)) return 'short';     // lativ 沒寫袖長的 T恤／polo／襯衫都是短袖
+            if (p.category === '下身類') return 'long';
+            if (/上衣$|上衣-/.test(n) || /上衣|衫/.test(n)) return 'long';
+            return null;
+        }
+        const inLen = p => len === 'all' || lengthOf(p) === len;
+
         const load = (k, d) => { try { return localStorage.getItem(k) ?? d; } catch { return d; } };
         const save = (k, v) => { try { localStorage.setItem(k, v); } catch { } };
 
@@ -200,11 +223,19 @@
                     <b>${label}</b><span>${desc} · ${n(id)} 件</span></button>`).join('');
         }
 
+        function renderLens() {
+            const pool = data.products.filter(inTier);
+            $('#lens').innerHTML = LENS.map(([id, label]) => {
+                const n = id === 'all' ? pool.length : pool.filter(p => lengthOf(p) === id).length;
+                return `<button class="${id === len ? 'active' : ''}" role="tab" aria-selected="${id === len}" data-len="${id}">${label}<small>${n}</small></button>`;
+            }).join('');
+        }
+
         function render() {
             const q = $('#q').value.trim().toLowerCase();
             const saleOnly = $('#saleOnly').checked;
             const sort = $('#sort').value;
-            let list = data.products.filter(p => inTier(p) &&
+            let list = data.products.filter(p => inTier(p) && inLen(p) &&
                 (cat === 'all' || p.category === cat) &&
                 (!saleOnly || discount(p) > 0) &&
                 (!q || `${p.name} ${p.subcategory}`.toLowerCase().includes(q)));
@@ -225,7 +256,7 @@
                     </div>
                     <div class="body">
                         <span class="cat">${esc(p.category)}${p.subcategory ? ' · ' + esc(p.subcategory) : ''}</span>
-                        <span class="name">${esc(p.name)}</span>
+                        <span class="name">${esc(p.name)}${lengthOf(p) ? `<span class="len-tag">${lengthOf(p) === 'long' ? '長' : '短'}</span>` : ''}</span>
                         ${matLine(p)}
                         <div class="swatches" title="M 號有貨的顏色">
                             ${shown.map(c => `<img src="${esc(c.thumb)}" alt="${esc(c.name)}" title="${esc(c.name)}" loading="lazy">`).join('')}
@@ -243,7 +274,7 @@
 
         function renderChips() {
             const counts = {};
-            const pool = data.products.filter(inTier);
+            const pool = data.products.filter(p => inTier(p) && inLen(p));
             pool.forEach(p => { counts[p.category] = (counts[p.category] || 0) + 1; });
             const cats = [['all', '全部', pool.length], ...Object.entries(counts).map(([k, n]) => [k, k, n])];
             if (!cats.some(c => c[0] === cat)) cat = 'all';
@@ -265,6 +296,16 @@
             tier = b.dataset.tier;
             save('lativ.tier', tier);
             renderTiers();
+            renderLens();
+            renderChips();
+            render();
+        });
+        $('#lens').addEventListener('click', e => {
+            const b = e.target.closest('[data-len]');
+            if (!b) return;
+            len = b.dataset.len;
+            save('lativ.len', len);
+            renderLens();
             renderChips();
             render();
         });
@@ -286,6 +327,8 @@
             cat = load('lativ.cat', 'all');
             tier = load('lativ.tier', 'pure');
             if (!TIERS.some(t => t[0] === tier)) tier = 'pure';
+            len = load('lativ.len', 'all');
+            if (!LENS.some(t => t[0] === len)) len = 'all';
             $('#sort').value = load('lativ.sort', 'default');
             $('#summary').innerHTML = `共 <b>${data.count}</b> 件（從 ${data.scanned} 件${esc(data.category)}中篩選）· 資料更新於 ${fmt(data.updated)}`;
             const hours = (Date.now() - new Date(data.updated)) / 36e5;
@@ -294,6 +337,7 @@
                 $('#stale').textContent = `資料已經 ${Math.floor(hours)} 小時沒有更新，自動更新可能暫停了。`;
             }
             renderTiers();
+            renderLens();
             renderChips();
             render();
         })();
