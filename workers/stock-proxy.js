@@ -6,6 +6,9 @@
  * - 結果暫存幾秒，不論多少人在看，向上游的請求數都固定
  * - 上游出錯時回傳上一次的資料，並暫停一段時間再試，避免被封鎖
  *
+ * - 定時觸發（Cron Triggers）：代替不準時的 GitHub 排程，去叫 GitHub Actions 跑爬蟲。
+ *   需要加密變數 GH_DISPATCH_TOKEN（GitHub 細粒度金鑰，只給 test.github.io 的 Actions 讀寫權限）。
+ *
  * 要修改股票清單：改下面 REALTIME / OTHERS，或在 Worker 設定同名的環境變數（逗號分隔）。
  */
 
@@ -23,6 +26,12 @@ const TTL = {
 };
 
 const MAX_SYMBOLS = 20;
+
+// Cloudflare 定時器（Settings → Triggers → Cron Triggers 要設同樣的字串）→ 要觸發的 GitHub workflow
+const REPO = 'lunglungman/test.github.io';
+const SCHEDULES = {
+    '17 */3 * * *': ['lativ.yml']        // LATIV 每 3 小時
+};
 
 export default {
     async fetch(request, env, ctx) {
@@ -78,8 +87,28 @@ export default {
             if (stale) return withCors(stale, cors, { stale: true, error: String(err.message || err) });
             return json({ error: String(err.message || err) }, 502, cors);
         }
+    },
+
+    async scheduled(event, env, ctx) {
+        const files = SCHEDULES[event.cron] || [];
+        if (!env.GH_DISPATCH_TOKEN) { console.log('缺少 GH_DISPATCH_TOKEN'); return; }
+        for (const file of files) ctx.waitUntil(dispatch(file, env.GH_DISPATCH_TOKEN));
     }
 };
+
+async function dispatch(file, token) {
+    const res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${file}/dispatches`, {
+        method: 'POST',
+        headers: {
+            Authorization: `Bearer ${token}`,
+            Accept: 'application/vnd.github+json',
+            'User-Agent': 'stock-proxy-cron',
+            'X-GitHub-Api-Version': '2022-11-28'
+        },
+        body: JSON.stringify({ ref: 'main' })
+    });
+    console.log(`觸發 ${file}：${res.status}`);   // 204 代表成功
+}
 
 /* ---------- 資料來源 ---------- */
 
