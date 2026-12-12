@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T12:17:47+00:00",
+ "updated": "2026-12-12T14:51:52+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 504,
- "count": 278,
+ "scanned": 503,
+ "count": 276,
  "tierCounts": {
-  "pure": 142,
+  "pure": 140,
   "high": 51,
   "blend": 85
  },
@@ -2701,30 +2701,6 @@
    "url": "https://www.lativ.com.tw/product/73298"
   },
   {
-   "id": "75110",
-   "name": "動物長袖印花T恤-男",
-   "price": 390,
-   "originPrice": 399,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "台灣",
-   "category": "聯名授權",
-   "subcategory": "創意設計",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910wdFUxk-AH",
-   "colors": [
-    {
-     "name": "淺麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048oHnUx9hAS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/75110"
-  },
-  {
    "id": "75106",
    "name": "咖啡生活長袖印花T恤-男",
    "price": 350,
@@ -4215,30 +4191,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72623"
-  },
-  {
-   "id": "70197",
-   "name": "牛津修身長袖襯衫-男",
-   "price": 450,
-   "originPrice": 499,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "襯衫類",
-   "subcategory": "牛津襯衫",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910DMUxMO7YS",
-   "colors": [
-    {
-     "name": "白色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048m3sM9jQYS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/70197"
   },
   {
    "id": "74346",
@@ -6908,10 +6860,6 @@
    "subcategory": "休閒外套",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910Uf1yOf3AH",
    "colors": [
-    {
-     "name": "淺麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rK-UiAZPS"
-    },
     {
      "name": "礦藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ia9zEPZPS"
