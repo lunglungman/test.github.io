@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T06:17:46+00:00",
+ "updated": "2026-12-12T09:17:46+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 501,
- "count": 277,
+ "scanned": 505,
+ "count": 278,
  "tierCounts": {
-  "pure": 141,
+  "pure": 142,
   "high": 51,
   "blend": 85
  },
@@ -3241,6 +3241,30 @@
    "url": "https://www.lativ.com.tw/product/75145"
   },
   {
+   "id": "73249",
+   "name": "大人的圖鑑厚版印花T恤-10-男",
+   "price": 249,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "大人的圖鑑",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Z3oxfWMAS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487UpxfsxPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/73249"
+  },
+  {
    "id": "74076",
    "name": "大人的圖鑑長袖印花T恤-01-男",
    "price": 350,
@@ -5228,6 +5252,10 @@
    "subcategory": "內褲系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910kTuICAlAH",
    "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048OtuICAdAH"
+    },
     {
      "name": "麻花藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048j5dIDAlPS"
