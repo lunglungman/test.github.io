@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-13T12:17:52+00:00",
+ "updated": "2026-12-13T15:17:47+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 497,
- "count": 277,
+ "scanned": 496,
+ "count": 276,
  "tierCounts": {
   "pure": 141,
   "high": 51,
-  "blend": 85
+  "blend": 84
  },
  "tiers": [
   {
@@ -5403,10 +5403,6 @@
     {
      "name": "米卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004808i0X9GZH"
-    },
-    {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ohzN5kGYH"
     }
    ],
    "size": "M",
@@ -7907,30 +7903,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74100"
-  },
-  {
-   "id": "70795",
-   "name": "復古汽車刷毛印花連帽衫-男",
-   "price": 450,
-   "originPrice": 690,
-   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
-   "cotton": 60.0,
-   "cottonMax": 60.0,
-   "fabric": "棉 60%、聚酯纖維 40%",
-   "others": "聚酯纖維 40%",
-   "tier": "blend",
-   "origin": "中國",
-   "category": "聯名授權",
-   "subcategory": "創意設計",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910KzR0_ANZS",
-   "colors": [
-    {
-     "name": "深灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800481zR0uA0YH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/70795"
   },
   {
    "id": "75117",
