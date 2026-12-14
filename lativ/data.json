@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:17:47+00:00",
+ "updated": "2026-12-14T06:17:47+00:00",
  "category": "男裝",
  "size": "M",
  "scanned": 497,
@@ -5280,6 +5280,10 @@
    "subcategory": "內褲系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910ntY1QPlPH",
    "colors": [
+    {
+     "name": "灰色條",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HWZ1VAlPS"
+    },
     {
      "name": "黑灰條",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jLA2VPdPH"
