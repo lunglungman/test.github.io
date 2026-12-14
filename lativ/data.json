@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T00:17:46+00:00",
+ "updated": "2026-12-14T03:17:47+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 496,
- "count": 276,
+ "scanned": 497,
+ "count": 277,
  "tierCounts": {
-  "pure": 141,
+  "pure": 142,
   "high": 51,
   "blend": 84
  },
@@ -1679,6 +1679,30 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74432"
+  },
+  {
+   "id": "74290",
+   "name": "純棉長袖polo衫-男",
+   "price": 490,
+   "originPrice": 499,
+   "material": "主布：棉 100%\n羅紋：棉 71%、聚酯纖維 29%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "越南",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910IjST8u7AH",
+   "colors": [
+    {
+     "name": "深灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hr6VqFQPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74290"
   },
   {
    "id": "75321",
