@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:17:47+00:00",
+ "updated": "2026-12-15T06:17:47+00:00",
  "category": "男裝",
  "size": "M",
  "scanned": 501,
@@ -311,7 +311,7 @@
   {
    "id": "72233",
    "name": "純棉厚寬版口袋五分袖T恤-男",
-   "price": 249,
+   "price": 220,
    "originPrice": 299,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -339,7 +339,7 @@
   {
    "id": "72236",
    "name": "純棉厚寬版拉鍊袋五分袖T恤-男",
-   "price": 250,
+   "price": 260,
    "originPrice": 350,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -535,7 +535,7 @@
   {
    "id": "72408",
    "name": "純棉網眼條紋polo衫-男",
-   "price": 399,
+   "price": 370,
    "originPrice": 499,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -655,7 +655,7 @@
   {
    "id": "72128",
    "name": "竹節棉亨利領T恤-男",
-   "price": 249,
+   "price": 220,
    "originPrice": 299,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -793,12 +793,28 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048JC6ZtNcEH"
     },
     {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_J6Yt0BES"
+    },
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048leGYTNciS"
+    },
+    {
+     "name": "麻花深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048zcJYt0BES"
+    },
+    {
      "name": "復古紅",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487BJYtNBEH"
     },
     {
      "name": "深藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bBJYT0BEH"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800488lJZtNBEH"
     },
     {
      "name": "黑色",
@@ -941,12 +957,28 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048gfKFj0cEH"
     },
     {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048_Qwnj0cEH"
+    },
+    {
+     "name": "麻花深藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sTKF70cES"
+    },
+    {
+     "name": "復古藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048mS3Fj0cES"
+    },
+    {
      "name": "復古紅",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AYgn70BiS"
     },
     {
      "name": "深藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048DfgFj0BiS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HQ3n7NBiS"
     },
     {
      "name": "黑色",
@@ -1323,7 +1355,7 @@
   {
    "id": "74299",
    "name": "磨毛柔棉高領長袖T恤-男",
-   "price": 330,
+   "price": 299,
    "originPrice": 350,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -1715,7 +1747,7 @@
   {
    "id": "68678",
    "name": "卡其短褲-男",
-   "price": 330,
+   "price": 335,
    "originPrice": 450,
    "material": "主布：棉 100%\n腰內貼：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
    "cotton": 100.0,
@@ -2043,7 +2075,7 @@
   {
    "id": "74931",
    "name": "LINE FRIENDS拉克蘭七分袖印花T恤-02-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2067,7 +2099,7 @@
   {
    "id": "74774",
    "name": "LINE FRIENDS長袖印花T恤-01-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2123,7 +2155,7 @@
   {
    "id": "74768",
    "name": "漫威系列長袖印花T恤-02-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2147,7 +2179,7 @@
   {
    "id": "74765",
    "name": "漫威系列長袖印花T恤-03-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2271,7 +2303,7 @@
   {
    "id": "74817",
    "name": "STAR WARS系列寬版長袖印花T恤-07-男",
-   "price": 350,
+   "price": 335,
    "originPrice": 450,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2295,7 +2327,7 @@
   {
    "id": "74761",
    "name": "STAR WARS系列長袖印花T恤-03-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2319,7 +2351,7 @@
   {
    "id": "74762",
    "name": "STAR WARS系列長袖印花T恤-04-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2367,7 +2399,7 @@
   {
    "id": "74764",
    "name": "STAR WARS系列長袖印花T恤-06-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2391,7 +2423,7 @@
   {
    "id": "74815",
    "name": "七龍珠Z寬版長袖印花T恤-06-男",
-   "price": 350,
+   "price": 335,
    "originPrice": 450,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2415,7 +2447,7 @@
   {
    "id": "74755",
    "name": "七龍珠Z長袖印花T恤-01-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2559,7 +2591,7 @@
   {
    "id": "75331",
    "name": "七龍珠大魔長袖印花T恤-02-男",
-   "price": 350,
+   "price": 335,
    "originPrice": 450,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2607,7 +2639,7 @@
   {
    "id": "74773",
    "name": "Jurassic World長袖印花T恤-02-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2655,7 +2687,7 @@
   {
    "id": "74772",
    "name": "Jurassic World長袖印花T恤-05-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2751,7 +2783,7 @@
   {
    "id": "75107",
    "name": "山景長袖印花T恤-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2799,7 +2831,7 @@
   {
    "id": "75116",
    "name": "文字寬版長袖印花T恤-03-男",
-   "price": 390,
+   "price": 335,
    "originPrice": 450,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2823,7 +2855,7 @@
   {
    "id": "74939",
    "name": "文字長袖印花T恤-01-男",
-   "price": 350,
+   "price": 390,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -2967,7 +2999,7 @@
   {
    "id": "75454",
    "name": "荒野行旅厚磅連帽印花T恤-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 100%\n羅紋：棉 70%、聚酯纖維 30%\n帽裡：棉 100%",
    "cotton": 100.0,
@@ -2991,7 +3023,7 @@
   {
    "id": "75108",
    "name": "貓咪拳擊長袖印花T恤-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3239,7 +3271,7 @@
   {
    "id": "74077",
    "name": "大人的圖鑑長袖印花T恤-02-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3335,7 +3367,7 @@
   {
    "id": "74081",
    "name": "航海王長袖印花T恤-03-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3359,7 +3391,7 @@
   {
    "id": "74082",
    "name": "航海王長袖印花T恤-04-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3407,7 +3439,7 @@
   {
    "id": "74820",
    "name": "蠟筆小新拉克蘭七分袖印花T恤-01-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3535,7 +3567,7 @@
   {
    "id": "74933",
    "name": "超人力霸王長袖印花T恤-02-男",
-   "price": 350,
+   "price": 335,
    "originPrice": 450,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3583,7 +3615,7 @@
   {
    "id": "74935",
    "name": "超人力霸王長袖印花T恤-06-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3607,7 +3639,7 @@
   {
    "id": "74932",
    "name": "超人力霸王長袖電繡T恤-01-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3631,7 +3663,7 @@
   {
    "id": "74938",
    "name": "迪士尼系列長袖印花T恤-01-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3655,7 +3687,7 @@
   {
    "id": "74936",
    "name": "迪士尼系列長袖印花T恤-02-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3679,7 +3711,7 @@
   {
    "id": "74937",
    "name": "迪士尼系列長袖印花T恤-05-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -4023,7 +4055,7 @@
   {
    "id": "75328",
    "name": "法蘭絨格紋寬版連帽長袖襯衫-男",
-   "price": 750,
+   "price": 690,
    "originPrice": 790,
    "material": "主布：棉 100%\n帽子：棉 100%\n帽裡：棉 100%",
    "cotton": 100.0,
@@ -4443,7 +4475,7 @@
   {
    "id": "68673",
    "name": "棉質工裝束口褲-男",
-   "price": 690,
+   "price": 590,
    "originPrice": 790,
    "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
    "cotton": 98.0,
@@ -4547,7 +4579,7 @@
   {
    "id": "72113",
    "name": "棉質工裝七分褲-男",
-   "price": 550,
+   "price": 515,
    "originPrice": 690,
    "material": "主布：棉 98%、彈性纖維 2%\n袋布：聚酯纖維 65%、棉 35%",
    "cotton": 98.0,
@@ -4671,7 +4703,7 @@
   {
    "id": "72197",
    "name": "牛仔短褲-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 98%、彈性纖維 (萊卡®) 2%\n袋布：聚酯纖維 65%、棉 35%",
    "cotton": 98.0,
@@ -4831,7 +4863,7 @@
   {
    "id": "72075",
    "name": "商務彈性條紋短袖襯衫-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "棉 96%、彈性纖維 4%",
    "cotton": 96.0,
@@ -5031,7 +5063,7 @@
   {
    "id": "72074",
    "name": "商務彈性短袖襯衫-男",
-   "price": 399,
+   "price": 370,
    "originPrice": 499,
    "material": "棉 96%、彈性纖維 4%",
    "cotton": 96.0,
@@ -5447,7 +5479,7 @@
   {
    "id": "74943",
    "name": "LINE FRIENDS毛圈印花圓領衫-02-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5471,7 +5503,7 @@
   {
    "id": "74109",
    "name": "漫威系列毛圈印花圓領衫-02-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5519,7 +5551,7 @@
   {
    "id": "74107",
    "name": "七龍珠Z毛圈印花圓領衫-05-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5567,7 +5599,7 @@
   {
    "id": "75004",
    "name": "文字毛圈印花圓領衫-01-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5639,7 +5671,7 @@
   {
    "id": "75146",
    "name": "史努比系列毛圈印花圓領衫-02-男",
-   "price": 550,
+   "price": 490,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5687,7 +5719,7 @@
   {
    "id": "74104",
    "name": "航海王毛圈印花圓領衫-01-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5711,7 +5743,7 @@
   {
    "id": "74110",
    "name": "蠟筆小新毛圈印花圓領衫-02-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5735,7 +5767,7 @@
   {
    "id": "74944",
    "name": "超人力霸王毛圈印花圓領衫-01-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -5915,7 +5947,7 @@
   {
    "id": "74228",
    "name": "毛絨束口長褲-男",
-   "price": 650,
+   "price": 590,
    "originPrice": 690,
    "material": "表面：棉 78%、聚酯纖維 22%\n內面：聚酯纖維 100%\n羅紋：棉 97%、彈性纖維 3%",
    "cotton": 78.0,
@@ -5999,7 +6031,7 @@
   {
    "id": "68136",
    "name": "快乾棉V領T恤-男",
-   "price": 159,
+   "price": 140,
    "originPrice": 190,
    "material": "棉 76%、聚酯纖維 24%",
    "cotton": 76.0,
@@ -6105,12 +6137,20 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-cbn7NciS"
     },
     {
+     "name": "深灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Nlbn7NcES"
+    },
+    {
      "name": "藏青",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uXbnj0BiH"
     },
     {
      "name": "深栗紫",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485sbF70cES"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048qGvFj0BEH"
     },
     {
      "name": "黑色",
@@ -6201,6 +6241,10 @@
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910kgGFjNcEH",
    "colors": [
     {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Xy6F7NciH"
+    },
+    {
      "name": "暖黃",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487PGnj0BiH"
     },
@@ -6243,6 +6287,14 @@
     {
      "name": "深栗紫",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YDtnjNciS"
+    },
+    {
+     "name": "深麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048tJtF70cEH"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HSIF7NciS"
     }
    ],
    "size": "M",
@@ -6251,7 +6303,7 @@
   {
    "id": "72893",
    "name": "棉麻休閒長褲-男",
-   "price": 550,
+   "price": 515,
    "originPrice": 690,
    "material": "【麻花深藍】\n主布：棉 77%、亞麻 15%、聚酯纖維 8%\n袋布：聚酯纖維 65%、棉 35%\n【其餘各色】\n主布：棉 74%、亞麻 15%、聚酯纖維 11%\n袋布：聚酯纖維 65%、棉 35%",
    "cotton": 74.0,
@@ -6287,7 +6339,7 @@
   {
    "id": "72388",
    "name": "涼感棉質襯衫式polo衫-男",
-   "price": 399,
+   "price": 370,
    "originPrice": 499,
    "material": "棉 73%、聚酯纖維 27%",
    "cotton": 73.0,
@@ -6419,7 +6471,7 @@
   {
    "id": "72149",
    "name": "快乾棉休閒套裝-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "上衣\n棉 71%、聚酯纖維 25%、彈性纖維 4%\n褲子\n棉 71%、聚酯纖維 25%、彈性纖維 4%",
    "cotton": 71.0,
@@ -6511,7 +6563,7 @@
   {
    "id": "68137",
    "name": "快乾棉羅紋背心-男",
-   "price": 159,
+   "price": 140,
    "originPrice": 190,
    "material": "棉 67%、聚酯纖維 33%",
    "cotton": 67.0,
@@ -6639,7 +6691,7 @@
   {
    "id": "72162",
    "name": "棉麻立領長袖襯衫-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "棉 66%、亞麻 34%",
    "cotton": 66.0,
@@ -6871,7 +6923,7 @@
   {
    "id": "72146",
    "name": "快乾棉抗UV立領外套-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "棉 62%、聚酯纖維 38%",
    "cotton": 62.0,
@@ -6931,7 +6983,7 @@
   {
    "id": "72145",
    "name": "快乾棉抗UV連帽外套-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "棉 62%、聚酯纖維 38%",
    "cotton": 62.0,
@@ -7299,7 +7351,7 @@
   {
    "id": "74641",
    "name": "麻花圓領毛衣-男",
-   "price": 590,
+   "price": 515,
    "originPrice": 690,
    "material": "棉 60%、亞克力纖維 38%、尼龍 1%、彈性纖維 1%",
    "cotton": 60.0,
@@ -7387,7 +7439,7 @@
   {
    "id": "70606",
    "name": "毛絨連帽外套-男",
-   "price": 690,
+   "price": 590,
    "originPrice": 790,
    "material": "表布：棉 60%、聚酯纖維 40%\n裡布：聚酯纖維 100%\n羅紋：棉 97%、彈性纖維 3%",
    "cotton": 60.0,
@@ -7463,7 +7515,7 @@
   {
    "id": "74822",
    "name": "舒適西裝外套-男",
-   "price": 1190,
+   "price": 1090,
    "originPrice": 1290,
    "material": "表布：棉 60%、聚酯纖維 40%\n裡布：聚酯纖維 100%",
    "cotton": 60.0,
@@ -7491,7 +7543,7 @@
   {
    "id": "74103",
    "name": "LINE FRIENDS刷毛印花連帽衫-01-男",
-   "price": 590,
+   "price": 515,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -7515,7 +7567,7 @@
   {
    "id": "74094",
    "name": "漫威系列刷毛印花圓領衫-01-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -7563,7 +7615,7 @@
   {
    "id": "74101",
    "name": "漫威系列刷毛印花連帽衫-05-男",
-   "price": 590,
+   "price": 550,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -7587,7 +7639,7 @@
   {
    "id": "74183",
    "name": "S.W.SMILEY®刷毛印花織帶連帽衫-04-男",
-   "price": 650,
+   "price": 590,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -7635,7 +7687,7 @@
   {
    "id": "74087",
    "name": "S.W.SMILEY®刷毛電繡圓領衫-05-男",
-   "price": 550,
+   "price": 490,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -7659,7 +7711,7 @@
   {
    "id": "74167",
    "name": "S.W.SMILEY®配色印花刷毛連帽衫-男",
-   "price": 650,
+   "price": 590,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%\n帽裡：棉 60%、聚酯纖維 40%",
    "cotton": 60.0,
@@ -7879,7 +7931,7 @@
   {
    "id": "74100",
    "name": "七龍珠大魔刷毛印花連帽衫-01-男",
-   "price": 590,
+   "price": 515,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -7931,7 +7983,7 @@
   {
    "id": "74998",
    "name": "文字刷毛印花連帽衫-04-男",
-   "price": 590,
+   "price": 550,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8011,7 +8063,7 @@
   {
    "id": "74099",
    "name": "可口可樂刷毛印花連帽衫-03-男",
-   "price": 590,
+   "price": 550,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8035,7 +8087,7 @@
   {
    "id": "74098",
    "name": "可口可樂刷毛電繡連帽衫-02-男",
-   "price": 590,
+   "price": 515,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8059,7 +8111,7 @@
   {
    "id": "75121",
    "name": "史努比系列刷毛印花圓領衫-15-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8083,7 +8135,7 @@
   {
    "id": "75148",
    "name": "史努比系列刷毛印花圓領衫-17-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8107,7 +8159,7 @@
   {
    "id": "75149",
    "name": "史努比系列刷毛印花織帶連帽衫-01-男",
-   "price": 650,
+   "price": 590,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8131,7 +8183,7 @@
   {
    "id": "75003",
    "name": "皮克斯系列刷毛電繡圓領衫-01-男",
-   "price": 590,
+   "price": 485,
    "originPrice": 650,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8155,7 +8207,7 @@
   {
    "id": "74086",
    "name": "航海王刷毛印花圓領衫-03-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8179,7 +8231,7 @@
   {
    "id": "74096",
    "name": "航海王刷毛印花連帽衫-02-男",
-   "price": 590,
+   "price": 550,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8203,7 +8255,7 @@
   {
    "id": "74095",
    "name": "蠟筆小新刷毛印花圓領衫-01-男",
-   "price": 450,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8227,7 +8279,7 @@
   {
    "id": "74102",
    "name": "蠟筆小新刷毛印花連帽衫-03-男",
-   "price": 490,
+   "price": 399,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8251,7 +8303,7 @@
   {
    "id": "74946",
    "name": "超人力霸王刷毛電繡連帽衫-05-男",
-   "price": 590,
+   "price": 515,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -8299,7 +8351,7 @@
   {
    "id": "74997",
    "name": "迪士尼系列刷毛壓印連帽衫-02-男",
-   "price": 590,
+   "price": 515,
    "originPrice": 690,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
