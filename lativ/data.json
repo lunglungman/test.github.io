@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T12:18:26+00:00",
+ "updated": "2026-12-16T15:17:47+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 545,
- "count": 275,
+ "scanned": 540,
+ "count": 273,
  "tierCounts": {
-  "pure": 139,
-  "high": 52,
+  "pure": 138,
+  "high": 51,
   "blend": 84
  },
  "tiers": [
@@ -163,30 +163,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72410"
-  },
-  {
-   "id": "64355",
-   "name": "純棉網眼抽皺polo衫-男",
-   "price": 233,
-   "originPrice": 350,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "上衣類",
-   "subcategory": "polo系列",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910fZ1jHpYYS",
-   "colors": [
-    {
-     "name": "桔紅",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048epO7SpZYH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/64355"
   },
   {
    "id": "74231",
@@ -4863,30 +4839,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72075"
-  },
-  {
-   "id": "71309",
-   "name": "商務彈性條紋長袖襯衫-男",
-   "price": 590,
-   "originPrice": 690,
-   "material": "棉 96%、彈性纖維 4%",
-   "cotton": 96.0,
-   "cottonMax": 96.0,
-   "fabric": "棉 96%、彈性纖維 4%",
-   "others": "彈性纖維 4%",
-   "tier": "high",
-   "origin": "中國",
-   "category": "上衣類",
-   "subcategory": "條紋系列",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910VqmfbMMAH",
-   "colors": [
-    {
-     "name": "深藍白條",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048EImfbxxPH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/71309"
   },
   {
    "id": "74381",
