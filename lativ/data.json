@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:17:47+00:00",
+ "updated": "2026-12-17T19:46:13+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 540,
- "count": 308,
+ "scanned": 539,
+ "count": 307,
  "tierCounts": {
-  "pure": 173,
+  "pure": 172,
   "high": 51,
   "blend": 84
  },
@@ -3023,30 +3023,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74772"
-  },
-  {
-   "id": "73298",
-   "name": "動物印花T恤-01-男",
-   "price": 199,
-   "originPrice": 299,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "聯名授權",
-   "subcategory": "創意設計",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910EDp32fMAH",
-   "colors": [
-    {
-     "name": "米杏",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800487Wpg2fMPS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/73298"
   },
   {
    "id": "75106",
