@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T06:17:51+00:00",
+ "updated": "2026-12-18T09:17:54+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 538,
- "count": 313,
+ "scanned": 540,
+ "count": 315,
  "tierCounts": {
-  "pure": 178,
+  "pure": 180,
   "high": 51,
   "blend": 84
  },
@@ -1689,6 +1689,30 @@
    "url": "https://www.lativ.com.tw/product/74432"
   },
   {
+   "id": "75324",
+   "name": "棉質寬版工裝長褲-男",
+   "price": 790,
+   "originPrice": 790,
+   "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "寬褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910jXXZ_kNPH",
+   "colors": [
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048C2S4FhCAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75324"
+  },
+  {
    "id": "75321",
    "name": "寬版打褶牛仔褲-男",
    "price": 750,
@@ -3047,6 +3071,30 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74772"
+  },
+  {
+   "id": "75110",
+   "name": "動物長袖印花T恤-男",
+   "price": 390,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910wdFUxk-AH",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048oHnUx9hAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75110"
   },
   {
    "id": "75106",
