@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T06:17:52+00:00",
+ "updated": "2026-12-19T09:17:54+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 538,
+ "scanned": 542,
  "count": 314,
  "tierCounts": {
   "pure": 179,
@@ -180,6 +180,10 @@
    "subcategory": "厚棉系列",
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910z4XmNp3PH",
    "colors": [
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484Z5mNogAS"
+    },
     {
      "name": "黑色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048kHL80pgPS"
