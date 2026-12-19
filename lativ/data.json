@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T12:18:38+00:00",
+ "updated": "2026-12-19T15:17:49+00:00",
  "category": "男裝",
  "size": "M",
- "scanned": 546,
- "count": 317,
+ "scanned": 545,
+ "count": 314,
  "tierCounts": {
-  "pure": 182,
+  "pure": 179,
   "high": 51,
   "blend": 84
  },
@@ -163,30 +163,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72410"
-  },
-  {
-   "id": "74231",
-   "name": "毛圈家居套裝-男",
-   "price": 750,
-   "originPrice": 790,
-   "material": "上衣\n主布：棉 100%\n羅紋：棉 82%、聚酯纖維 18%\n褲子\n主布：棉 100%\n羅紋：棉 82%、聚酯纖維 18%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "上衣類",
-   "subcategory": "厚棉系列",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910z4XmNp3PH",
-   "colors": [
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048kHL80pgPS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/74231"
   },
   {
    "id": "73397",
@@ -835,10 +811,6 @@
     {
      "name": "淺水藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486pHUWm2PS"
-    },
-    {
-     "name": "藍色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q6Hzsm1AS"
     },
     {
      "name": "卡其",
@@ -1687,30 +1659,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74432"
-  },
-  {
-   "id": "75324",
-   "name": "棉質寬版工裝長褲-男",
-   "price": 790,
-   "originPrice": 790,
-   "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "下身類",
-   "subcategory": "寬褲",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910jXXZ_kNPH",
-   "colors": [
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BCH4nhCPH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/75324"
   },
   {
    "id": "75321",
@@ -3095,30 +3043,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/73298"
-  },
-  {
-   "id": "75110",
-   "name": "動物長袖印花T恤-男",
-   "price": 390,
-   "originPrice": 399,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "台灣",
-   "category": "聯名授權",
-   "subcategory": "創意設計",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910wdFUxk-AH",
-   "colors": [
-    {
-     "name": "淺麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048oHnUx9hAS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/75110"
   },
   {
    "id": "75106",
@@ -5559,10 +5483,6 @@
     {
      "name": "軍綠",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BGPzsm2AS"
-    },
-    {
-     "name": "深灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pAizWm1PH"
     },
     {
      "name": "黑色",
