@@ -34,8 +34,11 @@ HAZARDS = [  # (代號, 中文, 關鍵字正規表示式)
     ("mycotoxin", "黴菌毒素", r"黃麴|黴菌毒素|赭麴|棒麴|伏馬|aflatoxin|mycotoxin|ochratoxin|patulin|黴"),
     ("metal", "重金屬", r"鉛|鎘|汞|砷|錫|重金屬|lead|cadmium|mercury|arsenic"),
     ("allergen", "過敏原", r"過敏|未標示.*(乳|蛋|花生|堅果|大豆|麩質|小麥|蝦|蟹|芝麻)|undeclared|allergen|milk|peanut|tree nut|soy|wheat|egg|sesame|gluten|shellfish"),
-    ("additive", "添加物", r"防腐劑|己二烯酸|苯甲酸|二氧化硫|色素|甜味劑|甜精|環己基|過氧化氫|硼砂|順丁烯|添加物|蘇丹|preservative|sulfite|additive|colou?r|dye"),
-    ("foreign", "異物", r"異物|金屬片|玻璃|塑膠|foreign (object|material)|metal fragment|glass|plastic"),
+    ("contaminant", "污染物", r"縮水甘油|單氯丙二醇|3-?MCPD|戴奧辛|多氯聯苯|多環芳香烴|苯駢芘|丙烯醯胺|三聚氰胺|glycidyl|dioxin|benzo|acrylamide|melamine"),
+    ("drug", "違法藥物", r"西地那非|他達拉非|sildenafil|tadalafil|sibutramine|西布曲明|undeclared drug|藥品成分"),
+    ("container", "容器具", r"溶出試驗|蒸發殘渣|高錳酸鉀消耗量|容器|器具|包材"),
+    ("additive", "添加物", r"防腐劑|己二烯酸|苯甲酸|二氧化硫|色素|甜味劑|甜精|環己基|過氧化氫|硼砂|順丁烯|添加物|蘇丹|第三丁基氫醌|二丁基羥基甲苯|丁基羥基甲氧苯|抗氧化劑|BHT|TBHQ|preservative|sulfite|additive|colou?r|dye"),
+    ("foreign", "異物／物理危害", r"異物|金屬片|玻璃|塑膠|foreign (object|material)|metal (fragment|shaving)|glass|plastic|choking"),
     ("label", "標示", r"標示|label|misbrand"),
 ]
 HAZARD_NAMES = {k: n for k, n, _ in HAZARDS} | {"other": "其他"}
