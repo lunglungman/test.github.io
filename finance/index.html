@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>財務自由試算 · 我的工具箱</title>
+    <style>
+        :root {
+            --bg: #f4f6f5; --surface: #fff; --surface-2: #eef2f1; --border: #dbe2e0;
+            --text: #1d2a2c; --muted: #63716f; --c: #2d6b5e; --c-soft: #e2efeb;
+            --s1: #b4532a; --s2: #2d6b5e; --s3: #1f5fa8; --target: #6d4bc4;
+            color-scheme: light;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111716; --surface: #182120; --surface-2: #1f2a29; --border: #2c3a38;
+                --text: #e4ecea; --muted: #92a19e; --c: #6fbfab; --c-soft: #1d3530;
+                --s1: #e58e62; --s2: #6fbfab; --s3: #6ea8ec; --target: #b49cf0;
+                color-scheme: dark;
+            }
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+        main { max-width: 1000px; margin: 0 auto; padding: 28px 18px 48px; }
+        a { color: var(--c); }
+        .back { display: inline-block; margin-bottom: 14px; text-decoration: none; font-size: .9rem; }
+        h1 { margin: 0; font-size: 1.7rem; }
+        .sub { margin: 4px 0 20px; color: var(--muted); font-size: .9rem; }
+        .layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 18px; align-items: start; }
+        .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; }
+        .panel h2 { margin: 0 0 10px; font-size: 1rem; }
+        .field { display: grid; grid-template-columns: 1fr 112px; align-items: center; gap: 8px; margin: 8px 0; font-size: .9rem; }
+        .field small { display: block; color: var(--muted); font-size: .76rem; line-height: 1.3; }
+        .field .in { display: flex; align-items: center; gap: 4px; }
+        .field input { width: 100%; padding: 6px 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); color: var(--text); font: inherit; text-align: right; font-variant-numeric: tabular-nums; }
+        .field .u { color: var(--muted); font-size: .8rem; width: 22px; }
+        hr { border: 0; border-top: 1px solid var(--border); margin: 12px 0; }
+        .kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+        .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; border-top: 4px solid var(--k); }
+        .kpi span { font-size: .8rem; color: var(--muted); }
+        .kpi b { display: block; font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+        .kpi em { font-style: normal; font-size: .8rem; color: var(--muted); }
+        .chart { width: 100%; height: auto; display: block; }
+        .chart .grid { stroke: var(--border); }
+        .chart .tick { fill: var(--muted); font-size: 11px; }
+        .chart .line { fill: none; stroke-width: 2.2; }
+        .chart .tgt { fill: none; stroke: var(--target); stroke-width: 1.6; stroke-dasharray: 5 4; }
+        .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: .8rem; color: var(--muted); margin-top: 6px; }
+        .legend i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 5px; background: var(--k); }
+        .legend i.dash { background: repeating-linear-gradient(90deg, var(--target) 0 5px, transparent 5px 8px); }
+        .scroll { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: .86rem; font-variant-numeric: tabular-nums; }
+        th, td { padding: 6px 8px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+        th { color: var(--muted); font-weight: 600; font-size: .78rem; }
+        th:first-child, td:first-child { text-align: left; }
+        tr.fi td { font-weight: 700; color: var(--c); }
+        .note { font-size: .8rem; color: var(--muted); margin-top: 14px; }
+        .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); border-radius: 8px; padding: 5px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+        @media (max-width: 760px) {
+            .layout { grid-template-columns: 1fr; }
+            .kpis { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <a class="back" href="../">← 回工具箱</a>
+    <h1>財務自由試算</h1>
+    <p class="sub">輸入目前的收支與資產，看看幾歲能靠投資收入支付生活費。數字只存在這台裝置的瀏覽器裡，不會上傳。</p>
+
+    <div class="layout">
+        <form class="panel" id="form" autocomplete="off">
+            <h2>你的狀況</h2>
+            <div id="fields"></div>
+            <hr>
+            <button type="button" class="btn" id="reset">恢復預設值</button>
+        </form>
+        <section>
+            <div class="kpis" id="kpis"></div>
+            <div class="panel">
+                <h2>資產變化（換算成今天的幣值）</h2>
+                <svg class="chart" id="chart" viewBox="0 0 640 300" role="img" aria-label="資產變化圖"></svg>
+                <div class="legend" id="legend"></div>
+            </div>
+            <div class="panel" style="margin-top:14px">
+                <h2>基準情境逐年明細（今天幣值，萬元）</h2>
+                <div class="scroll"><table id="table"></table></div>
+            </div>
+            <p class="note">
+                計算方式：每年資產 ×（1＋報酬率）＋每年結餘；收入每年依「薪資成長」增加，支出依「通膨」增加。
+                財務自由目標＝退休後每年支出 ÷ 提領率（常見用 4%）。三個情境是報酬率 −2%、原設定、＋2%。
+                這是簡化試算，未計稅、保險、勞保與勞退年金、房貸等，結果只供規劃參考，不是投資建議。
+            </p>
+        </section>
+    </div>
+</main>
+<script>
+(() => {
+    const KEY = 'finance.inputs';
+    const FIELDS = [
+        ['age', '目前年齡', '歲', 30, '', 1],
+        ['assets', '目前可投資資產', '萬', 100, '存款、股票、基金等', 1],
+        ['income', '每月稅後收入', '萬', 6, '', 0.1],
+        ['expense', '每月生活支出', '萬', 3.5, '', 0.1],
+        ['growth', '薪資每年成長', '%', 2, '', 0.1],
+        ['ret', '投資年報酬率', '%', 6, '扣掉費用後的長期平均', 0.1],
+        ['inflation', '通膨', '%', 2, '台灣長期約 1.5–2%', 0.1],
+        ['retireSpend', '退休後每月支出', '萬', 4, '以今天的幣值計算', 0.1],
+        ['wr', '提領率', '%', 4, '每年從資產拿出多少比例', 0.1],
+        ['stopWork', '最晚工作到', '歲', 65, '之後不再有薪資收入', 1],
+    ];
+    const DEFAULTS = Object.fromEntries(FIELDS.map(f => [f[0], f[3]]));
+    const load = () => { try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { return { ...DEFAULTS }; } };
+    const save = v => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch { } };
+    let v = load();
+
+    const $ = s => document.querySelector(s);
+    $('#fields').innerHTML = FIELDS.map(([k, label, unit, , hint, step]) => `
+        <label class="field"><span>${label}${hint ? `<small>${hint}</small>` : ''}</span>
+            <span class="in"><input type="number" inputmode="decimal" step="${step}" data-k="${k}" value="${v[k]}"><span class="u">${unit}</span></span>
+        </label>`).join('');
+
+    // 回傳每年 {age, real, nominal, target, fi}
+    function simulate(p, ret) {
+        const r = ret / 100, g = p.growth / 100, inf = p.inflation / 100;
+        let assets = p.assets, income = p.income * 12, expense = p.expense * 12, fiAge = null;
+        const rows = [];
+        for (let y = 0; p.age + y <= 100; y++) {
+            const age = p.age + y, price = (1 + inf) ** y;
+            const target = p.retireSpend * 12 * price / (p.wr / 100);
+            const fi = assets >= target;
+            if (fi && fiAge == null) fiAge = age;
+            rows.push({ age, nominal: assets, real: assets / price, target: target / price, fi });
+            const working = fiAge == null && age < p.stopWork;
+            const flow = working ? income - expense : -p.retireSpend * 12 * price;
+            assets = Math.max(0, assets * (1 + r) + flow);
+            income *= 1 + g; expense *= 1 + inf;
+        }
+        return { rows, fiAge };
+    }
+
+    const fmtWan = n => n >= 1e4 ? `${(n / 1e4).toFixed(n >= 1e5 ? 0 : 1)} 億` : `${Math.round(n).toLocaleString('zh-TW')} 萬`;
+
+    function draw(sc) {
+        const W = 640, H = 300, L = 58, R = 12, T = 12, B = 28;
+        const ages = sc[1].res.rows.map(r => r.age);
+        const maxAge = Math.min(ages[ages.length - 1], Math.max(...sc.map(s => (s.res.fiAge ?? 70) + 10), v.stopWork + 5));
+        const rows = s => s.res.rows.filter(r => r.age <= maxAge);
+        const maxY = Math.max(...sc.flatMap(s => rows(s).map(r => r.real)), ...rows(sc[1]).map(r => r.target)) * 1.05 || 1;
+        const x = a => L + (a - v.age) / Math.max(1, maxAge - v.age) * (W - L - R);
+        const y = n => T + (1 - n / maxY) * (H - T - B);
+        const step = [1, 2, 5].flatMap(m => [m * 10, m * 100, m * 1000, m * 1e4]).sort((a, b) => a - b).find(s => maxY / s <= 5) || 1e5;
+        let g = '';
+        for (let t = 0; t <= maxY; t += step) g += `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}"/><text class="tick" x="${L - 6}" y="${y(t) + 4}" text-anchor="end">${fmtWan(t)}</text>`;
+        const aStep = maxAge - v.age > 40 ? 10 : 5;
+        for (let a = Math.ceil(v.age / aStep) * aStep; a <= maxAge; a += aStep) g += `<text class="tick" x="${x(a)}" y="${H - 8}" text-anchor="middle">${a} 歲</text>`;
+        const path = pts => pts.map((p, i) => `${i ? 'L' : 'M'}${x(p[0]).toFixed(1)},${y(p[1]).toFixed(1)}`).join('');
+        g += `<path class="tgt" d="${path(rows(sc[1]).map(r => [r.age, r.target]))}"/>`;
+        sc.forEach(s => {
+            g += `<path class="line" style="stroke:var(${s.color})" d="${path(rows(s).map(r => [r.age, r.real]))}"/>`;
+            if (s.res.fiAge != null && s.res.fiAge <= maxAge) {
+                const r = s.res.rows.find(r => r.age === s.res.fiAge);
+                g += `<circle cx="${x(r.age)}" cy="${y(r.real)}" r="4.5" style="fill:var(${s.color})"><title>${s.label}：${r.age} 歲達成</title></circle>`;
+            }
+        });
+        $('#chart').innerHTML = g;
+        $('#legend').innerHTML = sc.map(s => `<span><i style="--k:var(${s.color})"></i>${s.label}（年報酬 ${s.ret}%）</span>`).join('')
+            + '<span><i class="dash"></i>財務自由目標</span>';
+    }
+
+    function render() {
+        const sc = [
+            { label: '保守', ret: +(v.ret - 2).toFixed(1), color: '--s1' },
+            { label: '基準', ret: v.ret, color: '--s2' },
+            { label: '樂觀', ret: +(v.ret + 2).toFixed(1), color: '--s3' },
+        ].map(s => ({ ...s, res: simulate(v, s.ret) }));
+        const target = v.retireSpend * 12 / (v.wr / 100);
+        $('#kpis').innerHTML = sc.map(s => {
+            const a = s.res.fiAge;
+            return `<div class="kpi" style="--k:var(${s.color})"><span>${s.label}情境 · 年報酬 ${s.ret}%</span>
+                <b>${a == null ? '100 歲前未達成' : a === v.age ? '已經達成' : `${a} 歲`}</b>
+                <em>${a == null ? '試著提高結餘或延後退休' : a === v.age ? `目標 ${fmtWan(target)}` : `還要 ${a - v.age} 年 · 目標 ${fmtWan(target)}（今天幣值）`}</em></div>`;
+        }).join('');
+        draw(sc);
+        const base = sc[1].res;
+        const show = base.rows.filter((r, i) => i % 5 === 0 || r.age === base.fiAge).filter(r => r.age <= Math.max((base.fiAge ?? 70) + 10, v.stopWork));
+        $('#table').innerHTML = `<thead><tr><th>年齡</th><th>資產</th><th>目標</th><th>達成率</th></tr></thead><tbody>${show.map(r =>
+            `<tr class="${r.age === base.fiAge ? 'fi' : ''}"><td>${r.age} 歲${r.age === base.fiAge ? '　達成' : ''}</td><td>${Math.round(r.real).toLocaleString('zh-TW')}</td><td>${Math.round(r.target).toLocaleString('zh-TW')}</td><td>${Math.round(r.real / r.target * 100)}%</td></tr>`).join('')}</tbody>`;
+    }
+
+    $('#form').addEventListener('input', e => {
+        const k = e.target.dataset.k;
+        if (!k) return;
+        const n = parseFloat(e.target.value);
+        if (!Number.isFinite(n)) return;
+        v[k] = k === 'wr' ? Math.max(0.5, n) : n;
+        save(v); render();
+    });
+    $('#reset').addEventListener('click', () => {
+        v = { ...DEFAULTS }; save(v);
+        document.querySelectorAll('[data-k]').forEach(i => { i.value = v[i.dataset.k]; });
+        render();
+    });
+    render();
+})();
+</script>
+</body>
+</html>
