@@ -20,6 +20,10 @@ IMG = "https://cdx.lativ.com.tw/upload-v1/"
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lativ")
 DATA_FILE = os.path.join(OUT_DIR, "data.json")
 CACHE_FILE = os.path.join(OUT_DIR, "materials.json")
+PRICE_FILE = os.path.join(OUT_DIR, "prices.json")   # 價格與上架紀錄（從 2026-12 開始累積）
+GONE_HOURS = 6        # 從清單消失超過這麼久再出現，才算「補貨」
+NEW_DAYS = 3          # 新品／補貨標記保留幾天
+DROP_DAYS = 7         # 降價標記保留幾天
 DELAY = 0.4  # 每次請求間隔（秒），避免造成對方負擔
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -136,6 +140,43 @@ def load_json(path, default):
         return default
 
 
+def track(products, now):
+    """更新 prices.json，並在每件商品加上 isNew / restocked / dropFrom / atLow / low / high。"""
+    book = load_json(PRICE_FILE, {})
+    started = book.get("_started") or now.isoformat(timespec="seconds")
+    items = book.get("items", {})
+    ts = now.isoformat(timespec="seconds")
+    age = lambda iso: (now - datetime.fromisoformat(iso)).total_seconds() / 86400
+    for p in products:
+        price = p["price"]
+        h = items.get(p["id"])
+        if h is None:
+            h = items[p["id"]] = {"first": ts, "since": ts, "seen": ts, "low": price, "high": price,
+                                  "price": price, "prev": None, "changed": None, "log": [[ts[:10], price]]}
+        else:
+            if age(h["seen"]) * 24 > GONE_HOURS:
+                h["since"] = ts                          # 消失一段時間後又出現：補貨
+            h["seen"] = ts
+            if price is not None and price != h["price"]:
+                h["prev"], h["price"], h["changed"] = h["price"], price, ts
+                h["log"] = (h["log"] + [[ts[:10], price]])[-30:]
+            if price is not None:
+                h["low"] = min(x for x in (h["low"], price) if x is not None)
+                h["high"] = max(x for x in (h["high"], price) if x is not None)
+        bootstrapped = age(started) > NEW_DAYS               # 剛開始記錄時不把全部標成新品
+        p["isNew"] = bootstrapped and age(h["first"]) <= NEW_DAYS
+        p["restocked"] = h["since"] != h["first"] and age(h["since"]) <= NEW_DAYS
+        p["dropFrom"] = h["prev"] if h["changed"] and h["prev"] and price is not None and price < h["prev"] and age(h["changed"]) <= DROP_DAYS else None
+        p["low"], p["high"] = h["low"], h["high"]
+        p["atLow"] = price is not None and h["low"] is not None and price <= h["low"] and h["high"] > h["low"]
+        p["firstSeen"] = h["first"][:10]
+    # 太久沒出現（90 天）的商品就不再保留紀錄
+    items = {k: v for k, v in items.items() if age(v["seen"]) <= 90}
+    with open(PRICE_FILE, "w", encoding="utf-8") as f:
+        json.dump({"_started": started, "updated": ts, "items": items}, f, ensure_ascii=False, indent=0, sort_keys=True)
+    return started
+
+
 def main():
     cats = api("v1/categories?preview=false")
     if not cats:
@@ -207,8 +248,12 @@ def main():
         })
 
     products.sort(key=lambda p: (-p["cotton"], p["category"], p["subcategory"], p["name"]))
+    now = datetime.now(timezone.utc)
+    os.makedirs(OUT_DIR, exist_ok=True)
+    started = track(products, now)
     data = {
-        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "updated": now.isoformat(timespec="seconds"),
+        "trackingSince": started[:10],
         "category": big.get("name", BIG),
         "size": SIZE,
         "scanned": len(found),
@@ -217,7 +262,6 @@ def main():
         "tiers": [{"id": name, "min": t} for name, t in TIERS],
         "products": products,
     }
-    os.makedirs(OUT_DIR, exist_ok=True)
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     with open(CACHE_FILE, "w", encoding="utf-8") as f:
