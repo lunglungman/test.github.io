@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T04:04:22+00:00",
+"updated": "2026-12-21T04:05:10+00:00",
 "sources": {
 "tw-border": true,
 "tw-intl": true,
@@ -12,8 +12,11 @@
 "mycotoxin": "黴菌毒素",
 "metal": "重金屬",
 "allergen": "過敏原",
+"contaminant": "污染物",
+"drug": "違法藥物",
+"container": "容器具",
 "additive": "添加物",
-"foreign": "異物",
+"foreign": "異物／物理危害",
 "label": "標示",
 "other": "其他"
 },
@@ -303,7 +306,7 @@
 "country": "韓國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 韓國食品藥品安全部於2026/11/25發布業者回收주식회사 엘케이品牌之山椒風味油產品(산초향미유)，原因為產品苯駢芘含量不符合標準(벤조피렌 기준 규격 부적합)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <meta name=\"ProgId\" content=\"Word.Document\"> <meta name=\"Generator\" content=\"Microsoft Word 15\"> <meta name=\"Originator\" content=\"Microsoft Word 15\"> <link rel",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -1171,7 +1174,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為聚乳酸，其溶出試驗4%醋酸(60℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "60.00 PCE/15.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -1185,7 +1188,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」紙類與食品直接接觸面之部分為聚乳酸，其溶出試驗4%醋酸(60℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "200.00 PCE/45.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -1311,7 +1314,7 @@
 "limit": "依據「食品中污染物質及毒素衛生標準」，縮水甘油脂肪酸酯於市售供食用或作為食品加工原料之植物性食用油脂、魚油及海洋生物油脂，以縮水甘油/環氧丙醇計限量為1000 μg/kg以下；依據「食品添加物使用範圍及限量暨規格標準」，第三丁基氫醌、二丁基羥基甲苯用量皆為0.20 g/kg以下，且混合使用抗氧化劑時，每一種抗氧化劑之使用量除以其用量標準所得之數值（即使用量／用量標準）總和應不得大於1，不符合食品安全衛生管理法第17條、第18條第1項規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "20.00 KGM/20.00",
-"hazard": "other"
+"hazard": "contaminant"
 },
 {
 "source": "tw-intl",
@@ -1350,7 +1353,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/11/24發布業者回收交洋品牌之魷魚產品(イカ切り落とし)，原因為產品可能存在異物(樹脂容器碎片)(異物（樹脂容器の破片）混入のおそれ)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <br>商品名​：イカ切り落とし<br><br>内容量​：300g<br><br>形態​：袋入り<br><br>JANコード：4907477370031<br><br>賞味期限：2027年3月31日<br><br>原産国名：中国 （中国産のイカ切り落としを国内で小分け加工した商品）<br><br><br><br>販売地域​​：全国<br><br>販売期間：2026年4月～11月<br><br>販売数量：約40,000パック</p><p>&nbsp;<br>",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -1380,7 +1383,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/11/24發布業者回收紀ノ國屋品牌之堅果產品(紀ノ国屋 ミックスナッツ)，原因為產品存在異物(害蟲)(異物（貯蔵食品につく害虫、ノシメマダラメイガ）混入)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名 ：紀ノ国屋 ミックスナッツ<br><br>内容量​ ：110g<br><br>形態​ ：プラスチック筒形容器<br><br>JANコード：4960320990411<br><br>賞味期限：2026年11月28日～2027年2月27日<br><br>その他 ：6種類のナッツ（アーモンド、カシューナッツ、クルミ、ジャイアントコーン、バターピー、ポーカーピー）を<br><br> 混ぜ合わせた商品です。<br><br><br><br>販売",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -1660,7 +1663,7 @@
 "country": "美國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 美國FDA Enforcement Report於2026/11/20發布業者2026/03/19回收巧克力產品(ilum Sex Chocolate)，原因為產品含他達拉非(FDA analysis has found the product to be tainted with tadalafil.)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>Product Description:<br><br>ilum Sex Chocolate, UPC 1002448578911<br><br>Reason for Recall:<br><br>FDA analysis has found the product to be tainted with tadal",
-"hazard": "additive",
+"hazard": "drug",
 "url": ""
 },
 {
@@ -2106,7 +2109,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0250-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2119,7 +2122,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0254-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2145,7 +2148,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0251-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2158,7 +2161,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0257-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2184,7 +2187,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0226-2027",
-"hazard": "other"
+"hazard": "drug"
 },
 {
 "source": "us-fda",
@@ -2197,7 +2200,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0255-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2210,7 +2213,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0252-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2223,7 +2226,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0253-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2236,7 +2239,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0256-2027",
-"hazard": "other"
+"hazard": "foreign"
 },
 {
 "source": "us-fda",
@@ -2520,7 +2523,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/11/19發布業者回收ユニー（アピタ横浜綱島店）品牌之牛燒肉產品(牛焼肉用(ハラミ肉)、ほか4商品)，原因為產品使用已超過保存期限之原料製作並販售(消費期限を過ぎた原材料(牛ハラミ肉)を使用した商品を販売)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名​ ：①オーストラリア産 牛焼肉用(ハラミ肉)、②牛味付焼肉用(ハラミ肉)、③牛ハラミ焼肉重、<br><br> ④牛ハラミ&amp;牛タン焼肉重、⑤焼肉セット<br><br>内容量​ ：①100g 598円、②300g、⑤360g<br><br>形態​ ​ ：合成樹脂製容器<br><br>JANコード：①2650580300000、②2652682000000、③2652682600",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -3488,7 +3491,7 @@
 "country": "比利時",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 比利時聯邦食品鏈安全局(AFSCA)於2026/11/13發布業者回收Parle品牌之餅乾產品(Parle-G Original Gluco Bicuits)，原因為產品3-單氯丙二醇及縮水甘油脂肪酸酯含量過高(Teneur trop élevée en 3-MCPD et en esters d'acides gras de glycidol)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><ul style=\"box-sizing: inherit; padding: 0px; margin: 0px 0px 1.25rem; list-style: none; font-size: 18px; li",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -3768,7 +3771,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/11/05發布業者回收高瀬茶業組合品牌之茶葉產品(周南市特産高瀬茶（山口県内で販売）)，原因為產品存在異物(鋁片)(異物（アルミ片）混入)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名​ ：周南市特産高瀬茶（①煎茶（極上）、②煎茶（一番茶）、③煎茶（二番茶）、④ほうじ茶）<br><br>内容量​ ：①45g、90g、②90g、270g、③360g、④270g<br><br>形態​ ​ ：①合成樹脂製袋容器、缶、②合成樹脂製袋容器（90g）、ビニール袋（270g）、③④ビニール袋<br><br>賞味期限：①令和9年5月31日、②③④令和9年5月31日、同年6月30日又は同年7月31日のいずれか<br><br> 製造年月日は令和8年5",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -4108,7 +4111,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/11/09發布業者回收紀ノ國屋（各店舗）品牌之花生、大豆產品(竹炭落花生、北海道産きなこ大豆)，原因為產品存在異物(昆蟲)(異物（虫、ノシメマダラメイガ）混入)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名​ ：①竹炭落花生、②北海道産きなこ大豆、<br><br> ③西荻窪駅店限定 お菓子セット（③に「北海道産きなこ大豆」が入っています）<br><br>内容量​ ：①160g、②170g<br><br>形態​ ​ ：①②プラスチック容器<br><br>JANコード：①4960320990817、②4960320990824<br><br>賞味期限：①2026年12月19日～2027年1月9日、②2026年12月25日～2027年1",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -4278,7 +4281,7 @@
 "country": "美國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 美國食品藥物管理局(FDA)於2026/11/12發布業者回收10 Day Forecast品牌之膳食補充膠囊產品(10 Day Forecast capsules)，原因為產品含有未經許可的藥物成分(西地那非、乙醯胺酚)(Tainted with Sildenafil and Acetaminophen)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><dl class=\"lcds-description-list--grid\" style=\"box-sizing: border-box; margin-top: 0px; margin-bottom: 20px; font-size: 1rem; display: i",
-"hazard": "additive",
+"hazard": "drug",
 "url": ""
 },
 {
@@ -4538,7 +4541,7 @@
 "country": "比利時",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 比利時聯邦食品鏈安全局(AFSCA)於2026/11/05發布業者回收Golden Turtle品牌之餅乾產品(Wasabi crackers)，原因為產品縮水甘油脂肪酸酯含量過高(Teneur trop élevée en esters d'acides gras de glycidol)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><ul style=\"box-sizing: inherit; padding: 0px; margin: 0px 0px 1.25rem; list-style: none; font-size: 18px; line-height: 1.75rem; overflow: hidden",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -4720,7 +4723,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，其4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "9,600.00 BOX/1,411.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -4734,7 +4737,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "10.38 TNE/10,377.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -4748,7 +4751,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "1.99 TNE/1,990.50",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -5411,7 +5414,7 @@
 "country": "比利時",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1.比利時聯邦食品鏈安全局(AFSCA)於2026/10/29發布業者回收Britannia品牌之荳蔻產品(Treat Cozy Cardamon)，原因為產品3-單氯丙二醇及縮水甘油脂肪酸酯含量過高(Teneurs trop élevées en 3-MCPD et en esters glycidyliques)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><ul style=\"box-sizing: inherit; padding: 0px; margin: 0px 0px 1.25rem; list-style: none; font-size: 18px; line-height: 1.75rem; overfl",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -5581,7 +5584,7 @@
 "country": "韓國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 韓國邊境查驗不合格網站發布中國大陸SUQIAN GREEN WOODEN PRODUCTS CO.,LTD.之木盒產品經該國輸入查驗不合格，不合格原因為產品高錳酸鉀消耗量不符合標準(폴리에틸렌 도장(용기) + 폴리에틸렌(용기 이음새 흰색 부분)_과망간산칼륨소비량 30.3 mg/L 검출(규격 : 10 mg/L 이하))。</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>일회용기<br>WOODEN BOX<br>제품구분기구또는용기.포장품목명폴리에틸렌제조국가중국제조/수출회사SUQIAN GREEN WOODEN PRODUCTS CO.,LTD.<br>위반내역(시험항목/기준/결과)폴리에틸렌 도장(용기) + 폴리에틸렌(용기 이음새 흰색 ",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -5881,7 +5884,7 @@
 "country": "法國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 法國Rappel Conso於2026/10/23發布業者回收GOLDEN TURTLE品牌之餅乾產品(CRACKERS AU WASABI 125G GOLDEN TURTLE)，原因為產品縮水甘油脂肪酸酯含量高(Teneur élevée en esters glycidyliques d’acides gras)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul><ul><li><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">Catégorie de produit: Alimentation</span></li><li><span style=",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -7655,7 +7658,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，聚丙烯(PP)器具其溶出試驗4%醋酸(95℃，30分鐘)蒸發殘渣合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "100.00 PCE/17.50",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -7683,7 +7686,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，塑膠類其水(95℃，30分鐘)溶出試驗高錳酸鉀消耗量合格標準為10 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "500.00 PCE/556.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -7697,7 +7700,7 @@
 "limit": "依據「食品中污染物質及毒素衛生標準」，縮水甘油脂肪酸酯於市售供食用或作為食品加工原料之植物性食用油脂、魚油及海洋生物油脂，以縮水甘油/環氧丙醇計限量為1,000 µg/kg，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "10.00 CTN/109.80",
-"hazard": "other"
+"hazard": "contaminant"
 },
 {
 "source": "tw-border",
@@ -7725,7 +7728,7 @@
 "limit": "依據「食品含戴奧辛及多氯聯苯處理規範」，戴奧辛限值為3.5 pg WHO-TEQ/ g wet weight，不符合食品安全衛生管理法第15條第1項第3款規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "7,000 KGM/7,000",
-"hazard": "other"
+"hazard": "contaminant"
 },
 {
 "source": "tw-border",
@@ -8146,7 +8149,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0186-2027",
-"hazard": "label"
+"hazard": "drug"
 },
 {
 "source": "us-fda",
@@ -8187,7 +8190,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚丙烯為原料之塑膠類，溶出試驗以4%醋酸於(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "15.00 PCE/0.23",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -8201,7 +8204,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚對苯二甲酸乙二酯為合成原料之塑膠類，其溶出試驗水（95℃,30分鐘）及4％醋酸（95℃,30分鐘）蒸發殘渣值合格標準皆為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "600.00 BAG/123.60",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -9740,7 +9743,7 @@
 "level": "Class I",
 "action": "Ongoing",
 "id": "H-0172-2027",
-"hazard": "label"
+"hazard": "drug"
 },
 {
 "source": "us-fda",
@@ -10500,7 +10503,7 @@
 "country": "韓國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 韓國食品藥品安全部於2026/10/21發布業者回收성림방앗간品牌之紫蘇油產品(들기름)，原因為產品苯駢芘含量不符合標準(벤조피렌 기준 규격 부적합)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <meta name=\"ProgId\" content=\"Word.Document\"> <meta name=\"Generator\" content=\"Microsoft Word 15\"> <meta name=\"Originator\" content=\"Microsoft Word 15\"> <link rel=\"File-",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -10816,7 +10819,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "210.00 SET/7.78",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -10830,7 +10833,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "105.00 PCE/3.89",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -10844,7 +10847,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣檢出值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "1,000.00 PCE/130.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -10942,7 +10945,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚醯胺(尼龍)為原料之塑膠類，其4%醋酸溶出試驗(95℃，30分鐘)蒸發殘渣合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "7,560.00 SET/6,489.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -12215,7 +12218,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/10/06發布業者回收新珠食品品牌之布丁產品(濃幸プリン 抹茶、はちみつハニープリン（福井県のハニーで販売）)，原因為產品內容物未充分凝固(中身が十分に凝固していない商品を確認)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名​ ：①濃幸プリン抹茶、②はちみつハニープリン<br><br>内容量​ ：①130g、②130g<br><br>形態 ：①②カップ容器<br><br>JANコード：①4970560010169、②4970560010428<br><br>賞味期限：①②26.10.14<br><br><br><br>販売地域​​：福井県<br><br>販売先​​ ：ハニー 全店舗<br><br>販売日​​ ：2026年10月1日",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -12255,7 +12258,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/10/05發布業者回收紀ノ國屋（各店舗）品牌之味噌花生產品(みそ落花生)，原因為產品存在異物(昆蟲)(虫（ノシメマダラメイガ）の混入)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名​ ：紀ノ国屋 みそ落花生<br><br>内容量​ ：170g<br><br>形態​ ​ ：プラスチック容器<br><br>JANコード：4960320990800<br><br>賞味期限：2026年12月25日～2027年1月8日<br><br>その他 ：落花生に赤味噌をまぶした豆菓子です。<br><br><br><br>販売地域：首都圏、仙台市、京都市、広島市、神戸市、福岡市<br><br>販売先 ：紀ノ国屋各店舗にて消費者向けに小売り（参照情報内の",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -13288,7 +13291,7 @@
 "country": "法國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 法國Rappel Conso於2026/09/30發布業者回收ROYAL ORIENT品牌之竹筍產品(Pousses de bambous en tranches/Pousses de bambou en bandes)，原因為產品容器雙酚A含量超標，可能遷移至內容物中(Boites contenant du bisphénol A en quantité supérieure à la réglementation, susceptible de migrer dans le contenu.)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul><ul><li><span style=\"font-size:14.0pt; font-family:標楷體; backgrou",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -13663,7 +13666,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以甲醛-三聚氰胺為合成原料之塑膠類，溶出試驗以4％醋酸(95℃，30分鐘)蒸發殘渣合格標準30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "1,080.00 PCE/133.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -13812,7 +13815,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/09/24發布業者回收ザ・ビッグ矢本店品牌之明太子馬鈴薯等多項產品(キョクヨー 明太マヨポテト（5個（80g））、ほか18商品)，原因為產品應於-18℃以下販售，溫度已異常仍販售(-18℃以下での販売商品を温度異常があったにもかかわらず販売)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名 ：①キョクヨー明太マヨポテト、②ミホウ若鶏のむねから揚げ塩味、③Umiosれんこんひき肉揚げ、<br><br> ④ニッスイちくわの磯辺揚げ、⑤極洋肉焼売、⑥ニチレイ２種チーズカレー春巻、<br><br> ⑦ニチレイほうれん草コーン、⑧極洋ツナマヨフライ、⑨日本ハムささみで巻たチーズ、<br><br> ⑩ニチレイ和風おかず6選、⑪キョクヨー ビーフ",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -14887,7 +14890,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚對苯二甲酸乙二酯為合成原料之塑膠類，其溶出試驗以4%醋酸(95℃, 30分鐘)蒸發殘渣合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "4,500.00 BAG/510.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -15174,7 +15177,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/09/16發布業者回收丸文品牌之豆腐產品(国産大豆使用よせ豆腐)，原因為產品確認有腐敗臭味及味道不良(腐敗臭および味覚不良を確認)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名​ ：国産大豆使用よせ豆腐<br><br>内容量​ ：200g<br><br>形態​ ​ ：丸型容器にトップシール包装<br><br>JANコード：4979192310609<br><br>消費期限：26.09.14～26.09.20<br><br><br><br>販売地域：愛知県、岐阜県、三重県、長野県、山梨県、滋賀県、京都府、奈良県<br><br>販売先​ ：株式会社フィールコーポレーション、ユニー株式会社、株式会社UDリテール等で消費者向けに小売り<b",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -15744,7 +15747,7 @@
 "country": "韓國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 韓國食品藥品安全部於2026/09/22發布業者回收상주이장님농장品牌之紫蘇油產品(반하다(愛) 들기름)，原因為產品苯駢芘含量不符合標準(벤조피렌 기준 규격 부적합)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <meta name=\"ProgId\" content=\"Word.Document\"> <meta name=\"Generator\" content=\"Microsoft Word 15\"> <meta name=\"Originator\" content=\"Microsoft Word 15\"> <link r",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -16463,7 +16466,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類-與食品直接接觸面之部分為塑膠類且非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，其以4%醋酸(60℃, 30分鐘)與20%乙醇(60℃, 30分鐘)溶出試驗蒸發殘渣之合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "98.00 CTN/431.20",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -16978,7 +16981,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/09/15發布業者回收アマノ（スーパーセンターアマノ井川店、男鹿店、御所野店）品牌之魩仔魚乾產品(愛知県産しらす干し（並）)，原因為產品可能存在異物(河魨魚苗)(河豚の稚魚の可能性がある魚が混入)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>商品名 ：愛知県産しらす干し（並）<br><br>内容量 ：60ｇ～80g程度<br><br>形態 ：発泡トレー容器詰め<br><br>JANコード：0227082000000～0227082999999<br><br>賞味期限：2026年9月11～17日<br><br><br><br>販売地域：①南秋田郡井川町、②男鹿市、③秋田市御所野<br><br>販売先 ：①スーパーセンターアマノ井川店、②ス",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -17058,7 +17061,7 @@
 "country": "法國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 法國Rappel Conso於2026/09/15發布業者回收ETHIQUABLE品牌之椰子油產品(HUILE VIERGE NOIX DE COCO)，原因為產品苯駢芘及多環芳香族碳氫化合物含量超標 (Analyses benzo(a)pyrène et hydrocarbures aromatiques polycycliques supérieures aux limites maximales résiduelles.)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul><ul><li><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">Catégo",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -17208,7 +17211,7 @@
 "country": "韓國",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 韓國邊境查驗不合格網站發布新加坡BACHA COFFEE PTE LTD之咖啡容器具產品(BACHA GIFT SET HERITAGE)經該國輸入查驗不合格，不合格原因為產品溶出之鎳含量不符合標準(금속제 재질 용출규격 중 니켈 항목 위반(규격 : 0.1mg/L 이하, 결과 : 1.9mg/L))。</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p>바샤 헤리티지 커피 기프트세트<br>BACHA GIFT SET HERITAGE<br>제품구분기구또는용기.포장품목명금속제제조국가싱가포르제조/수출회사BACHA COFFEE PTE LTD<br>위반내역(시험항목/기준/결과)금속제 재질 용출규격 중 니켈 항목 위반(규격 : 0.1mg/L",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -17450,7 +17453,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類-與食品直接接觸面之部分為蠟或紙漿製品者，其以正庚烷(25℃，1小時)溶出試驗蒸發殘渣為30 ppm以上者，其氯仿可溶物應為40 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "17.00 CAS/185.70",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -18003,7 +18006,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/09/07發布業者回收西友（関東、長野の171店舗）品牌之蛋包飯產品(オムライス)，原因為將需10℃以下保存之產品於常溫販售(10℃以下保存商品を常温で販売)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; background: rgb(255, 255, 255); cursor: text; ",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -18683,7 +18686,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/09/07發布業者回收HAMANI品牌之蛋糕產品(塩卵スポンジケーキ（大）（大阪市、三重県、東京都のTHAIDUONGMARTで販売）)，原因為產品使用未經核准之食品添加物(山梨酸鉀)(使用の認められていない食品添加物ソルビン酸Kを使用)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; backgr",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -18693,7 +18696,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/09/07發布業者回收仁三郎品牌之炸河豚產品(フグの南蛮漬け、ふぐフライ（鶴岡市のもんとあ～る白山店、駅前店産直あぐりで販売）)，原因為產品附有禁止食用部位仍予販售(食用禁止部位が付いた状態での販売(コモンフグの尾びれ）)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; background: rg",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -18823,7 +18826,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/09/03發布業者回收北海道バイオインダストリー品牌之沙拉醬產品(北海道タマネギドレッシング オリジナル)，原因為產品可能混入乳酸菌，導致容器膨脹、液體洩漏及風味改變(乳酸菌の混入による容器の膨張や液もれ、風味の変化（酸味の増加）が発生するおそれ)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; b",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -19675,7 +19678,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "9,300.00 PCE/837.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -20862,7 +20865,7 @@
 "limit": "依據「食品中污染物質及毒素衛生標準」，縮水甘油脂肪酸酯 (Glycidyl fatty acid esters, GEs)於市售供食用或作為食品加工原料之植物性食用油脂、魚油及海洋生物油脂，以縮水甘油/環氧丙醇(Glycidol)計限量為1,000 μg/kg，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "20.14 TNE/20,140.00",
-"hazard": "other"
+"hazard": "contaminant"
 },
 {
 "source": "tw-border",
@@ -21157,7 +21160,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/08/26發布業者回收丸松物産品牌之羊棲菜產品(お得ひじき煮500g×20袋入り)，原因為產品含高量生菌及厭氧菌，且出現異味、膨脹(1.9×10^6/gという顕著な一般生菌と嫌気性菌が検出され異臭・膨張が発生しているため)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; background: rg",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -22257,7 +22260,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以紙類為原材料者，其正庚烷(25℃，1小時)溶出試驗蒸發殘渣超過30 ppm者，其氯仿可溶物標準應為40 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "1,045,500.00 PCE/16,569.08",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -22271,7 +22274,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以紙類為原材料者，其正庚烷(25℃，1小時)溶出試驗蒸發殘渣超過30 ppm者，其氯仿可溶物標準應為40 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "200.00 CTN/1,200.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -22327,7 +22330,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以橡膠-哺乳器具除外為原料之塑膠類者，其溶出試驗以20%乙醇(60℃，30分鐘)蒸發殘渣合格標準為60 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "85.00 BOX/34.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -22612,7 +22615,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/08/19發布業者回收イズミ品牌之魩仔魚產品(釜揚げしらす（ゆめテラス、ゆめタウン、ゆめマートの各店舗、LECTで販売）)，原因為產品可能存在異物(河魨魚苗)(ふぐの稚魚と思われる魚が混入)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; background: rgb(255, 255, 255)",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -23032,7 +23035,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/08/18發布業者回收南日本酪農協同品牌之牛奶產品(牛乳：草原の恵み)，原因為產品可能混入咖啡成分且已出貨(一部製品にコーヒー成分が誤って混入したものが出荷されたおそれ)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; background: rgb(255, 255, 255); cursor: ",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -24121,7 +24124,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "10.00 CTN/47.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -24135,7 +24138,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類-與食品直接接觸面之部分為塑膠類且非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，其以4%醋酸(60℃，30分鐘)溶出試驗蒸發殘渣合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "30,000.00 PCE/270.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -24342,7 +24345,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/08/10發布業者回收南日本酪農協同品牌之優格產品(高千穂牧場のむヨーグルト)，原因為產品上部存在比一般產品更厚的透明層(上部に通常品より厚い透明層があることが判明)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; background: rgb(255, 255, 255); cursor: te",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -24442,7 +24445,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<ul style=\"list-style-type:none;mso-list:none; padding-left:0;\"> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">1. 日本消費者廳於2026/08/10發布業者回收カネスエ商事（カネスエ正木店）品牌之甜點產品(濃厚チーズスイーツアールグレイ70g)，原因為將冷藏商品(10℃以下)於常溫販售(要冷蔵商品（10℃以下）を常温販売)</span></p> <p><span style=\"font-size:14.0pt; font-family:標楷體; background-color:white; color:black\">2. 回收產品資訊如下：</span></p> </ul> <p> <!--StartFragment--><br></p><p style=\"margin: 0px; padding: 0px; border: 0px; outline: 0px; font-size: 14px; font-style: normal; font-weight: 400; vertical-align: baseline; background: rgb(255, 255, 255); ",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -25880,7 +25883,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚丙烯為原材料之塑膠類，其以4%醋酸(95℃，30分鐘)溶出試驗蒸發殘渣標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "3,000.00 PCE/1,647.50",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -25894,7 +25897,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚丙烯為原材料之塑膠類，其以4%醋酸(95℃，30分鐘)溶出試驗蒸發殘渣標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "3,000.00 PCE/2,340.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -26006,7 +26009,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以紙類與食品直接接觸面之部分為塑膠類，溶出試驗以4%醋酸(95℃，30分鐘)蒸發殘渣合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "21,667.00 PCE/535.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -26249,7 +26252,7 @@
 "country": "新加坡",
 "light": "綠燈",
 "detail": "<p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">1. 新加坡食品局(SFA)於2026/08/04發布業者回收B Solution、Shaio-Ge、Tuan Haji品牌之蜂蜜、大麥苗粉、保健飲品產品(</span>B Solution Honey (Liquid)、Shaio-Ge Xian Li 365 S1 Botanical Beverage Mix Barley Seedling Powder、Jus Tuan Haji 1921<span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">)，原因為產品含不允許使用於食品之成分(他達拉非、番瀉苷、地塞米松)(has detected medicinal substances(Tadalafil、Sennosides、Dexamethasone))</span></p> <p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">2. 回收產品資訊如下：</span></p>",
-"hazard": "additive",
+"hazard": "drug",
 "url": ""
 },
 {
@@ -26539,7 +26542,7 @@
 "country": "法國",
 "light": "綠燈",
 "detail": "<p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">1. 法國Rappel Conso於2026/07/29發布業者回收BECKY&#39;S品牌之餅乾產品(643880 BISCUIT 114 GR)，原因為產品3-單氯丙二醇含量超標(pr&eacute;sence de 3-MDCD〔疑為3-MCPD誤植〕 &agrave; des concentrations nettement sup&eacute;rieures aux limites r&eacute;glementaires autoris&eacute;es. Risques sanitaires identifi&eacute;s : substances potentiellement canc&eacute;rig&egrave;nes et g&eacute;notoxiques.)</span></p> <p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">2. 回收產品資訊如下：</span></p> <ul style=\"list-style-type:non",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -26669,7 +26672,7 @@
 "country": "韓國",
 "light": "綠燈",
 "detail": "<p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">1. 韓國食品藥品安全部於2026/07/31發布業者回收(주)코어랜드마크品牌之綜合調味料產品(브래그 리퀴드 아미노스(BRAGG ALL PURPOSE SEASONING LIQUID AMINOS_473ML))，原因為產品3-單氯丙二醇含量超標(3-MCPD 기준 초과)</span></p> <p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">2. 回收產品資訊如下：</span></p> <ul style=\"list-style-type:none\"> </ul> <p><span style=\"background-color:white\"><strong><span style=\"font-size:11.5pt\"><span style=\"font-family:&quot;Malgun Gothic&quot;,sans-serif\"><span style=\"color:black\">제조일자</span></span></span></strong></sp",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
@@ -26837,7 +26840,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)溶出試驗蒸發殘渣標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "20.00 SET/6.40",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -26879,7 +26882,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚丙烯為原料之塑膠類，溶出試驗以4%醋酸(95℃,30分鐘)蒸發殘渣合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "42.00 CTN/252.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -27288,7 +27291,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">1. 日本消費者廳於2026/07/28發布業者回收ウオロク（一部店舗を除く39店舗）品牌之醃製鮭魚產品(二段仕込み銀鮭粕漬 2切、二段仕込み銀鮭塩麹漬 2切)，原因為產品使用超過賞味期限之原料，可能導致品質及風味變差(賞味期限を超過した原材料を使用し品質・風味が劣化しているおそれ)</span></p> <p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">2. 回收產品資訊如下：</span></p> <ul style=\"list-style-type:none\"> </ul> <p>商品名​ ：①二段仕込み銀鮭粕漬 2切、②二段仕込み銀鮭塩麹漬 2切</p> <p>価格​ ​ ：498円（本体価格）</p> <p>形態​ ​ ：プラスチック製容器包装</p> <p>消費期限：26.7.27、26.7.28、26.7.29、26.7.30のもの</p> <p>販売店​ ：下記店舗を除くウオロク39店舗</p> <p> （次第浜店、女池店、松浜店、村上店、北山店、蓮潟店、上新栄町店）<",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -28078,7 +28081,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)及、20%乙醇(60℃，30分鐘)蒸發殘渣檢出值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "1,800.00 PCE/285.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -28148,7 +28151,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以甲醛-三聚氰胺為合成原料之塑膠類，溶出試驗以4％醋酸(95℃，30分鐘)蒸發殘渣合格標準30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "104.00 PCE/1.92",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -29832,7 +29835,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以紙類為原材料者，其正庚烷(25℃，1小時)溶出試驗蒸發殘渣超過30 ppm者，其氯仿可溶物標準應為40 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "294.00 CTN/2,028.60",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -29846,7 +29849,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以紙類為原材料者，其正庚烷(25℃，1小時)溶出試驗蒸發殘渣超過30 ppm者，其氯仿可溶物標準應為40 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "100.00 CTN/800.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -29860,7 +29863,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為塑膠類，應符合塑膠類之有關規定，非附表二所列材質者，其溶出試驗應符合「金屬合金類-與食品直接接觸面為合成樹脂塗漆者」之規定，4%醋酸(95℃，30分鐘)蒸發殘渣值合格標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "120.00 BOX/38.40",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -30179,7 +30182,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">1. 日本消費者廳於2026/07/13發布業者回收成城石井（全店舗、成城石井ネット販売）品牌之香腸產品(加熱食肉製品（加熱後包装）ミックスソーセージスライス、ほか2商品)，原因為產品出現異味及拉絲現象(異臭や糸が引いている事象が発生)</span></p> <p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">2. 回收產品資訊如下：</span></p> <ul style=\"list-style-type:none\"> </ul> <p>商品名​ ：①ミックスソーセージスライス、②ソーセージスライス&nbsp;オードブルパック、③フライッシュケーゼ&nbsp;粗挽き</p> <p>内容量​ ：①195g、②225g、③100g</p> <p>形態​ ​ ：①③袋包装、②容器袋包装</p> <p>JANコード：①4953762151120、②4953762151236、③4953762155098</p> <p>賞味期限： ①②③2026年7月10日～7月16日</p> <p>輸入食品",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -30948,7 +30951,7 @@
 "country": "日本",
 "light": "綠燈",
 "detail": "<p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">1. 日本消費者廳於2026/07/03發布業者回收まるい食品品牌之蒟蒻產品(味付け玉こんにゃく6個入り、イカ入り味付け玉こんにゃく6個入り)，原因為產品可能存在異物(塑膠)(異物混入のおそれ（下端シール圧着部にひも状のプラスチックの両端が圧着した状態で付着）)</span></p> <p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">2. 回收產品資訊如下：</span></p> <ul style=\"list-style-type:none\"> </ul> <p>商品名 ：①まるい食品㈱味付け玉こんにゃく6個入り、②まるい食品㈱イカ入り味付け玉こんにゃく6個入り</p> <p>内容量 ：①6個、②6個</p> <p>形態 ：容器包装詰め（プラスチック製袋）</p> <p>JANコード:&nbsp;①4978263702046、②4978263701230</p> <p>賞味期限：①26.10.05、②26.09.12&nbsp;及び&nbsp;26.10.01</p> <p>販売地域",
-"hazard": "additive",
+"hazard": "container",
 "url": ""
 },
 {
@@ -32599,7 +32602,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚乙烯為合成原料之塑膠類，使用溫度未達100℃者，其以4%醋酸(60℃，30分鐘)溶出試驗蒸發殘渣標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "192.00 SET/19.40",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -32641,7 +32644,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，以聚丙烯為合成原料之塑膠類，使用溫度未達100℃者，其以4%醋酸(60℃，30分鐘)溶出試驗蒸發殘渣標準為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "1,000.00 PCE/46.40",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -32655,7 +32658,7 @@
 "limit": "依據「食品器具容器包裝衛生標準」，紙類與食品直接接觸面之部分為聚丙烯(PP)者，其溶出試驗應符合該塑膠類之有關規定，水(95℃，30分鐘)、4%醋酸(95℃，30分鐘)、20%乙醇(60℃，30分鐘)蒸發殘渣值合格標準均為30 ppm以下，不符合食品安全衛生管理法第17條規定。",
 "action": "案內不符合商品依規定退運或銷毀。",
 "amount": "10.00 CTN/40.00",
-"hazard": "other"
+"hazard": "container"
 },
 {
 "source": "tw-border",
@@ -32970,7 +32973,7 @@
 "country": "比利時",
 "light": "綠燈",
 "detail": "<p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">1. 比利時聯邦食品鏈安全局於2026/06/23發布業者回收Nestl&eacute;品牌之嬰幼兒配方奶產品(NAN OPTIPRO 2 Lait de Croissance 2+)，原因為產品可能含縮水甘油脂肪酸酯(Pr&eacute;sence possible d&rsquo;esters glycidyliques)</span></p> <p><span style=\"background-color:white; color:black; font-family:標楷體; font-size:14.0pt\">2. 回收產品資訊如下：</span></p> <ul style=\"list-style-type:none\"> </ul> <p><strong>Nom du produit&nbsp;:</strong>&nbsp;NAN OPTIPRO 2 Lait de Croissance 2+<br /> <strong>Num&eacute;ro EAN :</strong>&nbsp;7613035267688<br /> <strong>Num&eacute;ro de lot :</s",
-"hazard": "additive",
+"hazard": "contaminant",
 "url": ""
 },
 {
