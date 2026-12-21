@@ -344,6 +344,11 @@ body[data-view="home"] .topbar-title { padding-left: 6px; }
 }
 .tool-icon.wrong { background: var(--bad-soft); color: var(--bad); }
 .tool-icon.random { background: var(--primary-soft); color: var(--primary); }
+.tool-icon.review { background: var(--ok-soft); color: var(--ok); }
+.tool-card.review { grid-column: 1 / -1; }
+.due-count { display: inline-block; min-width: 22px; padding: 0 7px; border-radius: 999px; background: var(--primary); color: #fff; font-size: .78rem; text-align: center; vertical-align: 2px; }
+.weak { margin: 6px 0 0; color: var(--muted); }
+.link { border: 0; background: none; padding: 0; color: var(--primary); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
 .tool-body { flex: 1; min-width: 0; }
 .tool-body h3 { margin: 0; font-size: 1rem; }
 .tool-body p { margin: 2px 0 0; }

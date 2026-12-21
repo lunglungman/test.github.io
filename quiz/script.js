@@ -10,8 +10,13 @@
         settings: 'bioquiz.settings',
         session: 'bioquiz.session',
         history: 'bioquiz.history',
-        wrong: 'bioquiz.wrongbook'
+        wrong: 'bioquiz.wrongbook',
+        srs: 'bioquiz.srs',          // 間隔複習：每題的盒子、下次複習日、對錯次數
+        log: 'bioquiz.reviewlog'     // 每天作答題數（算連續天數）
     };
+    // 間隔複習（Leitner 盒子）：答對升一盒，間隔拉長；答錯回到第 0 盒，明天再出現
+    const SRS_DAYS = [1, 2, 4, 8, 16, 32];
+    const REVIEW_MAX = 30;           // 每次複習最多幾題
 
     /* ================= 小工具 ================= */
     const $ = (sel, root = document) => root.querySelector(sel);
@@ -135,7 +140,72 @@
         const wb = store.get(LS.wrong, {});
         if (wb[wrongKey(q)]) { delete wb[wrongKey(q)]; store.set(LS.wrong, wb); }
     }
+    /* ================= 間隔複習 ================= */
+    const DAY = 864e5;
+    const dayStart = (t = Date.now()) => { const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); };
+    const dayKey = (t = Date.now()) => { const d = new Date(t); return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; };
+    function srsUpdate(q, outcome) {
+        const all = store.get(LS.srs, {});
+        const k = wrongKey(q);
+        const fresh = !all[k];
+        const c = all[k] || { file: q.file, id: q.id, box: 0, right: 0, wrong: 0 };
+        if (outcome === 'correct' && fresh) {
+            // 第一次見到就答對：只記統計（算單元答對率），不排複習，免得做完整份單元隔天冒出一大堆
+            c.right++; c.box = SRS_DAYS.length; c.due = null;
+        } else if (outcome === 'correct') {
+            c.box = Math.min(c.box + 1, SRS_DAYS.length);
+            c.right++;
+            c.due = dayStart() + SRS_DAYS[c.box - 1] * DAY;   // 第 1 盒隔 1 天、第 2 盒隔 2 天…
+        } else {
+            c.box = 0;
+            c.wrong++;
+            c.due = dayStart() + DAY;
+        }
+        c.last = Date.now();
+        all[k] = c;
+        store.set(LS.srs, all);
+        const log = store.get(LS.log, {});
+        log[dayKey()] = (log[dayKey()] || 0) + 1;
+        const keys = Object.keys(log);
+        if (keys.length > 400) keys.slice(0, keys.length - 400).forEach(x => delete log[x]);
+        store.set(LS.log, log);
+    }
+    // 舊的錯題本題目還沒進複習排程的，視為今天到期
+    function srsSeedFromWrongbook() {
+        const all = store.get(LS.srs, {});
+        const wb = store.get(LS.wrong, {});
+        let changed = false;
+        Object.entries(wb).forEach(([k, w]) => {
+            if (!all[k]) { all[k] = { file: w.file, id: w.id, box: 0, right: 0, wrong: w.count || 1, due: 0, last: w.last }; changed = true; }
+        });
+        if (changed) store.set(LS.srs, all);
+    }
+    function srsDue() {
+        const end = dayStart() + DAY;
+        return Object.values(store.get(LS.srs, {})).filter(c => c.due !== null && (c.due || 0) < end)
+            .sort((a, b) => a.box - b.box || (a.due || 0) - (b.due || 0));
+    }
+    function srsStreak() {
+        const log = store.get(LS.log, {});
+        let n = 0, t = Date.now();
+        if (!log[dayKey(t)]) t -= DAY;          // 今天還沒做也不算斷
+        while (log[dayKey(t)]) { n++; t -= DAY; }
+        return { streak: n, today: log[dayKey()] || 0 };
+    }
+    // 各單元答對率（至少答過 5 次才列入），由低到高
+    function weakUnits() {
+        const by = {};
+        Object.values(store.get(LS.srs, {})).forEach(c => {
+            const u = by[c.file] || (by[c.file] = { file: c.file, right: 0, wrong: 0 });
+            u.right += c.right; u.wrong += c.wrong;
+        });
+        return Object.values(by).filter(u => u.right + u.wrong >= 5 && u.right / (u.right + u.wrong) < 0.8)
+            .map(u => ({ ...u, rate: u.right / (u.right + u.wrong) }))
+            .sort((a, b) => a.rate - b.rate);
+    }
+
     function recordOutcome(q, outcome) {
+        srsUpdate(q, outcome);
         if (outcome === 'wrong' || outcome === 'blank') wrongbookAdd(q);
         else if (outcome === 'correct' && S.kind === 'wrongbook') wrongbookRemove(q);
     }
@@ -230,6 +300,10 @@
         const history = store.get(LS.history, {});
         const wb = store.get(LS.wrong, {});
         const wbCount = Object.keys(wb).length;
+        const due = srsDue();
+        const { streak, today } = srsStreak();
+        const weak = weakUnits().slice(0, 3);
+        const tracked = Object.values(store.get(LS.srs, {})).filter(c => c.due !== null).length;
         const resumable = S && !S.submitted && Q.length;
         const answered = resumable ? Object.values(S.answers).filter(a => a && a.length).length : 0;
 
@@ -275,6 +349,21 @@
                 </div>` : ''}
 
                 <div class="tools">
+                    <div class="tool-card review">
+                        <div class="tool-icon review">↻</div>
+                        <div class="tool-body">
+                            <h3>今日複習${due.length ? ` <span class="due-count">${due.length}</span>` : ''}</h3>
+                            <p class="muted small">${!tracked ? '答錯的題目會自動排進複習：明天再考，之後每答對一次，間隔就拉長成 1、2、4、8…天。'
+                                : due.length ? `今天有 ${due.length} 題到期${due.length > REVIEW_MAX ? `，一次複習 ${REVIEW_MAX} 題` : ''}。`
+                                : '今天的複習都完成了，明天再來。'}
+                            ${tracked ? `<br>已排程 ${tracked} 題 · 今天做了 ${today} 題${streak > 1 ? ` · 連續 ${streak} 天` : ''}` : ''}</p>
+                            ${weak.length ? `<p class="weak small">最弱單元：${weak.map(u => { const e = examName(u.file);
+                                return `<button class="link" data-weak="${esc(u.file)}">${esc(e ? e.id + ' ' + e.name : u.file)} ${Math.round(u.rate * 100)}%</button>`; }).join('、')}</p>` : ''}
+                        </div>
+                        <div class="tool-actions">
+                            ${due.length ? '<button class="btn primary small" data-action="review">開始複習</button>' : ''}
+                        </div>
+                    </div>
                     <div class="tool-card">
                         <div class="tool-icon wrong">✎</div>
                         <div class="tool-body">
@@ -338,7 +427,7 @@
             });
             if (r !== 'ok') return;
         }
-        if (!keepOrder && (settings.shuffle || kind === 'random' || kind === 'wrongbook')) refs = shuffle(refs);
+        if (!keepOrder && (settings.shuffle || kind === 'random' || kind === 'wrongbook' || kind === 'review')) refs = shuffle(refs);
         S = {
             kind, title, file, refs,
             mode: settings.mode,
@@ -381,6 +470,12 @@
         } catch (err) {
             toast(`題庫載入失敗：${err.message}`);
         }
+    }
+
+    function startReview() {
+        const refs = srsDue().slice(0, REVIEW_MAX).map(c => ({ file: c.file, id: c.id }));
+        if (!refs.length) return;
+        startQuiz({ kind: 'review', title: `今日複習（${refs.length} 題）`, refs });
     }
 
     function startWrongbook() {
@@ -707,6 +802,8 @@
 
         // 首頁（事件委派）
         $('#view-home').addEventListener('click', async e => {
+            const weakBtn = e.target.closest('[data-weak]');
+            if (weakBtn) return startUnit(weakBtn.dataset.weak);
             const unit = e.target.closest('.unit');
             if (unit) return startUnit(unit.dataset.file);
             const seg = e.target.closest('#modeSeg button');
@@ -718,6 +815,7 @@
                 if (r === 'ok') { S = null; Q = []; saveSession(); renderHome(); }
             }
             if (act === 'wrongbook') startWrongbook();
+            if (act === 'review') startReview();
             if (act === 'random') startRandom();
             if (act === 'clear-wrong') {
                 const r = await modal({ title: '清空錯題本？', body: '<p>所有錯題紀錄都會被刪除，無法復原。</p>', actions: [{ label: '取消', value: 'cancel' }, { label: '清空', value: 'ok', danger: true, primary: true }] });
@@ -814,6 +912,7 @@
             $('#view-home').innerHTML = '<div class="home"><p class="error">測驗列表載入失敗，請重新整理頁面。</p></div>';
             return;
         }
+        srsSeedFromWrongbook();
         if (S) {
             try { await resolveQuestions(); } catch { S = null; Q = []; saveSession(); }
         }
