@@ -3,6 +3,7 @@
 // size: 'full' 佔滿整列，'half' 佔半列（手機上一律整列）。
 export default [
     { id: 'summary', title: '今日總覽', size: 'full' },        // 今日總覽（Claude，示範模組）
+    { id: 'events', title: '重大事件', size: 'full' },          // 重大事件雷達（issue：W6）
     { id: 'performance', title: '走勢與報酬', size: 'full' },    // 走勢與報酬（issue：W4）
     { id: 'valuation', title: '估值一覽', size: 'half' },      // 估值一覽（issue：W1）
     { id: 'revenue', title: '月營收', size: 'half' },        // 月營收（issue：W5）
