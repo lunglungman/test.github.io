@@ -10,6 +10,7 @@
 各來源失敗時沿用上一次的資料。保留最近 KEEP_DAYS 天。
 """
 import gzip
+import html
 import io
 import json
 import zipfile
@@ -30,15 +31,16 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; lunglungman-foodsafety/1.0; +https
 HAZARDS = [  # (代號, 中文, 關鍵字正規表示式)
     ("pesticide", "農藥殘留", r"農藥|殘留農藥|pesticide|chlorpyrifos|芬普尼|fipronil"),
     ("vetdrug", "動物用藥", r"動物用藥|抗生素|孔雀綠|硝基呋喃|氯黴素|veterinary|antibiotic|乙型受體"),
-    ("micro", "微生物", r"沙門|李斯特|大腸桿菌|腸炎弧菌|金黃色葡萄球菌|諾羅|仙人掌桿菌|肉毒|生菌數|大腸桿菌群|salmonella|listeria|e\.? ?coli|stec|botulin|cronobacter|norovirus|hepatitis|cyclospora|microbial|bacteria"),
-    ("mycotoxin", "黴菌毒素", r"黃麴|黴菌毒素|赭麴|棒麴|伏馬|aflatoxin|mycotoxin|ochratoxin|patulin|黴"),
+    ("micro", "微生物", r"沙門|李斯特|細菌|菌量|酵母菌|黴菌含量|大腸桿菌|腸炎弧菌|金黃色葡萄球菌|諾羅|仙人掌桿菌|肉毒|生菌數|大腸桿菌群|salmonella|listeria|e\.? ?coli|stec|botulin|cronobacter|norovirus|hepatitis|cyclospora|microbial|bacteria"),
+    ("mycotoxin", "黴菌毒素", r"黃麴|黴菌毒素|T-2|HT-2|嘔吐毒素|赭麴|棒麴|伏馬|aflatoxin|mycotoxin|ochratoxin|patulin|黴"),
     ("metal", "重金屬", r"鉛|鎘|汞|砷|錫|重金屬|lead|cadmium|mercury|arsenic"),
     ("allergen", "過敏原", r"過敏|未標示.*(乳|蛋|花生|堅果|大豆|麩質|小麥|蝦|蟹|芝麻)|undeclared|allergen|milk|peanut|tree nut|soy|wheat|egg|sesame|gluten|shellfish"),
-    ("contaminant", "污染物", r"縮水甘油|單氯丙二醇|3-?MCPD|戴奧辛|多氯聯苯|多環芳香烴|苯駢芘|丙烯醯胺|三聚氰胺|glycidyl|dioxin|benzo|acrylamide|melamine"),
+    ("contaminant", "污染物", r"縮水甘油|四氫大麻酚|大麻|氫氰酸|礦物油|MOAH|MOSH|放射性|銫|鉈|組織胺|揮發性鹽基態氮|單氯丙二醇|3-?MCPD|戴奧辛|多氯聯苯|多環芳香烴|苯駢芘|丙烯醯胺|三聚氰胺|glycidyl|dioxin|benzo|acrylamide|melamine"),
     ("drug", "違法藥物", r"西地那非|他達拉非|sildenafil|tadalafil|sibutramine|西布曲明|undeclared drug|藥品成分"),
     ("container", "容器具", r"溶出試驗|蒸發殘渣|高錳酸鉀消耗量|容器|器具|包材"),
-    ("additive", "添加物", r"防腐劑|己二烯酸|苯甲酸|二氧化硫|色素|甜味劑|甜精|環己基|過氧化氫|硼砂|順丁烯|添加物|蘇丹|第三丁基氫醌|二丁基羥基甲苯|丁基羥基甲氧苯|抗氧化劑|BHT|TBHQ|preservative|sulfite|additive|colou?r|dye"),
-    ("foreign", "異物／物理危害", r"異物|金屬片|玻璃|塑膠|foreign (object|material)|metal (fragment|shaving)|glass|plastic|choking"),
+    ("additive", "添加物", r"防腐劑|己二烯酸|苯甲酸|二氧化硫|色素|甜味劑|甜精|環己基|過氧化氫|硼砂|順丁烯|添加物|蘇丹|第三丁基氫醌|二丁基羥基甲苯|丁基羥基甲氧苯|抗氧化劑|BHT|TBHQ|preservative|sulfite|color additive|food colou?r|dye"),
+    ("foreign", "異物／物理危害", r"異物|金屬污染物|金屬異物|金屬片|玻璃|塑膠|foreign (object|material)|metal (fragment|shaving)|glass|plastic|choking"),
+    ("storage", "保存／包裝", r"冷鏈|冷凍|冷藏|溫度|密封|包裝|洩漏|變質|腐敗|膨脹|感官異常|temperature|seal|packag"),
     ("label", "標示", r"標示|label|misbrand"),
 ]
 HAZARD_NAMES = {k: n for k, n, _ in HAZARDS} | {"other": "其他"}
@@ -154,13 +156,14 @@ def tw_intl(cutoff):
         if not d or d < cutoff:
             continue
         title = pick(r, "標題", "Title name", "主旨")
-        content = pick(r, "內容", "Content")
+        content = html.unescape(re.sub(r"<[^>]+>", " ", pick(r, "內容", "Content")))
+        content = re.sub(r"\s+", " ", content).strip()
         m = re.search(r"(美國|加拿大|英國|歐盟|日本|韓國|澳洲|紐西蘭|香港|新加坡|德國|法國|義大利|荷蘭|比利時|愛爾蘭|中國|馬來西亞|泰國|越南|菲律賓)", title + content)
         out.append({
             "source": "tw-intl", "date": d, "title": title,
             "country": m.group(1) if m else "", "light": pick(r, "消費紅綠燈", "Traffic Light", "燈號"),
-            "detail": content[:600], "hazard": classify(title, content),
-            "url": pick(r, "附件", "Attached file", "連結"),
+            "detail": content[:500], "hazard": classify(title),   # 標題就寫了原因，內文常夾雜無關字
+            "url": pick(r, "附件", "附檔", "Attached file", "連結"),
         })
     return out
 

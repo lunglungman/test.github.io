@@ -123,6 +123,16 @@
             }
         },
         {
+            id: 'food', name: '食品安全情報', file: 'foodsafety.yml', schedule: '每天 08:37、17:37',
+            expected: () => lastExpected([[8, 37], [17, 37]], null, 120),
+            async data() {
+                const d = await getJSON('../foodsafety/data.json');
+                if (!d) return null;
+                const bad = Object.entries(d.sources || {}).filter(([, ok]) => !ok).map(([k]) => k);
+                return { at: d.updated, facts: [['筆數', `${(d.items || []).length} 筆`], ['資料時間', fmt(d.updated)], ...(bad.length ? [['抓取失敗', bad.join('、')]] : [])] };
+            }
+        },
+        {
             id: 'backfill', name: '長期歷史回補', file: 'dashboard-backfill.yml', schedule: '每小時，補完後只更新最近月份',
             expected: () => null,   // 補完後偶爾漏跑沒關係，只看是否補完
             async data() {
