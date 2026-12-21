@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-21T03:17:50+00:00",
+ "updated": "2026-12-21T03:30:31+00:00",
+ "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
  "scanned": 544,
@@ -62,7 +63,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/64354"
+   "url": "https://www.lativ.com.tw/product/64354",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 233,
+   "high": 233,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72407",
@@ -118,7 +126,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72407"
+   "url": "https://www.lativ.com.tw/product/72407",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72410",
@@ -162,7 +177,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72410"
+   "url": "https://www.lativ.com.tw/product/72410",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "64355",
@@ -186,7 +208,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/64355"
+   "url": "https://www.lativ.com.tw/product/64355",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 233,
+   "high": 233,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73397",
@@ -210,7 +239,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73397"
+   "url": "https://www.lativ.com.tw/product/73397",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72970",
@@ -254,7 +290,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72970"
+   "url": "https://www.lativ.com.tw/product/72970",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72972",
@@ -282,7 +325,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72972"
+   "url": "https://www.lativ.com.tw/product/72972",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72233",
@@ -310,7 +360,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72233"
+   "url": "https://www.lativ.com.tw/product/72233",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 220,
+   "high": 220,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72236",
@@ -342,7 +399,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72236"
+   "url": "https://www.lativ.com.tw/product/72236",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 260,
+   "high": 260,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72039",
@@ -386,7 +450,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72039"
+   "url": "https://www.lativ.com.tw/product/72039",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72971",
@@ -430,7 +501,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72971"
+   "url": "https://www.lativ.com.tw/product/72971",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68754",
@@ -458,7 +536,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68754"
+   "url": "https://www.lativ.com.tw/product/68754",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74349",
@@ -482,7 +567,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74349"
+   "url": "https://www.lativ.com.tw/product/74349",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72231",
@@ -506,7 +598,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72231"
+   "url": "https://www.lativ.com.tw/product/72231",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72408",
@@ -542,7 +641,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72408"
+   "url": "https://www.lativ.com.tw/product/72408",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 370,
+   "high": 370,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73029",
@@ -570,7 +676,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73029"
+   "url": "https://www.lativ.com.tw/product/73029",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 220,
+   "high": 220,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73028",
@@ -598,7 +711,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73028"
+   "url": "https://www.lativ.com.tw/product/73028",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 220,
+   "high": 220,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76476",
@@ -626,7 +746,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76476"
+   "url": "https://www.lativ.com.tw/product/76476",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 220,
+   "high": 220,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72128",
@@ -650,7 +777,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72128"
+   "url": "https://www.lativ.com.tw/product/72128",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 220,
+   "high": 220,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68043",
@@ -722,7 +856,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68043"
+   "url": "https://www.lativ.com.tw/product/68043",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 179,
+   "high": 179,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76517",
@@ -798,7 +939,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76517"
+   "url": "https://www.lativ.com.tw/product/76517",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 179,
+   "high": 179,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72035",
@@ -874,7 +1022,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72035"
+   "url": "https://www.lativ.com.tw/product/72035",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 179,
+   "high": 179,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76516",
@@ -958,7 +1113,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76516"
+   "url": "https://www.lativ.com.tw/product/76516",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 179,
+   "high": 179,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74295",
@@ -1002,7 +1164,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74295"
+   "url": "https://www.lativ.com.tw/product/74295",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 249,
+   "high": 249,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73030",
@@ -1026,7 +1195,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73030"
+   "url": "https://www.lativ.com.tw/product/73030",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 198,
+   "high": 198,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76478",
@@ -1054,7 +1230,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76478"
+   "url": "https://www.lativ.com.tw/product/76478",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 198,
+   "high": 198,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72228",
@@ -1090,7 +1273,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72228"
+   "url": "https://www.lativ.com.tw/product/72228",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 149,
+   "high": 149,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72037",
@@ -1114,7 +1304,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72037"
+   "url": "https://www.lativ.com.tw/product/72037",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 179,
+   "high": 179,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74113",
@@ -1142,7 +1339,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74113"
+   "url": "https://www.lativ.com.tw/product/74113",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74112",
@@ -1170,7 +1374,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74112"
+   "url": "https://www.lativ.com.tw/product/74112",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74297",
@@ -1214,7 +1425,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74297"
+   "url": "https://www.lativ.com.tw/product/74297",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74296",
@@ -1274,7 +1492,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74296"
+   "url": "https://www.lativ.com.tw/product/74296",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74298",
@@ -1318,7 +1543,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74298"
+   "url": "https://www.lativ.com.tw/product/74298",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74299",
@@ -1354,7 +1586,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74299"
+   "url": "https://www.lativ.com.tw/product/74299",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74269",
@@ -1394,7 +1633,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74269"
+   "url": "https://www.lativ.com.tw/product/74269",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74115",
@@ -1450,7 +1696,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74115"
+   "url": "https://www.lativ.com.tw/product/74115",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74271",
@@ -1482,7 +1735,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74271"
+   "url": "https://www.lativ.com.tw/product/74271",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74114",
@@ -1542,7 +1802,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74114"
+   "url": "https://www.lativ.com.tw/product/74114",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74270",
@@ -1574,7 +1841,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74270"
+   "url": "https://www.lativ.com.tw/product/74270",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74431",
@@ -1614,7 +1888,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74431"
+   "url": "https://www.lativ.com.tw/product/74431",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74433",
@@ -1646,7 +1927,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74433"
+   "url": "https://www.lativ.com.tw/product/74433",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74432",
@@ -1678,7 +1966,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74432"
+   "url": "https://www.lativ.com.tw/product/74432",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75321",
@@ -1710,7 +2005,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75321"
+   "url": "https://www.lativ.com.tw/product/75321",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 750,
+   "high": 750,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68678",
@@ -1734,7 +2036,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68678"
+   "url": "https://www.lativ.com.tw/product/68678",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 335,
+   "high": 335,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72111",
@@ -1794,7 +2103,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72111"
+   "url": "https://www.lativ.com.tw/product/72111",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72313",
@@ -1838,7 +2154,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72313"
+   "url": "https://www.lativ.com.tw/product/72313",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76698",
@@ -1862,7 +2185,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76698"
+   "url": "https://www.lativ.com.tw/product/76698",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 149,
+   "high": 149,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72402",
@@ -1902,7 +2232,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72402"
+   "url": "https://www.lativ.com.tw/product/72402",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 149,
+   "high": 149,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72397",
@@ -1934,7 +2271,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72397"
+   "url": "https://www.lativ.com.tw/product/72397",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 133,
+   "high": 133,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72401",
@@ -1970,7 +2314,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72401"
+   "url": "https://www.lativ.com.tw/product/72401",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 149,
+   "high": 149,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72396",
@@ -2010,7 +2361,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72396"
+   "url": "https://www.lativ.com.tw/product/72396",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 133,
+   "high": 133,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72433",
@@ -2034,7 +2392,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72433"
+   "url": "https://www.lativ.com.tw/product/72433",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 690,
+   "high": 690,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76240",
@@ -2058,7 +2423,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76240"
+   "url": "https://www.lativ.com.tw/product/76240",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74931",
@@ -2082,7 +2454,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74931"
+   "url": "https://www.lativ.com.tw/product/74931",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "77211",
@@ -2106,7 +2485,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/77211"
+   "url": "https://www.lativ.com.tw/product/77211",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74774",
@@ -2130,7 +2516,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74774"
+   "url": "https://www.lativ.com.tw/product/74774",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76232",
@@ -2154,7 +2547,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76232"
+   "url": "https://www.lativ.com.tw/product/76232",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76233",
@@ -2178,7 +2578,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76233"
+   "url": "https://www.lativ.com.tw/product/76233",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72038",
@@ -2210,7 +2617,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72038"
+   "url": "https://www.lativ.com.tw/product/72038",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 249,
+   "high": 249,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74768",
@@ -2234,7 +2648,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74768"
+   "url": "https://www.lativ.com.tw/product/74768",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74765",
@@ -2258,7 +2679,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74765"
+   "url": "https://www.lativ.com.tw/product/74765",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74767",
@@ -2282,7 +2710,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74767"
+   "url": "https://www.lativ.com.tw/product/74767",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74766",
@@ -2306,7 +2741,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74766"
+   "url": "https://www.lativ.com.tw/product/74766",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73493",
@@ -2334,7 +2776,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73493"
+   "url": "https://www.lativ.com.tw/product/73493",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76227",
@@ -2358,7 +2807,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76227"
+   "url": "https://www.lativ.com.tw/product/76227",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76294",
@@ -2382,7 +2838,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76294"
+   "url": "https://www.lativ.com.tw/product/76294",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76092",
@@ -2406,7 +2869,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76092"
+   "url": "https://www.lativ.com.tw/product/76092",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76293",
@@ -2430,7 +2900,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76293"
+   "url": "https://www.lativ.com.tw/product/76293",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76084",
@@ -2454,7 +2931,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76084"
+   "url": "https://www.lativ.com.tw/product/76084",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76085",
@@ -2478,7 +2962,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76085"
+   "url": "https://www.lativ.com.tw/product/76085",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76088",
@@ -2502,7 +2993,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76088"
+   "url": "https://www.lativ.com.tw/product/76088",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76089",
@@ -2526,7 +3024,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76089"
+   "url": "https://www.lativ.com.tw/product/76089",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74816",
@@ -2550,7 +3055,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74816"
+   "url": "https://www.lativ.com.tw/product/74816",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74817",
@@ -2574,7 +3086,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74817"
+   "url": "https://www.lativ.com.tw/product/74817",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 335,
+   "high": 335,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74761",
@@ -2598,7 +3117,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74761"
+   "url": "https://www.lativ.com.tw/product/74761",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74762",
@@ -2622,7 +3148,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74762"
+   "url": "https://www.lativ.com.tw/product/74762",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74763",
@@ -2646,7 +3179,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74763"
+   "url": "https://www.lativ.com.tw/product/74763",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74764",
@@ -2670,7 +3210,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74764"
+   "url": "https://www.lativ.com.tw/product/74764",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76323",
@@ -2694,7 +3241,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76323"
+   "url": "https://www.lativ.com.tw/product/76323",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76578",
@@ -2718,7 +3272,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76578"
+   "url": "https://www.lativ.com.tw/product/76578",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76582",
@@ -2746,7 +3307,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76582"
+   "url": "https://www.lativ.com.tw/product/76582",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74815",
@@ -2770,7 +3338,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74815"
+   "url": "https://www.lativ.com.tw/product/74815",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 335,
+   "high": 335,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74755",
@@ -2794,7 +3369,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74755"
+   "url": "https://www.lativ.com.tw/product/74755",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74756",
@@ -2818,7 +3400,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74756"
+   "url": "https://www.lativ.com.tw/product/74756",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74757",
@@ -2842,7 +3431,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74757"
+   "url": "https://www.lativ.com.tw/product/74757",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74758",
@@ -2866,7 +3462,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74758"
+   "url": "https://www.lativ.com.tw/product/74758",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74759",
@@ -2890,7 +3493,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74759"
+   "url": "https://www.lativ.com.tw/product/74759",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74760",
@@ -2914,7 +3524,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74760"
+   "url": "https://www.lativ.com.tw/product/74760",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75331",
@@ -2938,7 +3555,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75331"
+   "url": "https://www.lativ.com.tw/product/75331",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 335,
+   "high": 335,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74818",
@@ -2962,7 +3586,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74818"
+   "url": "https://www.lativ.com.tw/product/74818",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74773",
@@ -2986,7 +3617,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74773"
+   "url": "https://www.lativ.com.tw/product/74773",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74771",
@@ -3010,7 +3648,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74771"
+   "url": "https://www.lativ.com.tw/product/74771",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74772",
@@ -3034,7 +3679,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74772"
+   "url": "https://www.lativ.com.tw/product/74772",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75106",
@@ -3058,7 +3710,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75106"
+   "url": "https://www.lativ.com.tw/product/75106",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75111",
@@ -3082,7 +3741,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75111"
+   "url": "https://www.lativ.com.tw/product/75111",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "77247",
@@ -3106,7 +3772,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/77247"
+   "url": "https://www.lativ.com.tw/product/77247",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "77208",
@@ -3130,7 +3803,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/77208"
+   "url": "https://www.lativ.com.tw/product/77208",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75107",
@@ -3154,7 +3834,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75107"
+   "url": "https://www.lativ.com.tw/product/75107",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75453",
@@ -3178,7 +3865,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75453"
+   "url": "https://www.lativ.com.tw/product/75453",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "77205",
@@ -3202,7 +3896,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/77205"
+   "url": "https://www.lativ.com.tw/product/77205",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76585",
@@ -3226,7 +3927,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76585"
+   "url": "https://www.lativ.com.tw/product/76585",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "77246",
@@ -3250,7 +3958,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/77246"
+   "url": "https://www.lativ.com.tw/product/77246",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75116",
@@ -3274,7 +3989,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75116"
+   "url": "https://www.lativ.com.tw/product/75116",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 335,
+   "high": 335,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74939",
@@ -3298,7 +4020,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74939"
+   "url": "https://www.lativ.com.tw/product/74939",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74940",
@@ -3322,7 +4051,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74940"
+   "url": "https://www.lativ.com.tw/product/74940",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73492",
@@ -3350,7 +4086,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73492"
+   "url": "https://www.lativ.com.tw/product/73492",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72973",
@@ -3374,7 +4117,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72973"
+   "url": "https://www.lativ.com.tw/product/72973",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72409",
@@ -3418,7 +4168,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72409"
+   "url": "https://www.lativ.com.tw/product/72409",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75454",
@@ -3442,7 +4199,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75454"
+   "url": "https://www.lativ.com.tw/product/75454",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75108",
@@ -3466,7 +4230,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75108"
+   "url": "https://www.lativ.com.tw/product/75108",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75109",
@@ -3490,7 +4261,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75109"
+   "url": "https://www.lativ.com.tw/product/75109",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76235",
@@ -3522,7 +4300,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76235"
+   "url": "https://www.lativ.com.tw/product/76235",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76090",
@@ -3546,7 +4331,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76090"
+   "url": "https://www.lativ.com.tw/product/76090",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76091",
@@ -3570,7 +4362,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76091"
+   "url": "https://www.lativ.com.tw/product/76091",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74084",
@@ -3594,7 +4393,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74084"
+   "url": "https://www.lativ.com.tw/product/74084",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74085",
@@ -3626,7 +4432,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74085"
+   "url": "https://www.lativ.com.tw/product/74085",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76390",
@@ -3650,7 +4463,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76390"
+   "url": "https://www.lativ.com.tw/product/76390",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76292",
@@ -3682,7 +4502,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76292"
+   "url": "https://www.lativ.com.tw/product/76292",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75112",
@@ -3706,7 +4533,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75112"
+   "url": "https://www.lativ.com.tw/product/75112",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75113",
@@ -3730,7 +4564,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75113"
+   "url": "https://www.lativ.com.tw/product/75113",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75114",
@@ -3754,7 +4595,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75114"
+   "url": "https://www.lativ.com.tw/product/75114",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75115",
@@ -3778,7 +4626,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75115"
+   "url": "https://www.lativ.com.tw/product/75115",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75145",
@@ -3802,7 +4657,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75145"
+   "url": "https://www.lativ.com.tw/product/75145",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74076",
@@ -3826,7 +4688,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74076"
+   "url": "https://www.lativ.com.tw/product/74076",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74077",
@@ -3850,7 +4719,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74077"
+   "url": "https://www.lativ.com.tw/product/74077",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74078",
@@ -3874,7 +4750,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74078"
+   "url": "https://www.lativ.com.tw/product/74078",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76307",
@@ -3898,7 +4781,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76307"
+   "url": "https://www.lativ.com.tw/product/76307",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76600",
@@ -3922,7 +4812,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76600"
+   "url": "https://www.lativ.com.tw/product/76600",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76601",
@@ -3946,7 +4843,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76601"
+   "url": "https://www.lativ.com.tw/product/76601",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76583",
@@ -3970,7 +4874,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76583"
+   "url": "https://www.lativ.com.tw/product/76583",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76602",
@@ -3994,7 +4905,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76602"
+   "url": "https://www.lativ.com.tw/product/76602",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76605",
@@ -4018,7 +4936,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76605"
+   "url": "https://www.lativ.com.tw/product/76605",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76081",
@@ -4042,7 +4967,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76081"
+   "url": "https://www.lativ.com.tw/product/76081",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76225",
@@ -4066,7 +4998,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76225"
+   "url": "https://www.lativ.com.tw/product/76225",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76219",
@@ -4090,7 +5029,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76219"
+   "url": "https://www.lativ.com.tw/product/76219",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76220",
@@ -4114,7 +5060,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76220"
+   "url": "https://www.lativ.com.tw/product/76220",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74079",
@@ -4138,7 +5091,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74079"
+   "url": "https://www.lativ.com.tw/product/74079",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74080",
@@ -4162,7 +5122,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74080"
+   "url": "https://www.lativ.com.tw/product/74080",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74081",
@@ -4186,7 +5153,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74081"
+   "url": "https://www.lativ.com.tw/product/74081",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74082",
@@ -4210,7 +5184,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74082"
+   "url": "https://www.lativ.com.tw/product/74082",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74083",
@@ -4234,7 +5215,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74083"
+   "url": "https://www.lativ.com.tw/product/74083",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74820",
@@ -4258,7 +5246,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74820"
+   "url": "https://www.lativ.com.tw/product/74820",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74769",
@@ -4282,7 +5277,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74769"
+   "url": "https://www.lativ.com.tw/product/74769",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74770",
@@ -4306,7 +5308,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74770"
+   "url": "https://www.lativ.com.tw/product/74770",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76595",
@@ -4330,7 +5339,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76595"
+   "url": "https://www.lativ.com.tw/product/76595",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76594",
@@ -4354,7 +5370,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76594"
+   "url": "https://www.lativ.com.tw/product/76594",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76593",
@@ -4378,7 +5401,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76593"
+   "url": "https://www.lativ.com.tw/product/76593",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72635",
@@ -4410,7 +5440,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72635"
+   "url": "https://www.lativ.com.tw/product/72635",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73101",
@@ -4434,7 +5471,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73101"
+   "url": "https://www.lativ.com.tw/product/73101",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 249,
+   "high": 249,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74933",
@@ -4458,7 +5502,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74933"
+   "url": "https://www.lativ.com.tw/product/74933",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 335,
+   "high": 335,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74934",
@@ -4482,7 +5533,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74934"
+   "url": "https://www.lativ.com.tw/product/74934",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74935",
@@ -4506,7 +5564,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74935"
+   "url": "https://www.lativ.com.tw/product/74935",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74932",
@@ -4530,7 +5595,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74932"
+   "url": "https://www.lativ.com.tw/product/74932",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76308",
@@ -4554,7 +5626,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76308"
+   "url": "https://www.lativ.com.tw/product/76308",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76228",
@@ -4582,7 +5661,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76228"
+   "url": "https://www.lativ.com.tw/product/76228",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76389",
@@ -4606,7 +5692,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76389"
+   "url": "https://www.lativ.com.tw/product/76389",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74938",
@@ -4630,7 +5723,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74938"
+   "url": "https://www.lativ.com.tw/product/74938",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74936",
@@ -4654,7 +5754,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74936"
+   "url": "https://www.lativ.com.tw/product/74936",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74937",
@@ -4678,7 +5785,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74937"
+   "url": "https://www.lativ.com.tw/product/74937",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68697",
@@ -4714,7 +5828,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68697"
+   "url": "https://www.lativ.com.tw/product/68697",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72915",
@@ -4746,7 +5867,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72915"
+   "url": "https://www.lativ.com.tw/product/72915",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72912",
@@ -4778,7 +5906,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72912"
+   "url": "https://www.lativ.com.tw/product/72912",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75097",
@@ -4810,7 +5945,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75097"
+   "url": "https://www.lativ.com.tw/product/75097",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70168",
@@ -4834,7 +5976,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70168"
+   "url": "https://www.lativ.com.tw/product/70168",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74283",
@@ -4870,7 +6019,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74283"
+   "url": "https://www.lativ.com.tw/product/74283",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70264",
@@ -4898,7 +6054,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70264"
+   "url": "https://www.lativ.com.tw/product/70264",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 650,
+   "high": 650,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74379",
@@ -4926,7 +6089,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74379"
+   "url": "https://www.lativ.com.tw/product/74379",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72336",
@@ -4950,7 +6120,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72336"
+   "url": "https://www.lativ.com.tw/product/72336",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74282",
@@ -5002,7 +6179,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74282"
+   "url": "https://www.lativ.com.tw/product/74282",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75328",
@@ -5030,7 +6214,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75328"
+   "url": "https://www.lativ.com.tw/product/75328",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 690,
+   "high": 690,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74341",
@@ -5058,7 +6249,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74341"
+   "url": "https://www.lativ.com.tw/product/74341",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74813",
@@ -5086,7 +6284,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74813"
+   "url": "https://www.lativ.com.tw/product/74813",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74812",
@@ -5118,7 +6323,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74812"
+   "url": "https://www.lativ.com.tw/product/74812",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72623",
@@ -5150,7 +6362,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72623"
+   "url": "https://www.lativ.com.tw/product/72623",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70197",
@@ -5174,7 +6393,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70197"
+   "url": "https://www.lativ.com.tw/product/70197",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74346",
@@ -5210,7 +6436,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74346"
+   "url": "https://www.lativ.com.tw/product/74346",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72080",
@@ -5254,7 +6487,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72080"
+   "url": "https://www.lativ.com.tw/product/72080",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70195",
@@ -5282,7 +6522,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70195"
+   "url": "https://www.lativ.com.tw/product/70195",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74345",
@@ -5326,7 +6573,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74345"
+   "url": "https://www.lativ.com.tw/product/74345",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72110",
@@ -5358,7 +6612,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72110"
+   "url": "https://www.lativ.com.tw/product/72110",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74333",
@@ -5386,7 +6647,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74333"
+   "url": "https://www.lativ.com.tw/product/74333",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 650,
+   "high": 650,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72903",
@@ -5414,7 +6682,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72903"
+   "url": "https://www.lativ.com.tw/product/72903",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68673",
@@ -5438,7 +6713,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68673"
+   "url": "https://www.lativ.com.tw/product/68673",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72106",
@@ -5470,7 +6752,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72106"
+   "url": "https://www.lativ.com.tw/product/72106",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 750,
+   "high": 750,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72105",
@@ -5514,7 +6803,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72105"
+   "url": "https://www.lativ.com.tw/product/72105",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 650,
+   "high": 650,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72113",
@@ -5550,7 +6846,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72113"
+   "url": "https://www.lativ.com.tw/product/72113",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72112",
@@ -5594,7 +6897,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72112"
+   "url": "https://www.lativ.com.tw/product/72112",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72115",
@@ -5638,7 +6948,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72115"
+   "url": "https://www.lativ.com.tw/product/72115",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 650,
+   "high": 650,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72197",
@@ -5662,7 +6979,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72197"
+   "url": "https://www.lativ.com.tw/product/72197",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75247",
@@ -5702,7 +7026,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75247"
+   "url": "https://www.lativ.com.tw/product/75247",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72195",
@@ -5734,7 +7065,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72195"
+   "url": "https://www.lativ.com.tw/product/72195",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74310",
@@ -5766,7 +7104,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74310"
+   "url": "https://www.lativ.com.tw/product/74310",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74320",
@@ -5798,7 +7143,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74320"
+   "url": "https://www.lativ.com.tw/product/74320",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72075",
@@ -5826,7 +7178,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72075"
+   "url": "https://www.lativ.com.tw/product/72075",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74381",
@@ -5854,7 +7213,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74381"
+   "url": "https://www.lativ.com.tw/product/74381",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75397",
@@ -5890,7 +7256,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75397"
+   "url": "https://www.lativ.com.tw/product/75397",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74467",
@@ -5918,7 +7291,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74467"
+   "url": "https://www.lativ.com.tw/product/74467",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 750,
+   "high": 750,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74468",
@@ -5946,7 +7326,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74468"
+   "url": "https://www.lativ.com.tw/product/74468",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 850,
+   "high": 850,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74380",
@@ -5974,7 +7361,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74380"
+   "url": "https://www.lativ.com.tw/product/74380",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72074",
@@ -6006,7 +7400,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72074"
+   "url": "https://www.lativ.com.tw/product/72074",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 370,
+   "high": 370,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72447",
@@ -6038,7 +7439,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72447"
+   "url": "https://www.lativ.com.tw/product/72447",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72390",
@@ -6074,7 +7482,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72390"
+   "url": "https://www.lativ.com.tw/product/72390",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 99,
+   "high": 99,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72389",
@@ -6110,7 +7525,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72389"
+   "url": "https://www.lativ.com.tw/product/72389",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 119,
+   "high": 119,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72393",
@@ -6150,7 +7572,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72393"
+   "url": "https://www.lativ.com.tw/product/72393",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 220,
+   "high": 220,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72394",
@@ -6182,7 +7611,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72394"
+   "url": "https://www.lativ.com.tw/product/72394",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 119,
+   "high": 119,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72395",
@@ -6206,7 +7642,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72395"
+   "url": "https://www.lativ.com.tw/product/72395",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 119,
+   "high": 119,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72391",
@@ -6230,7 +7673,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72391"
+   "url": "https://www.lativ.com.tw/product/72391",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 119,
+   "high": 119,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72392",
@@ -6262,7 +7712,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72392"
+   "url": "https://www.lativ.com.tw/product/72392",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 119,
+   "high": 119,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70614",
@@ -6286,7 +7743,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70614"
+   "url": "https://www.lativ.com.tw/product/70614",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74227",
@@ -6322,7 +7786,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74227"
+   "url": "https://www.lativ.com.tw/product/74227",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70616",
@@ -6346,7 +7817,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70616"
+   "url": "https://www.lativ.com.tw/product/70616",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74229",
@@ -6382,7 +7860,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74229"
+   "url": "https://www.lativ.com.tw/product/74229",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74943",
@@ -6406,7 +7891,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74943"
+   "url": "https://www.lativ.com.tw/product/74943",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74109",
@@ -6430,7 +7922,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74109"
+   "url": "https://www.lativ.com.tw/product/74109",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74105",
@@ -6454,7 +7953,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74105"
+   "url": "https://www.lativ.com.tw/product/74105",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74107",
@@ -6478,7 +7984,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74107"
+   "url": "https://www.lativ.com.tw/product/74107",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74108",
@@ -6502,7 +8015,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74108"
+   "url": "https://www.lativ.com.tw/product/74108",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75004",
@@ -6526,7 +8046,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75004"
+   "url": "https://www.lativ.com.tw/product/75004",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74945",
@@ -6550,7 +8077,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74945"
+   "url": "https://www.lativ.com.tw/product/74945",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74106",
@@ -6574,7 +8108,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74106"
+   "url": "https://www.lativ.com.tw/product/74106",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75146",
@@ -6598,7 +8139,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75146"
+   "url": "https://www.lativ.com.tw/product/75146",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75147",
@@ -6622,7 +8170,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75147"
+   "url": "https://www.lativ.com.tw/product/75147",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74104",
@@ -6646,7 +8201,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74104"
+   "url": "https://www.lativ.com.tw/product/74104",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74110",
@@ -6670,7 +8232,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74110"
+   "url": "https://www.lativ.com.tw/product/74110",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74944",
@@ -6694,7 +8263,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74944"
+   "url": "https://www.lativ.com.tw/product/74944",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75001",
@@ -6718,7 +8294,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75001"
+   "url": "https://www.lativ.com.tw/product/75001",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74221",
@@ -6762,7 +8345,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74221"
+   "url": "https://www.lativ.com.tw/product/74221",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 650,
+   "high": 650,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70610",
@@ -6786,7 +8376,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70610"
+   "url": "https://www.lativ.com.tw/product/70610",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70206",
@@ -6814,7 +8411,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70206"
+   "url": "https://www.lativ.com.tw/product/70206",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 690,
+   "high": 690,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74334",
@@ -6850,7 +8454,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74334"
+   "url": "https://www.lativ.com.tw/product/74334",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 690,
+   "high": 690,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74228",
@@ -6886,7 +8497,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74228"
+   "url": "https://www.lativ.com.tw/product/74228",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72193",
@@ -6910,7 +8528,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72193"
+   "url": "https://www.lativ.com.tw/product/72193",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72200",
@@ -6934,7 +8559,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72200"
+   "url": "https://www.lativ.com.tw/product/72200",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 690,
+   "high": 690,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68136",
@@ -6994,7 +8626,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68136"
+   "url": "https://www.lativ.com.tw/product/68136",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 140,
+   "high": 140,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76527",
@@ -7066,7 +8705,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76527"
+   "url": "https://www.lativ.com.tw/product/76527",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 159,
+   "high": 159,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68135",
@@ -7130,7 +8776,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68135"
+   "url": "https://www.lativ.com.tw/product/68135",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 159,
+   "high": 159,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "76526",
@@ -7206,7 +8859,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/76526"
+   "url": "https://www.lativ.com.tw/product/76526",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 159,
+   "high": 159,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72893",
@@ -7242,7 +8902,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72893"
+   "url": "https://www.lativ.com.tw/product/72893",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72388",
@@ -7278,7 +8945,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72388"
+   "url": "https://www.lativ.com.tw/product/72388",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 370,
+   "high": 370,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68780",
@@ -7338,7 +9012,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68780"
+   "url": "https://www.lativ.com.tw/product/68780",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72114",
@@ -7374,7 +9055,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72114"
+   "url": "https://www.lativ.com.tw/product/72114",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72149",
@@ -7402,7 +9090,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72149"
+   "url": "https://www.lativ.com.tw/product/72149",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74360",
@@ -7434,7 +9129,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74360"
+   "url": "https://www.lativ.com.tw/product/74360",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 790,
+   "high": 790,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74230",
@@ -7466,7 +9168,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74230"
+   "url": "https://www.lativ.com.tw/product/74230",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68137",
@@ -7506,7 +9215,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68137"
+   "url": "https://www.lativ.com.tw/product/68137",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 140,
+   "high": 140,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "73528",
@@ -7530,7 +9246,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/73528"
+   "url": "https://www.lativ.com.tw/product/73528",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72161",
@@ -7566,7 +9289,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72161"
+   "url": "https://www.lativ.com.tw/product/72161",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72160",
@@ -7590,7 +9320,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72160"
+   "url": "https://www.lativ.com.tw/product/72160",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 330,
+   "high": 330,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72162",
@@ -7618,7 +9355,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72162"
+   "url": "https://www.lativ.com.tw/product/72162",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72163",
@@ -7654,7 +9398,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72163"
+   "url": "https://www.lativ.com.tw/product/72163",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74403",
@@ -7690,7 +9441,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74403"
+   "url": "https://www.lativ.com.tw/product/74403",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74404",
@@ -7726,7 +9484,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74404"
+   "url": "https://www.lativ.com.tw/product/74404",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70639",
@@ -7754,7 +9519,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70639"
+   "url": "https://www.lativ.com.tw/product/70639",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74405",
@@ -7790,7 +9562,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74405"
+   "url": "https://www.lativ.com.tw/product/74405",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72147",
@@ -7822,7 +9601,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72147"
+   "url": "https://www.lativ.com.tw/product/72147",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72146",
@@ -7846,7 +9632,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72146"
+   "url": "https://www.lativ.com.tw/product/72146",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74402",
@@ -7882,7 +9675,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74402"
+   "url": "https://www.lativ.com.tw/product/74402",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 690,
+   "high": 690,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72145",
@@ -7906,7 +9706,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72145"
+   "url": "https://www.lativ.com.tw/product/72145",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75201",
@@ -7942,7 +9749,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75201"
+   "url": "https://www.lativ.com.tw/product/75201",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74226",
@@ -7970,7 +9784,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74226"
+   "url": "https://www.lativ.com.tw/product/74226",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74232",
@@ -8002,7 +9823,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74232"
+   "url": "https://www.lativ.com.tw/product/74232",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70609",
@@ -8030,7 +9858,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70609"
+   "url": "https://www.lativ.com.tw/product/70609",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74223",
@@ -8086,7 +9921,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74223"
+   "url": "https://www.lativ.com.tw/product/74223",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70611",
@@ -8134,7 +9976,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70611"
+   "url": "https://www.lativ.com.tw/product/70611",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74225",
@@ -8186,7 +10035,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74225"
+   "url": "https://www.lativ.com.tw/product/74225",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74447",
@@ -8218,7 +10074,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74447"
+   "url": "https://www.lativ.com.tw/product/74447",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74446",
@@ -8250,7 +10113,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74446"
+   "url": "https://www.lativ.com.tw/product/74446",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74641",
@@ -8282,7 +10152,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74641"
+   "url": "https://www.lativ.com.tw/product/74641",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74220",
@@ -8310,7 +10187,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74220"
+   "url": "https://www.lativ.com.tw/product/74220",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70607",
@@ -8334,7 +10218,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70607"
+   "url": "https://www.lativ.com.tw/product/70607",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70606",
@@ -8366,7 +10257,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70606"
+   "url": "https://www.lativ.com.tw/product/70606",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74222",
@@ -8406,7 +10304,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74222"
+   "url": "https://www.lativ.com.tw/product/74222",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 690,
+   "high": 690,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74822",
@@ -8434,7 +10339,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74822"
+   "url": "https://www.lativ.com.tw/product/74822",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 1090,
+   "high": 1090,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74103",
@@ -8458,7 +10370,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74103"
+   "url": "https://www.lativ.com.tw/product/74103",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74094",
@@ -8482,7 +10401,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74094"
+   "url": "https://www.lativ.com.tw/product/74094",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70805",
@@ -8506,7 +10432,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70805"
+   "url": "https://www.lativ.com.tw/product/70805",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 390,
+   "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74101",
@@ -8530,7 +10463,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74101"
+   "url": "https://www.lativ.com.tw/product/74101",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74183",
@@ -8554,7 +10494,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74183"
+   "url": "https://www.lativ.com.tw/product/74183",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74097",
@@ -8578,7 +10525,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74097"
+   "url": "https://www.lativ.com.tw/product/74097",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 650,
+   "high": 650,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74087",
@@ -8602,7 +10556,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74087"
+   "url": "https://www.lativ.com.tw/product/74087",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74167",
@@ -8630,7 +10591,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74167"
+   "url": "https://www.lativ.com.tw/product/74167",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70764",
@@ -8654,7 +10622,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70764"
+   "url": "https://www.lativ.com.tw/product/70764",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70766",
@@ -8678,7 +10653,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70766"
+   "url": "https://www.lativ.com.tw/product/70766",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "70789",
@@ -8702,7 +10684,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/70789"
+   "url": "https://www.lativ.com.tw/product/70789",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 450,
+   "high": 450,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74091",
@@ -8726,7 +10715,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74091"
+   "url": "https://www.lativ.com.tw/product/74091",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74090",
@@ -8750,7 +10746,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74090"
+   "url": "https://www.lativ.com.tw/product/74090",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74089",
@@ -8774,7 +10777,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74089"
+   "url": "https://www.lativ.com.tw/product/74089",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74093",
@@ -8798,7 +10808,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74093"
+   "url": "https://www.lativ.com.tw/product/74093",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74092",
@@ -8822,7 +10839,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74092"
+   "url": "https://www.lativ.com.tw/product/74092",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74100",
@@ -8850,7 +10874,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74100"
+   "url": "https://www.lativ.com.tw/product/74100",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75117",
@@ -8874,7 +10905,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75117"
+   "url": "https://www.lativ.com.tw/product/75117",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74998",
@@ -8898,7 +10936,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74998"
+   "url": "https://www.lativ.com.tw/product/74998",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75120",
@@ -8922,7 +10967,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75120"
+   "url": "https://www.lativ.com.tw/product/75120",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74088",
@@ -8954,7 +11006,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74088"
+   "url": "https://www.lativ.com.tw/product/74088",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 490,
+   "high": 490,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74099",
@@ -8978,7 +11037,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74099"
+   "url": "https://www.lativ.com.tw/product/74099",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74098",
@@ -9002,7 +11068,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74098"
+   "url": "https://www.lativ.com.tw/product/74098",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75121",
@@ -9026,7 +11099,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75121"
+   "url": "https://www.lativ.com.tw/product/75121",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75148",
@@ -9050,7 +11130,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75148"
+   "url": "https://www.lativ.com.tw/product/75148",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75149",
@@ -9074,7 +11161,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75149"
+   "url": "https://www.lativ.com.tw/product/75149",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "75003",
@@ -9098,7 +11192,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/75003"
+   "url": "https://www.lativ.com.tw/product/75003",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 485,
+   "high": 485,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74086",
@@ -9122,7 +11223,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74086"
+   "url": "https://www.lativ.com.tw/product/74086",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74096",
@@ -9146,7 +11254,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74096"
+   "url": "https://www.lativ.com.tw/product/74096",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 550,
+   "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74095",
@@ -9170,7 +11285,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74095"
+   "url": "https://www.lativ.com.tw/product/74095",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 440,
+   "high": 440,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74102",
@@ -9194,7 +11316,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74102"
+   "url": "https://www.lativ.com.tw/product/74102",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 399,
+   "high": 399,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74946",
@@ -9218,7 +11347,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74946"
+   "url": "https://www.lativ.com.tw/product/74946",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74947",
@@ -9242,7 +11378,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74947"
+   "url": "https://www.lativ.com.tw/product/74947",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74997",
@@ -9266,7 +11409,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74997"
+   "url": "https://www.lativ.com.tw/product/74997",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 515,
+   "high": 515,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "74278",
@@ -9302,7 +11452,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/74278"
+   "url": "https://www.lativ.com.tw/product/74278",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 850,
+   "high": 850,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72385",
@@ -9338,7 +11495,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72385"
+   "url": "https://www.lativ.com.tw/product/72385",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72579",
@@ -9386,7 +11550,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72579"
+   "url": "https://www.lativ.com.tw/product/72579",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72580",
@@ -9410,7 +11581,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72580"
+   "url": "https://www.lativ.com.tw/product/72580",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "68316",
@@ -9434,7 +11612,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/68316"
+   "url": "https://www.lativ.com.tw/product/68316",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 249,
+   "high": 249,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72386",
@@ -9482,7 +11667,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72386"
+   "url": "https://www.lativ.com.tw/product/72386",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "72607",
@@ -9506,7 +11698,14 @@
     }
    ],
    "size": "M",
-   "url": "https://www.lativ.com.tw/product/72607"
+   "url": "https://www.lativ.com.tw/product/72607",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
   }
  ]
 }
