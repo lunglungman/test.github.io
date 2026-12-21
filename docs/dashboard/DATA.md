@@ -89,3 +89,23 @@
 - 當月報酬率是把每日漲跌 % 連乘，除權息日以參考價計算，所以**含權息**；長期報酬要用它連乘，不要直接拿收盤價相除。
 - `complete=false` 代表還在回補，前端應提示使用者。
 - 資料源只有證交所 STOCK_DAY，每次執行最多 150 次請求、間隔 3.5 秒。
+
+## events.json — 觀察清單的重大事件（`scripts/dashboard/build_events.py`，跟著盤後資料每個交易日跑兩次）
+
+```json
+{
+  "updated": "2026-12-21T07:50:00+00:00",
+  "sources": {"exdiv": true, "news": true},
+  "items": [
+    {"date": "2026-12-22", "symbol": "2330", "name": "台積電", "type": "exdiv", "title": "除息　現金 5.0 元", "source": "除權除息預告表"},
+    {"date": "2026-12-19", "time": "17:30:05", "symbol": "2454", "name": "聯發科", "type": "meeting",
+     "title": "公告本公司受邀參加法人說明會", "factDate": "2027-01-08", "detail": "…", "source": "重大訊息"}
+  ]
+}
+```
+
+- `items` 依 `date` 由新到舊排序；除權息的 `date` 是**除權息交易日**（多半在未來），重大訊息的 `date` 是**發言日期**。
+- `type`：`exdiv` 除權息、`meeting` 法說會、`dividend` 股利相關重訊、`news` 其他重大訊息。
+- 法說會的實際日期通常在 `factDate` 或 `detail` 文字裡，`date` 只是公告日。
+- 重大訊息來源只提供當天資料，所以是**從開始執行那天起慢慢累積**，保留 120 天。
+- `sources` 為 `false` 代表那次該來源抓失敗（沿用舊資料）。

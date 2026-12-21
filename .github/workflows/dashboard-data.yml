@@ -32,6 +32,10 @@ jobs:
       - name: 抓證交所盤後資料
         run: python scripts/dashboard/build_data.py
 
+      - name: 抓除權息與重大訊息
+        continue-on-error: true      # 事件抓失敗不影響股價等資料提交
+        run: python scripts/dashboard/build_events.py
+
       - name: 有變動才提交
         run: |
           git config user.name "github-actions[bot]"
