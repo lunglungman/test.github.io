@@ -156,7 +156,9 @@ def tw_intl(cutoff):
         if not d or d < cutoff:
             continue
         title = pick(r, "標題", "Title name", "主旨")
-        content = html.unescape(re.sub(r"<[^>]+>", " ", pick(r, "內容", "Content")))
+        raw = re.sub(r"<!--.*?-->|<(style|script|xml)[^>]*>.*?</\1>", " ", pick(r, "內容", "Content"), flags=re.S | re.I)
+        content = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+        content = re.sub(r"(Normal \d.*?X-NONE|/\* Style Definitions \*/.*?\})", " ", content, flags=re.S)
         content = re.sub(r"\s+", " ", content).strip()
         m = re.search(r"(美國|加拿大|英國|歐盟|日本|韓國|澳洲|紐西蘭|香港|新加坡|德國|法國|義大利|荷蘭|比利時|愛爾蘭|中國|馬來西亞|泰國|越南|菲律賓)", title + content)
         out.append({
