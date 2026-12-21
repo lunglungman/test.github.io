@@ -9,7 +9,10 @@
 並依關鍵字分類危害（農藥、動物用藥、微生物、黴菌毒素、重金屬、過敏原、添加物、異物、標示、其他）。
 各來源失敗時沿用上一次的資料。保留最近 KEEP_DAYS 天。
 """
+import gzip
+import io
 import json
+import zipfile
 import os
 import re
 import sys
@@ -51,7 +54,19 @@ def get(url, tries=3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
                 raw = r.read()
-            return json.loads(raw.decode("utf-8-sig"))
+            if raw[:2] == b"PK":            # 資料量大的資料集會打包成 ZIP
+                with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                    name = next(n for n in z.namelist() if n.lower().endswith(".json"))
+                    raw = z.read(name)
+            elif raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            for enc in ("utf-8-sig", "big5", "cp950"):
+                try:
+                    return json.loads(raw.decode(enc))
+                except (UnicodeDecodeError, ValueError):
+                    continue
+            print(f"  ! 無法解析 {url}，開頭位元組 {raw[:16]!r}", file=sys.stderr)
+            return None
         except Exception as e:  # noqa: BLE001
             print(f"  ! 第 {i + 1} 次失敗 {url}: {e}", file=sys.stderr)
             time.sleep(10 * (i + 1))
