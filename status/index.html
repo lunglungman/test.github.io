@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>系統狀態 · 我的工具箱</title>
+    <style>
+        :root {
+            --bg: #f4f6f5; --surface: #fff; --surface-2: #eef2f1; --border: #dbe2e0;
+            --text: #1d2a2c; --muted: #63716f; --primary: #2f6f73;
+            --ok: #2e7d4f; --ok-soft: #e3f2e8; --warn: #a66a00; --warn-soft: #fdf1d8; --bad: #c0392b; --bad-soft: #fbe5e2;
+            color-scheme: light;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111716; --surface: #182120; --surface-2: #1f2a29; --border: #2c3a38;
+                --text: #e4ecea; --muted: #92a19e; --primary: #5fb3b3;
+                --ok: #6fcf97; --ok-soft: #1b3326; --warn: #f2c14e; --warn-soft: #3a2e14; --bad: #f0715f; --bad-soft: #3d1f1b;
+                color-scheme: dark;
+            }
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+        main { max-width: 880px; margin: 0 auto; padding: 32px 20px 48px; }
+        a { color: var(--primary); }
+        .back { display: inline-block; margin-bottom: 18px; text-decoration: none; font-size: .9rem; }
+        h1 { margin: 0; font-size: 1.8rem; }
+        .sub { margin: 4px 0 22px; color: var(--muted); font-size: .92rem; }
+        .banner { padding: 14px 18px; border-radius: 14px; margin-bottom: 20px; font-weight: 600; }
+        .banner.ok { background: var(--ok-soft); color: var(--ok); }
+        .banner.warn { background: var(--warn-soft); color: var(--warn); }
+        .banner.bad { background: var(--bad-soft); color: var(--bad); }
+        .list { display: grid; gap: 12px; }
+        .item { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; display: grid; gap: 6px; }
+        .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .row h2 { margin: 0; font-size: 1.05rem; flex: 1; min-width: 160px; }
+        .pill { font-size: .78rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; white-space: nowrap; }
+        .pill.ok { background: var(--ok-soft); color: var(--ok); }
+        .pill.warn { background: var(--warn-soft); color: var(--warn); }
+        .pill.bad { background: var(--bad-soft); color: var(--bad); }
+        .pill.na { background: var(--surface-2); color: var(--muted); }
+        .facts { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .86rem; color: var(--muted); }
+        .facts b { color: var(--text); font-weight: 600; }
+        .runs { display: flex; gap: 3px; align-items: center; }
+        .runs a { width: 10px; height: 18px; border-radius: 3px; display: block; }
+        .runs .ok { background: var(--ok); } .runs .bad { background: var(--bad); } .runs .na { background: var(--border); }
+        .why { font-size: .85rem; }
+        .why.warn { color: var(--warn); } .why.bad { color: var(--bad); }
+        footer { margin-top: 28px; font-size: .8rem; color: var(--muted); }
+    </style>
+</head>
+<body>
+<main>
+    <a class="back" href="../">← 回工具箱</a>
+    <h1>系統狀態</h1>
+    <p class="sub" id="sub">檢查中…</p>
+    <div class="banner" id="banner" hidden></div>
+    <div class="list" id="list"></div>
+    <footer>
+        判斷方式：依各排程應該跑的時間，再寬限一段時間（GitHub 排程常延遲）。<br>
+        色塊是最近 10 次執行，綠＝成功、紅＝失敗，點下去可看 GitHub 的執行紀錄。資料每次開頁重新檢查。
+    </footer>
+</main>
+<script>
+(() => {
+    const REPO = 'lunglungman/test.github.io';
+    const HOUR = 36e5;
+    const $ = s => document.querySelector(s);
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    // 台北時間的「最近一次應該跑完的時間」：times 是 [時, 分]，days 是星期幾（0=日）
+    function lastExpected(times, days, graceMin, now = new Date()) {
+        const tz = 8 * HOUR;
+        for (let back = 0; back < 8 * 24 * 60; back += 1) {
+            const t = new Date(now.getTime() - graceMin * 6e4 - back * 6e4);
+            const local = new Date(t.getTime() + tz);
+            if (days && !days.includes(local.getUTCDay())) continue;
+            if (times.some(([h, m]) => local.getUTCHours() === h && local.getUTCMinutes() === m)) return t;
+        }
+        return null;
+    }
+    const weekdays = [1, 2, 3, 4, 5];
+    const ago = ts => {
+        if (!ts) return '—';
+        const m = Math.round((Date.now() - new Date(ts)) / 6e4);
+        if (m < 60) return `${m} 分鐘前`;
+        if (m < 48 * 60) return `${Math.round(m / 60)} 小時前`;
+        return `${Math.round(m / 1440)} 天前`;
+    };
+    const fmt = ts => {
+        if (!ts) return '—';
+        const d = new Date(new Date(ts).getTime() + 8 * HOUR);
+        return `${d.getUTCMonth() + 1}/${d.getUTCDate()} ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
+    };
+    const getJSON = async url => { try { const r = await fetch(url, { cache: 'no-cache' }); return r.ok ? await r.json() : null; } catch { return null; } };
+
+    const JOBS = [
+        {
+            id: 'lativ', name: 'LATIV 爬蟲', file: 'lativ.yml', schedule: '每 3 小時（Cloudflare 觸發，第 17 分）',
+            expected: () => lastExpected([2, 5, 8, 11, 14, 17, 20, 23].map(h => [h, 17]), null, 30),
+            async data() {
+                const d = await getJSON('../lativ/data.json');
+                return d && { at: d.updated, facts: [['商品', `${d.count} 件`], ['資料時間', fmt(d.updated)]] };
+            }
+        },
+        {
+            id: 'dash', name: '股票儀表板資料', file: 'dashboard-data.yml', schedule: '平日 15:47、21:47',
+            expected: () => lastExpected([[15, 47], [21, 47]], weekdays, 90),
+            async data() {
+                const d = await getJSON('../dashboard/data/meta.json');
+                if (!d) return null;
+                const l = d.latest || {};
+                return { at: d.updated, facts: [['股價', l.prices], ['法人', l.institutional], ['融資', l.margin], ['月營收', l.revenue]] };
+            }
+        },
+        {
+            id: 'daily', name: '每日漲跌（盯盤折線）', file: 'stock-history.yml', schedule: '平日 14:47',
+            expected: () => lastExpected([[14, 47]], weekdays, 90),
+            async data() {
+                const d = await getJSON('../stocks/history.json');
+                return d && { at: d.updated, facts: [['資料時間', fmt(d.updated)]] };
+            }
+        },
+        {
+            id: 'backfill', name: '長期歷史回補', file: 'dashboard-backfill.yml', schedule: '每小時，補完後只更新最近月份',
+            expected: () => null,   // 補完後偶爾漏跑沒關係，只看是否補完
+            async data() {
+                const d = await getJSON('../dashboard/data/history.json');
+                if (!d) return null;
+                const all = Object.values(d.symbols || {});
+                const done = all.filter(s => s.complete).length;
+                return { at: d.updated, complete: done === all.length, facts: [['已補完', `${done} / ${all.length} 檔`], ['資料時間', fmt(d.updated)]] };
+            }
+        }
+    ];
+
+    async function runsOf(file) {
+        try {
+            const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${file}/runs?per_page=10&exclude_pull_requests=true`);
+            if (!r.ok) return null;          // 未登入每小時 60 次上限，超過就只看資料檔
+            return (await r.json()).workflow_runs || [];
+        } catch { return null; }
+    }
+
+    async function worker() {
+        try {
+            const ctl = new AbortController(); setTimeout(() => ctl.abort(), 8000);
+            const r = await fetch('https://stock-proxy.jefflung0501.workers.dev/config', { signal: ctl.signal });
+            return r.ok ? await r.json() : null;
+        } catch { return null; }
+    }
+
+    function judge(job, runs, data) {
+        const success = runs?.find(r => r.conclusion === 'success');
+        const lastOk = success ? success.updated_at : data?.at;
+        const expected = job.expected();
+        const recent = (runs || []).filter(r => r.status === 'completed').slice(0, 3);
+        const failing = recent.length && recent.every(r => r.conclusion === 'failure');
+        if (!data) return ['bad', '讀不到資料檔'];
+        if (failing) return ['bad', '最近 3 次都失敗'];
+        if (job.id === 'backfill') return data.complete ? ['ok', ''] : ['warn', '還在回補中'];
+        if (expected && lastOk && new Date(lastOk) < expected) {
+            const late = (expected - new Date(lastOk)) / HOUR;
+            return late > 24 ? ['bad', `應該在 ${fmt(expected)} 前跑完，已經漏了很久`] : ['warn', `應該在 ${fmt(expected)} 前跑完，還沒看到`];
+        }
+        return ['ok', ''];
+    }
+
+    const LABEL = { ok: '正常', warn: '注意', bad: '異常', na: '未知' };
+
+    (async () => {
+        const [results, w] = await Promise.all([
+            Promise.all(JOBS.map(async job => {
+                const [runs, data] = await Promise.all([runsOf(job.file), job.data()]);
+                return { job, runs, data, verdict: judge(job, runs, data) };
+            })),
+            worker()
+        ]);
+
+        const cards = results.map(({ job, runs, data, verdict: [lv, why] }) => {
+            const last = runs?.[0];
+            const okRun = runs?.find(r => r.conclusion === 'success');
+            const facts = [
+                ['排程', job.schedule],
+                ['上次成功', okRun ? `${fmt(okRun.updated_at)}（${ago(okRun.updated_at)}）` : data ? `${fmt(data.at)}（依資料檔）` : '—'],
+                ...(last && last.status !== 'completed' ? [['現在', '執行中…']] : []),
+                ...(data?.facts || []).filter(f => f[1] != null)
+            ];
+            const bar = runs ? `<div class="runs" title="最近 10 次執行（左邊最新）">${runs.map(r => {
+                const c = r.conclusion === 'success' ? 'ok' : r.conclusion === 'failure' ? 'bad' : 'na';
+                return `<a class="${c}" href="${esc(r.html_url)}" target="_blank" rel="noopener" title="${fmt(r.created_at)} ${esc(r.conclusion || r.status)}"></a>`;
+            }).join('')}</div>` : '<span class="facts">（GitHub 查詢次數用完，只看資料檔）</span>';
+            return `<div class="item">
+                <div class="row"><h2>${esc(job.name)}</h2>${bar}<span class="pill ${lv}">${LABEL[lv]}</span></div>
+                <div class="facts">${facts.map(([k, v]) => `<span>${esc(k)}：<b>${esc(v)}</b></span>`).join('')}</div>
+                ${why ? `<div class="why ${lv}">${esc(why)}</div>` : ''}
+            </div>`;
+        });
+
+        const wLv = w ? 'ok' : 'bad';
+        cards.push(`<div class="item">
+            <div class="row"><h2>即時報價中繼站（Cloudflare Worker）</h2><span class="pill ${wLv}">${LABEL[wLv]}</span></div>
+            <div class="facts">${w
+                ? `<span>盯盤股：<b>${esc(w.realtime.join('、'))}</b></span><span>現在：<b>${w.marketOpen ? '盤中' : '收盤'}</b></span><span>也負責：<b>每 3 小時觸發 LATIV 爬蟲</b></span>`
+                : '<span>連不上，台股盯盤與 LATIV 定時更新都會受影響</span>'}</div>
+        </div>`);
+
+        $('#list').innerHTML = cards.join('');
+        const levels = [...results.map(r => r.verdict[0]), wLv];
+        const worst = levels.includes('bad') ? 'bad' : levels.includes('warn') ? 'warn' : 'ok';
+        const n = levels.filter(l => l !== 'ok').length;
+        $('#banner').hidden = false;
+        $('#banner').className = `banner ${worst}`;
+        $('#banner').textContent = worst === 'ok' ? '全部正常' : `${n} 項需要注意`;
+        $('#sub').textContent = `檢查時間 ${fmt(new Date())}`;
+    })();
+})();
+</script>
+</body>
+</html>
