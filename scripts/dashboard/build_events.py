@@ -49,6 +49,15 @@ def to_iso(s):
         return ""
 
 
+def clean_num(s):
+    """'24.500000' → '24.5'；0 或空白回傳空字串。"""
+    try:
+        v = float(str(s).replace(",", ""))
+    except ValueError:
+        return ""
+    return "" if v == 0 else f"{v:g}"
+
+
 def classify(title):
     if re.search(r"法人說明會|法說會", title):
         return "meeting"
@@ -67,8 +76,8 @@ def exdiv(symbols):
             if sym not in symbols:
                 continue
             kind = pick(r, "Exdividend", "除權息", "權/息")
-            cash = pick(r, "CashDividend", "現金股利")
-            stock = pick(r, "StockDividendRatio", "無償配股率")
+            cash = clean_num(pick(r, "CashDividend", "現金股利"))
+            stock = clean_num(pick(r, "StockDividendRatio", "無償配股率"))
             out.append({"date": to_iso(pick(r, "Date", "除權除息日期", "日期")), "symbol": sym,
                         "name": pick(r, "Name", "名稱", "公司名稱"), "type": "exdiv",
                         "title": f"除{kind or '權息'}" + (f"　現金 {cash} 元" if cash else "") + (f"　配股率 {stock}" if stock else ""),
