@@ -56,6 +56,7 @@
         .dash { --c: var(--violet); --c-soft: var(--violet-soft); }
         .tcm { --c: var(--herb); --c-soft: var(--herb-soft); }
         .nj { --c: var(--jade); --c-soft: var(--jade-soft); }
+        .food { --c: var(--accent); --c-soft: var(--accent-soft); }
         .fin { --c: var(--slate); --c-soft: var(--slate-soft); }
         footer a.st { color: var(--muted); }
         footer { margin-top: 48px; text-align: center; font-size: .8rem; color: var(--muted); }
@@ -142,10 +143,27 @@
                 </div>
                 <div class="meta"><span>三種情境</span><span class="go">進入 →</span></div>
             </a>
+            <a class="card food" href="foodsafety/">
+                <div class="icon">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+                </div>
+                <div>
+                    <h2>食品安全情報雷達</h2>
+                    <p>台灣邊境查驗不合格、國際食品警訊、美國 FDA 召回，依危害類別與產地篩選，每天更新。</p>
+                </div>
+                <div class="meta"><span id="foodMeta">&nbsp;</span><span class="go">進入 →</span></div>
+            </a>
         </div>
         <footer><a href="status/" class="st">系統狀態</a> · lunglungman.github.io</footer>
     </main>
     <script>
+        (async () => {
+            try {
+                const f = await (await fetch('foodsafety/data.json', { cache: 'no-cache' })).json();
+                const w = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+                document.getElementById('foodMeta').textContent = `近 7 天邊境不合格 ${f.items.filter(i => i.source === 'tw-border' && i.date >= w).length} 筆`;
+            } catch { /* 沒資料就不顯示 */ }
+        })();
         (async () => {
             try {
                 const d = await (await fetch('lativ/data.json', { cache: 'no-cache' })).json();

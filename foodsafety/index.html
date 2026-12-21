@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>食品安全情報雷達 · 我的工具箱</title>
+    <style>
+        :root {
+            --bg: #f4f6f5; --surface: #fff; --surface-2: #eef2f1; --border: #dbe2e0;
+            --text: #1d2a2c; --muted: #63716f; --c: #b03a48; --c-soft: #f8e4e6;
+            --tw: #2f6f73; --intl: #a66a00; --us: #1f5fa8;
+            color-scheme: light;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111716; --surface: #182120; --surface-2: #1f2a29; --border: #2c3a38;
+                --text: #e4ecea; --muted: #92a19e; --c: #ef8a95; --c-soft: #3a1f23;
+                --tw: #5fb3b3; --intl: #f2c14e; --us: #6ea8ec;
+                color-scheme: dark;
+            }
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+        main { max-width: 1100px; margin: 0 auto; padding: 28px 18px 48px; }
+        a { color: var(--c); }
+        .back { display: inline-block; margin-bottom: 14px; text-decoration: none; font-size: .9rem; }
+        h1 { margin: 0; font-size: 1.7rem; }
+        .sub { margin: 4px 0 18px; color: var(--muted); font-size: .88rem; }
+        .kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+        .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; border-left: 5px solid var(--k); cursor: pointer; text-align: left; font: inherit; color: inherit; }
+        .kpi.active { outline: 2px solid var(--k); }
+        .kpi span { font-size: .8rem; color: var(--muted); }
+        .kpi b { display: block; font-size: 1.6rem; font-variant-numeric: tabular-nums; line-height: 1.3; }
+        .kpi em { font-style: normal; font-size: .78rem; color: var(--muted); }
+        .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+        .seg { display: inline-flex; padding: 3px; border-radius: 9px; background: var(--surface-2); border: 1px solid var(--border); flex-wrap: wrap; }
+        .seg button { border: 0; background: transparent; color: var(--muted); padding: 3px 10px; border-radius: 6px; font: inherit; font-size: .84rem; cursor: pointer; }
+        .seg button.active { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+        input[type=search], select { padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; font-size: .88rem; }
+        input[type=search] { flex: 1; min-width: 180px; }
+        .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+        .chip { border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 3px 11px; font: inherit; font-size: .82rem; cursor: pointer; }
+        .chip small { color: var(--muted); margin-left: 4px; }
+        .chip.active { background: var(--c); border-color: var(--c); color: #fff; }
+        .chip.active small { color: inherit; opacity: .8; }
+        .cols { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 14px; align-items: start; }
+        .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+        .panel h2 { margin: 0 0 10px; font-size: .98rem; }
+        .side { display: grid; gap: 14px; }
+        .hb { display: grid; grid-template-columns: 76px 1fr 34px; gap: 8px; align-items: center; font-size: .82rem; margin: 5px 0; }
+        .hb .t { height: 10px; background: var(--surface-2); border-radius: 5px; overflow: hidden; }
+        .hb .t i { display: block; height: 100%; background: var(--c); border-radius: 5px; }
+        .hb .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+        .hb .l { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .weeks { display: flex; align-items: flex-end; gap: 3px; height: 90px; }
+        .weeks div { flex: 1; background: var(--c); border-radius: 3px 3px 0 0; min-height: 2px; opacity: .85; }
+        .weeks-x { display: flex; justify-content: space-between; font-size: .72rem; color: var(--muted); margin-top: 4px; }
+        .list details { border-bottom: 1px solid var(--border); padding: 9px 0; }
+        .list details:last-child { border-bottom: 0; }
+        .list summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 10px; }
+        .list summary::-webkit-details-marker { display: none; }
+        .list .d { color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; padding-top: 2px; }
+        .list .ttl { font-size: .92rem; overflow-wrap: anywhere; }
+        .list .meta { font-size: .78rem; color: var(--muted); }
+        .tag { display: inline-block; font-size: .7rem; font-weight: 700; padding: 0 6px; border-radius: 5px; margin-right: 5px; vertical-align: 1px; color: #fff; background: var(--k); }
+        .tag.light-紅燈 { background: #c0392b; } .tag.light-黃燈 { background: #d4a106; color: #1d1d1d; } .tag.light-綠燈 { background: #2e7d4f; }
+        .toggle { display: inline-flex; gap: 6px; align-items: center; font-size: .85rem; color: var(--muted); cursor: pointer; }
+        .tag.hz { background: var(--c-soft); color: var(--c); }
+        .body { margin: 8px 0 2px 60px; font-size: .84rem; display: grid; gap: 3px; }
+        .body div { overflow-wrap: anywhere; }
+        .body b { color: var(--muted); font-weight: 600; margin-right: 6px; }
+        .more { margin-top: 10px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); border-radius: 8px; padding: 5px 14px; font: inherit; font-size: .85rem; cursor: pointer; }
+        .empty { color: var(--muted); text-align: center; padding: 30px 0; }
+        .warn { font-size: .82rem; color: var(--intl); margin: 0 0 10px; }
+        footer { margin-top: 22px; font-size: .78rem; color: var(--muted); }
+        @media (max-width: 820px) {
+            .cols { grid-template-columns: 1fr; }
+            .side { order: -1; grid-template-columns: 1fr; }
+        }
+        @media (max-width: 560px) {
+            .kpis { grid-template-columns: 1fr; }
+            .list summary { grid-template-columns: 1fr; gap: 2px; }
+            .body { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <a class="back" href="../">← 回工具箱</a>
+    <h1>食品安全情報雷達</h1>
+    <p class="sub" id="sub">載入中…</p>
+    <p class="warn" id="warn" hidden></p>
+    <div class="kpis" id="kpis"></div>
+    <div class="bar">
+        <div class="seg" id="days" role="group" aria-label="期間"></div>
+        <select id="country" aria-label="產地"></select>
+        <label class="toggle"><input type="checkbox" id="lightOnly">國際警訊只看紅／黃燈</label>
+        <input type="search" id="q" placeholder="搜尋產品、原因、廠商（例如：榴槤、芬普尼、Listeria）">
+    </div>
+    <div class="chips" id="hazards"></div>
+    <div class="cols">
+        <div class="panel"><div class="list" id="list"></div></div>
+        <div class="side">
+            <div class="panel"><h2>危害分類</h2><div id="byHazard"></div></div>
+            <div class="panel"><h2>產地前 10 名</h2><div id="byCountry"></div></div>
+            <div class="panel"><h2>每週件數</h2><div class="weeks" id="weeks"></div><div class="weeks-x" id="weeksX"></div></div>
+        </div>
+    </div>
+    <footer>
+        資料來源：衛福部食藥署開放資料「輸入食品邊境查驗不合格」「國外消費紅綠燈－國際食品」、美國 FDA openFDA 食品召回（food/enforcement）。
+        每天 08:37、17:37 自動更新，保留最近 180 天。國際警訊的燈號是食藥署查核該產品是否輸入台灣的結果（綠燈多為查無輸入紀錄，紅／黃燈表示可能已輸入或需留意）。危害分類依原因文字的關鍵字自動判斷，僅供快速瀏覽，以原機關公告為準。
+        <br><a href="https://www.fda.gov.tw/TC/site.aspx?sid=1907" target="_blank" rel="noopener">食藥署邊境查驗專區</a> ·
+        <a href="https://www.fda.gov.tw/TC/news.aspx?cid=5049" target="_blank" rel="noopener">國外消費紅綠燈</a> ·
+        <a href="https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts" target="_blank" rel="noopener">FDA Recalls</a>
+    </footer>
+</main>
+<script>
+(() => {
+    const $ = s => document.querySelector(s);
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const SRC = {
+        'tw-border': { name: '台灣邊境不合格', short: '邊境', k: '--tw' },
+        'tw-intl': { name: '國際食品警訊', short: '國際', k: '--intl' },
+        'us-fda': { name: '美國 FDA 召回', short: 'FDA', k: '--us' },
+    };
+    const DAYS = [7, 30, 90, 180];
+    const load = (k, d) => { try { return localStorage.getItem(k) ?? d; } catch { return d; } };
+    const save = (k, v) => { try { localStorage.setItem(k, v); } catch { } };
+    let data, src = load('fs.src', 'all'), days = +load('fs.days', 30), hazard = 'all', country = 'all', shown = 40;
+
+    const today = () => new Date(Date.now() + 8 * 36e5).toISOString().slice(0, 10);
+    const minus = n => new Date(Date.parse(today()) - n * 864e5).toISOString().slice(0, 10);
+    const md = d => d ? `${+d.slice(5, 7)}/${+d.slice(8, 10)}` : '';
+    const hname = h => data.hazards?.[h] || h;
+
+    function pool({ ignoreHazard = false, ignoreCountry = false } = {}) {
+        const from = minus(days), q = $('#q').value.trim().toLowerCase();
+        return data.items.filter(i => i.date >= from
+            && (src === 'all' || i.source === src)
+            && (ignoreHazard || hazard === 'all' || i.hazard === hazard)
+            && (ignoreCountry || country === 'all' || i.country === country)
+            && (!$('#lightOnly').checked || i.source !== 'tw-intl' || /紅|黃/.test(i.light || ''))
+            && (!q || [i.title, i.product, i.reason, i.company, i.maker, i.detail, i.country].join(' ').toLowerCase().includes(q)));
+    }
+
+    function bars(el, entries, onClick) {
+        const max = Math.max(1, ...entries.map(e => e[1]));
+        el.innerHTML = entries.length ? entries.map(([k, n, label]) => `<div class="hb" ${onClick ? `data-v="${esc(k)}" style="cursor:pointer"` : ''}>
+            <span class="l" title="${esc(label)}">${esc(label)}</span><span class="t"><i style="width:${n / max * 100}%"></i></span><span class="n">${n}</span></div>`).join('')
+            : '<p class="empty" style="padding:8px 0">—</p>';
+    }
+
+    function render() {
+        // KPI：近 7 天各來源
+        const w = minus(7);
+        $('#kpis').innerHTML = Object.entries(SRC).map(([k, s]) => {
+            const all = data.items.filter(i => i.source === k);
+            const n7 = all.filter(i => i.date >= w).length;
+            const n30 = all.filter(i => i.date >= minus(30)).length;
+            const warm = k === 'tw-intl' ? all.filter(i => i.date >= minus(30) && /紅|黃/.test(i.light || '')).length : null;
+            return `<button class="kpi ${src === k ? 'active' : ''}" style="--k:var(${s.k})" data-src="${k}"><span>${s.name} · 近 7 天</span><b>${n7}</b><em>近 30 天 ${n30} 筆${warm != null ? `（紅／黃燈 ${warm}）` : ''}${data.sources?.[k] === false ? ' · 這次抓取失敗，沿用舊資料' : ''}</em></button>`;
+        }).join('');
+        $('#days').innerHTML = DAYS.map(d => `<button data-days="${d}" class="${d === days ? 'active' : ''}">${d} 天</button>`).join('')
+            + `<button data-src="all" class="${src === 'all' ? 'active' : ''}" title="顯示全部來源">全部來源</button>`;
+
+        const cPool = pool({ ignoreCountry: true });
+        const cc = {};
+        cPool.forEach(i => { if (i.country) cc[i.country] = (cc[i.country] || 0) + 1; });
+        const cList = Object.entries(cc).sort((a, b) => b[1] - a[1]);
+        if (country !== 'all' && !cc[country]) country = 'all';
+        $('#country').innerHTML = `<option value="all">全部產地</option>` + cList.map(([c, n]) => `<option value="${esc(c)}" ${c === country ? 'selected' : ''}>${esc(c)}（${n}）</option>`).join('');
+
+        const hPool = pool({ ignoreHazard: true });
+        const hc = {};
+        hPool.forEach(i => { hc[i.hazard] = (hc[i.hazard] || 0) + 1; });
+        const hList = Object.entries(hc).sort((a, b) => b[1] - a[1]);
+        if (hazard !== 'all' && !hc[hazard]) hazard = 'all';
+        $('#hazards').innerHTML = `<button class="chip ${hazard === 'all' ? 'active' : ''}" data-hz="all">全部<small>${hPool.length}</small></button>`
+            + hList.map(([h, n]) => `<button class="chip ${h === hazard ? 'active' : ''}" data-hz="${esc(h)}">${esc(hname(h))}<small>${n}</small></button>`).join('');
+
+        const list = pool();
+        bars($('#byHazard'), hList.map(([h, n]) => [h, n, hname(h)]), true);
+        bars($('#byCountry'), cList.slice(0, 10).map(([c, n]) => [c, n, c]), true);
+
+        // 每週件數（最近 days 天，最多 26 週）
+        const weeks = Math.min(26, Math.max(1, Math.ceil(days / 7)));
+        const counts = Array(weeks).fill(0);
+        list.forEach(i => { const k = Math.floor((Date.parse(today()) - Date.parse(i.date)) / (7 * 864e5)); if (k >= 0 && k < weeks) counts[weeks - 1 - k]++; });
+        const m = Math.max(1, ...counts);
+        $('#weeks').innerHTML = counts.map((n, i) => `<div style="height:${n / m * 100}%" title="${md(minus((weeks - 1 - i) * 7 + 6))}–${md(minus((weeks - 1 - i) * 7))}：${n} 筆"></div>`).join('');
+        $('#weeksX').innerHTML = `<span>${md(minus(weeks * 7))}</span><span>本週</span>`;
+
+        const row = (k, v) => v ? `<div><b>${k}</b>${esc(v)}</div>` : '';
+        $('#list').innerHTML = list.length ? list.slice(0, shown).map(i => {
+            const s = SRC[i.source] || { short: i.source, k: '--muted' };
+            return `<details><summary><span class="d">${md(i.date)}</span><span>
+                <div class="ttl"><span class="tag" style="--k:var(${s.k})">${s.short}</span>${i.light ? `<span class="tag light-${esc(i.light)}" title="食藥署判斷：${esc(i.light)}">${esc(i.light)}</span>` : ''}<span class="tag hz">${esc(hname(i.hazard))}</span>${esc(i.title || i.product)}</div>
+                <div class="meta">${[i.country, i.source === 'us-fda' ? i.company : '', i.source === 'tw-border' ? i.reason : (i.reason || '').slice(0, 90)].filter(Boolean).map(esc).join(' · ')}</div>
+            </span></summary><div class="body">
+                ${row('原因', i.reason)}${row('標準', i.limit)}${row('進口商', i.company && i.source !== 'us-fda' ? i.company : '')}
+                ${row('製造／出口', i.maker)}${row('召回廠商', i.source === 'us-fda' ? i.company : '')}${row('等級', i.level)}
+                ${row('數量', i.amount)}${row('處置', i.action)}${row('燈號', i.light)}${row('內容', i.detail)}
+                ${i.url && /^https?:/.test(i.url) ? `<div><a href="${esc(i.url)}" target="_blank" rel="noopener">原始公告</a></div>` : ''}
+            </div></details>`;
+        }).join('') + (list.length > shown ? `<button class="more">顯示更多（還有 ${list.length - shown} 筆）</button>` : '')
+            : '<p class="empty">這個條件下沒有資料</p>';
+    }
+
+    document.addEventListener('click', e => {
+        const t = e.target.closest('[data-src],[data-days],[data-hz],.hb[data-v],.more');
+        if (!t) return;
+        if (t.classList.contains('more')) { shown += 60; return render(); }
+        shown = 40;
+        if (t.dataset.src) { src = src === t.dataset.src && t.dataset.src !== 'all' ? 'all' : t.dataset.src; save('fs.src', src); }
+        if (t.dataset.days) { days = +t.dataset.days; save('fs.days', days); }
+        if (t.dataset.hz) hazard = t.dataset.hz;
+        if (t.dataset.v) {
+            if (t.closest('#byHazard')) hazard = hazard === t.dataset.v ? 'all' : t.dataset.v;
+            else country = country === t.dataset.v ? 'all' : t.dataset.v;
+        }
+        render();
+    });
+    $('#country').addEventListener('change', e => { country = e.target.value; shown = 40; render(); });
+    $('#lightOnly').addEventListener('change', () => { shown = 40; render(); });
+    $('#q').addEventListener('input', () => { shown = 40; render(); });
+
+    (async () => {
+        try {
+            const r = await fetch('data.json', { cache: 'no-cache' });
+            if (!r.ok) throw 0;
+            data = await r.json();
+            if (!Array.isArray(data.items)) throw 0;
+        } catch {
+            $('#sub').textContent = '還沒有資料，第一次自動更新完成後就會出現。';
+            return;
+        }
+        if (!DAYS.includes(days)) days = 30;
+        if (src !== 'all' && !SRC[src]) src = 'all';
+        const t = new Date(Date.parse(data.updated) + 8 * 36e5);
+        $('#sub').textContent = `共 ${data.items.length} 筆（近 180 天）· 更新於 ${t.getUTCMonth() + 1}/${t.getUTCDate()} ${String(t.getUTCHours()).padStart(2, '0')}:${String(t.getUTCMinutes()).padStart(2, '0')}`;
+        const failed = Object.entries(data.sources || {}).filter(([, ok]) => !ok).map(([k]) => SRC[k]?.name || k);
+        if (failed.length) { $('#warn').hidden = false; $('#warn').textContent = `${failed.join('、')}這次抓取失敗，顯示上次的資料。`; }
+        render();
+    })();
+})();
+</script>
+</body>
+</html>
