@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add lativ/data.json lativ/materials.json
+          git add lativ/data.json lativ/materials.json lativ/prices.json
           if git diff --cached --quiet; then
             echo "沒有變動"
           else

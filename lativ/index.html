@@ -87,6 +87,12 @@
         .body { display: flex; flex-direction: column; gap: 6px; padding: 12px 12px 14px; flex: 1; }
         .cat { font-size: .75rem; color: var(--muted); }
         .name { font-weight: 600; font-size: .95rem; line-height: 1.4; }
+        .flags { display: flex; flex-wrap: wrap; gap: 4px; }
+        .flag { font-size: .72rem; font-weight: 700; padding: 1px 7px; border-radius: 5px; white-space: nowrap; }
+        .flag.drop { background: var(--sale); color: #fff; }
+        .flag.low { background: var(--warn-bg); color: var(--warn); }
+        .flag.new { background: var(--accent-soft); color: var(--accent); }
+        .flag.back { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
         .price { display: flex; align-items: baseline; gap: 8px; margin-top: auto; }
         .price b { font-size: 1.15rem; color: var(--accent); font-variant-numeric: tabular-nums; }
         .price.sale b { color: var(--sale); }
@@ -159,12 +165,13 @@
                 <option value="discount">折扣最多</option>
             </select>
             <label class="toggle"><input type="checkbox" id="saleOnly">只看特價</label>
+            <label class="toggle" title="最近 3 天新上架或補貨、7 天內降價、或目前是記錄以來最低價"><input type="checkbox" id="newsOnly">只看新動態</label>
         </div>
         <div class="chips" id="chips"></div>
         <div class="grid" id="grid"></div>
         <p class="empty" id="empty" hidden></p>
         <footer>
-            棉比例以「主布／表布」計算（不含羅紋、袋布、裡布等配件），不同顏色比例不同時取最低值。<br>資料來自 lativ 官網，由 GitHub Actions 每 3 小時自動更新；價格與庫存以官網為準。
+            棉比例以「主布／表布」計算（不含羅紋、袋布、裡布等配件），不同顏色比例不同時取最低值。<br>資料來自 lativ 官網，每 3 小時自動更新；價格與庫存以官網為準。<br>「降價／歷史低價／新品／補貨」依本站自己的價格紀錄判斷，<span id="since">紀錄剛開始累積</span>。
         </footer>
     </main>
     <script>
@@ -206,6 +213,16 @@
         }
         // 台灣慣用的「幾折」：5 折、88 折
         const zhe = off => { const n = Math.round((1 - off) * 100); return n % 10 === 0 ? n / 10 : n; };
+        // 價格與上架動態（由 prices.json 累積計算，剛開始記錄時會比較少）
+        function flags(p) {
+            const f = [];
+            if (p.dropFrom) f.push(['drop', `降價 $${p.dropFrom}→$${p.price}`]);
+            if (p.atLow) f.push(['low', '歷史低價']);
+            if (p.isNew) f.push(['new', '新品']);
+            if (p.restocked) f.push(['back', 'M 號補貨']);
+            return f;
+        }
+        const hasNews = p => flags(p).length > 0;
         const discount = p => p.originPrice && p.price && p.price < p.originPrice ? 1 - p.price / p.originPrice : 0;
 
         // 卡片上的材質說明：非棉成分、依顏色而異
@@ -234,10 +251,12 @@
         function render() {
             const q = $('#q').value.trim().toLowerCase();
             const saleOnly = $('#saleOnly').checked;
+            const newsOnly = $('#newsOnly').checked;
             const sort = $('#sort').value;
             let list = data.products.filter(p => inTier(p) && inLen(p) &&
                 (cat === 'all' || p.category === cat) &&
                 (!saleOnly || discount(p) > 0) &&
+                (!newsOnly || hasNews(p)) &&
                 (!q || `${p.name} ${p.subcategory}`.toLowerCase().includes(q)));
             if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
             if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
@@ -262,14 +281,16 @@
                             ${shown.map(c => `<img src="${esc(c.thumb)}" alt="${esc(c.name)}" title="${esc(c.name)}" loading="lazy">`).join('')}
                             ${p.colors.length > shown.length ? `<span>+${p.colors.length - shown.length}</span>` : ''}
                         </div>
-                        <div class="price ${off ? 'sale' : ''}">
+                        ${hasNews(p) ? `<div class="flags">${flags(p).map(([c, t]) => `<span class="flag ${c}">${t}</span>`).join('')}</div>` : ''}
+                        <div class="price ${off ? 'sale' : ''}" title="${p.low != null && p.high > p.low ? `記錄以來 $${p.low}–$${p.high}` : ''}">
                             <b>$${p.price}</b>${off ? `<s>$${p.originPrice}</s>` : ''}
                         </div>
                     </div>
                 </a>`;
             }).join('');
             $('#empty').hidden = list.length > 0;
-            $('#empty').textContent = '沒有符合條件的商品。';
+            $('#empty').textContent = $('#newsOnly').checked && !data.products.some(hasNews)
+                ? '價格紀錄剛開始累積，過幾天就會出現降價、新品、補貨等動態。' : '沒有符合條件的商品。';
         }
 
         function renderChips() {
@@ -312,6 +333,7 @@
         $('#q').addEventListener('input', render);
         $('#sort').addEventListener('change', () => { save('lativ.sort', $('#sort').value); render(); });
         $('#saleOnly').addEventListener('change', render);
+        $('#newsOnly').addEventListener('change', render);
 
         (async () => {
             try {
@@ -336,6 +358,7 @@
                 $('#stale').hidden = false;
                 $('#stale').textContent = `資料已經 ${Math.floor(hours)} 小時沒有更新，自動更新可能暫停了。`;
             }
+            if (data.trackingSince) $('#since').textContent = `從 ${data.trackingSince} 開始記錄`;
             renderTiers();
             renderLens();
             renderChips();
