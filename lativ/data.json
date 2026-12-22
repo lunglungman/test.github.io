@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T09:17:59+00:00",
+ "updated": "2026-12-22T10:21:21+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 549,
- "count": 311,
+ "scanned": 551,
+ "count": 312,
  "tierCounts": {
-  "pure": 178,
+  "pure": 179,
   "high": 50,
   "blend": 83
  },
@@ -1966,6 +1966,37 @@
    "high": 450,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "75324",
+   "name": "棉質寬版工裝長褲-男",
+   "price": 790,
+   "originPrice": 790,
+   "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "下身類",
+   "subcategory": "寬褲",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910jXXZ_kNPH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BCH4nhCPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/75324",
+   "isNew": false,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 790,
+   "high": 790,
+   "atLow": false,
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "75321",
@@ -9243,6 +9274,10 @@
     {
      "name": "麻花米",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048AU9C1lRPS"
+    },
+    {
+     "name": "麻花藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048n1sC1lRPH"
     }
    ],
    "size": "M",
@@ -10137,6 +10172,10 @@
     {
      "name": "淺卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048r6wgzYTYS"
+    },
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SGggUZtZS"
     },
     {
      "name": "灰綠",
