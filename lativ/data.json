@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T12:17:53+00:00",
+ "updated": "2026-12-22T15:17:50+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
  "scanned": 549,
- "count": 312,
+ "count": 310,
  "tierCounts": {
-  "pure": 179,
+  "pure": 178,
   "high": 50,
-  "blend": 83
+  "blend": 82
  },
  "tiers": [
   {
@@ -1962,37 +1962,6 @@
    "high": 450,
    "atLow": false,
    "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "75324",
-   "name": "棉質寬版工裝長褲-男",
-   "price": 790,
-   "originPrice": 790,
-   "material": "主布：棉 100%\n袋布：聚酯纖維 65%、棉 35%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "中國",
-   "category": "下身類",
-   "subcategory": "寬褲",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910jXXZ_kNPH",
-   "colors": [
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BCH4nhCPH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/75324",
-   "isNew": false,
-   "restocked": false,
-   "dropFrom": null,
-   "low": 790,
-   "high": 790,
-   "atLow": false,
-   "firstSeen": "2026-12-22"
   },
   {
    "id": "75321",
@@ -7492,10 +7461,6 @@
    "image": "https://cdx.lativ.com.tw/upload-v1/07600910WO3tCAlPH",
    "colors": [
     {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800489JKtCAlPH"
-    },
-    {
      "name": "麻花藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048xO3TCPlAS"
     },
@@ -11599,37 +11564,6 @@
    "dropFrom": null,
    "low": 299,
    "high": 299,
-   "atLow": false,
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "72607",
-   "name": "涼感網眼圓領T恤-男",
-   "price": 199,
-   "originPrice": 299,
-   "material": "棉 51%、尼龍 49%",
-   "cotton": 51.0,
-   "cottonMax": 51.0,
-   "fabric": "棉 51%、尼龍 49%",
-   "others": "尼龍 49%",
-   "tier": "blend",
-   "origin": "中國",
-   "category": "上衣類",
-   "subcategory": "短袖上衣",
-   "image": "https://cdx.lativ.com.tw/upload-v1/076009108NQ2rO9PS",
-   "colors": [
-    {
-     "name": "深灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rH_v9m2PS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/72607",
-   "isNew": false,
-   "restocked": false,
-   "dropFrom": null,
-   "low": 199,
-   "high": 199,
    "atLow": false,
    "firstSeen": "2026-12-21"
   }
