@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T17:11:39+00:00",
+"updated": "2026-12-23T06:33:11+00:00",
 "sources": {
 "tw-border": true,
 "tw-intl": true,
@@ -33393,86 +33393,6 @@
 "light": "綠燈",
 "detail": "1. 比利時聯邦食品鏈安全局於2026/06/24發布業者回收Lian Feng品牌之玉米粒產品(Broken Sweet Corn)，原因為產品黃麴毒素B1含量過高(Teneur trop élevée en aflatoxines - Aflatoxine B1) 2. 回收產品資訊如下： Nom du produit : Broken Sweet Corn Marque : Lian Feng Date de durabilité minimale (DDM) (« A consommer de préférence avant le (ou fin) ») : 15/10/2026 Période de vente : du 20/02/2025 au 23/06/2026 Nature de l’emballage : emballé sous vide, dans un emballage en plastique transparent Poids : 454g 3. 經查回收產品未有申請食品輸入查驗紀錄(迄2026/06/24止)，本案經評估列屬綠燈 4. 原警訊連結如",
 "hazard": "mycotoxin",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "韓國食品藥品安全部發布業者回收농업회사법인 주식회사 에이치앤디品牌之保健飲品產品(두배진흑염소진액)，原因為產品細菌量不符合標準(세균수 기준규격 부적합)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "韓國",
-"light": "綠燈",
-"detail": "1. 韓國食品藥品安全部於2026/06/23發布業者回收농업회사법인 주식회사 에이치앤디品牌之保健飲品產品(두배진흑염소진액)，原因為產品細菌量不符合標準(세균수 기준규격 부적합) 2. 回收產品資訊如下： 제조일자 유통 / 소비기한 : 20270615 회수사유 : 세균수 기준규격 부적합 검사 ( 단속 ) 기관 : 강원특별자치도 회수방법 회수영업자 : 농업회사법인 주식회사 에이치앤디 영업등록번호 : 20230539018 영업자주소 : 강원특별자치도 영월군 무릉도원면 무릉길 108-29 바코드번호 : 8800262370000 포장단위 : 100ml 등록일 : 2026.06.23 회수등급 : 3 등급 식품분류 : 축산물 회수기관 : 강원특별자치도 3. 經查回收產品未有申請食品輸入查驗紀錄(迄2026/06/23止)，本案經評估列屬綠燈 4. 原警訊連結如下: https://www.foodsafetykorea.go.kr/layer/suspensionDetail.do?search_keyword=3000227695 ;",
-"hazard": "micro",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "韓國食品藥品安全部發布業者回收농업회사법인(주)화촌엄마손品牌之泥鰍湯產品(남원광원추어탕)，原因為產品細菌生長數不符規定(세균발육 기준 규격 부적합)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "韓國",
-"light": "綠燈",
-"detail": "1. 韓國食品藥品安全部於2026/06/23發布業者回收농업회사법인(주)화촌엄마손品牌之泥鰍湯產品(남원광원추어탕)，原因為產品細菌生長數不符規定(세균발육 기준 규격 부적합) 2. 回收產品資訊如下： 제조일자 유통 / 소비기한 : 2027-05-31 회수사유 : 세균발육 기준 규격 부적합 검사 ( 단속 ) 기관 : ( 주 ) 세스코 시험분석연구원 회수방법 회수영업자 : 농업회사법인 ( 주 ) 화촌엄마손 영업등록번호 : 20120492149 영업자주소 : 전북특별자치도 남원시 주천면 상주길 3 바코드번호 : 8809418470014 포장단위 : 500g 등록일 : 2026.06.23 회수등급 : 3 등급 식품분류 : 가공식품 회수기관 3. 經查回收產品未有申請食品輸入查驗紀錄(迄2026/06/23止)，本案經評估列屬綠燈 4. 原警訊連結如下: https://www.foodsafetykorea.go.kr/layer/suspensionDetail.do?search_keyword=3000227742 ;; 1.",
-"hazard": "micro",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "香港食物環境衛生署食物安全中心發布業者回收番茄產品(番茄)，原因為產品殘留農藥超標(番茄樣本除害劑殘餘超出法例標準)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "香港",
-"light": "綠燈",
-"detail": "1. 香港食物環境衛生署食物安全中心於2026/06/23發布業者回收番茄產品(番茄)，原因為產品殘留農藥超標(番茄樣本除害劑殘餘超出法例標準) 2. 回收產品資訊如下： 食物名稱: 番茄 除害劑名稱: 噻蟲胺 驗出的含量: 每公斤含零點零九四毫克 最高殘餘限量: 每公斤含零點零五毫克 抽取樣本地點: 食物安全中心在進口層面檢取上述番茄樣本。 備註: 食物安全中心已指令有關商戶停售有關受影響產品。 根據《食物內除害劑殘餘規例》（第132CM章）（《規例》），任何人進口、製造或售賣含有不符合《規例》除害劑殘餘要求的食物，即屬違法，違例者最高可被判罰款五萬元及監禁六個月。 風險評估顯示按樣本驗出的噻蟲胺含量，在一般食用情況下，影響健康的風險不大。 中心會跟進有關結果，包括追蹤問題食物來源和抽取樣本進行化驗等。 調查仍然繼續。 3. 經查回收產品未有申請食品輸入查驗紀錄(迄2026/06/23止)，本案經評估列屬綠燈 4. 原警訊連結如下: https://www.cfs.gov.hk/tc_chi/unsat_samples/20260623_12467.html ;; 1. 民眾如赴香港",
-"hazard": "pesticide",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "法國Rappel Conso發布業者回收GRAND FRAIS / FRESH / mon-marché.fr品牌之煙燻鮭魚產品(Brisures de saumon fumé 150g)，原因為產品遭李斯特菌污染(Détection listeria monocytogenes)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "法國",
-"light": "綠燈",
-"detail": "1. 法國Rappel Conso於2026/06/23發布業者回收GRAND FRAIS / FRESH / mon-marché.fr品牌之煙燻鮭魚產品(Brisures de saumon fumé 150g)，原因為產品遭李斯特菌污染(Détection listeria monocytogenes) 2. 回收產品資訊如下： Catégorie de produit: Alimentation Sous-catégorie de produit: Produits de la pêche et d'aquaculture Nom de la marque du produit: GRAND FRAIS / FRESH / mon-marché.fr Noms des modèles ou références: Brisures de saumon fumé 150g Identification des produits GTIN Lot Date 5400742903891 26135-B Date limite de consommation 19/06/2026 54",
-"hazard": "micro",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "比利時聯邦食品鏈安全局發布業者回收Nestlé品牌之嬰幼兒配方奶產品(NAN OPTIPRO 2 Lait de Croissance 2+)，原因為產品可能含縮水甘油脂肪酸酯(Présence possible d’esters glycidyliques)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "比利時",
-"light": "綠燈",
-"detail": "1. 比利時聯邦食品鏈安全局於2026/06/23發布業者回收Nestlé品牌之嬰幼兒配方奶產品(NAN OPTIPRO 2 Lait de Croissance 2+)，原因為產品可能含縮水甘油脂肪酸酯(Présence possible d’esters glycidyliques) 2. 回收產品資訊如下： Nom du produit : NAN OPTIPRO 2 Lait de Croissance 2+ Numéro EAN : 7613035267688 Numéro de lot : L53230295F Date de péremption (DDM) : 31.07.2026 (les informations se trouvent à côté du bouchon et à droite en bas (numéro EAN) Poids : 1L 3. 經查回收產品未有申請食品輸入查驗紀錄(迄2026/06/23止)，本案經評估列屬綠燈 4. 原警訊連結如下: https://favv-afsca.be/fr/produits/rappel-de-nest",
-"hazard": "contaminant",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "西班牙食品安全和營養局發布業者回收CAN DURAN品牌之香腸產品(Fuet extra)，原因為產品遭沙門氏菌污染(presencia de Salmonella)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "",
-"light": "綠燈",
-"detail": "1. 西班牙食品安全和營養局於2026/06/23發布業者回收CAN DURAN品牌之香腸產品(Fuet extra)，原因為產品遭沙門氏菌污染(presencia de Salmonella) 2. 回收產品資訊如下： Nombre del producto: Fuet extra Marca: CAN DURAN Lotes y caducidad: Lote 262014422 fecha de caducidad 24/07/2026 Lote 262014423 fecha de caducidad 01/08/2026 Aspecto del producto: Envasado en bolsa de plástico Peso de unidad: 170 g. Temperatura: ambiente 3. 經查回收產品未有申請食品輸入查驗紀錄(迄2026/06/23止)，本案經評估列屬綠燈 4. 原警訊連結如下: https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/alertas_alimentar",
-"hazard": "micro",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "愛爾蘭食品安全局(FSAI)發布業者回收Traditional Cheese Company品牌之乾酪產品(Traditional Cheese Company French Brie)，原因為產品遭李斯特菌污染(presence of Listeria monocytogenes)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "愛爾蘭",
-"light": "綠燈",
-"detail": "1. 愛爾蘭食品安全局(FSAI)於2026/06/23發布業者回收Traditional Cheese Company品牌之乾酪產品(Traditional Cheese Company French Brie)，原因為產品遭李斯特菌污染(presence of Listeria monocytogenes) 2. 回收產品資訊如下： Alert Summary Category 1: For Action Alert Notification: 2026.34 (Update 1) Product Identification: Traditional Cheese Company French Brie; pack size: 160g Batch Code Use-by date: 10/07/2026 3. 經查回收產品未有申請食品輸入查驗紀錄(迄2026/06/23止)，本案經評估列屬綠燈 4. 原警訊連結如下: https://www.fsai.ie/news-and-alerts/food-alerts/update-to-recall-of-specific-batc",
-"hazard": "micro",
-"url": ""
-},
-{
-"source": "tw-intl",
-"date": "2026-06-25",
-"title": "英國食品標準局(FSA)發布業者回收Prepworld品牌之水果等多項產品，原因為產品可能遭沙門氏菌污染(possible contamination with Salmonella)，經查回收產品未有申請食品輸入查驗紀錄",
-"country": "英國",
-"light": "綠燈",
-"detail": "1. 英國食品標準局(FSA)於2026/06/23發布業者回收Prepworld品牌之水果等多項產品，原因為產品可能遭沙門氏菌污染(possible contamination with Salmonella) 2. 回收產品資訊如下： ASDA Pink Lady Apple, Mango, Strawberry & Blueberry Pack size 220g Use by 23 June 2026, 24 June 2026 Morrisons Kiwi, Melon & Strawberries Pack size 220g Use by 24 June 2026 Tesco Melon, Kiwi & Strawberry Pack size 250g Use by 24 June 2026 Tesco Kiwi Fruit Pot Pack size 100g Use by 23 June 2026 Waitrose Pink Lady Apple and Grapes Pack size 115g Use by 23 June 2026 M&S Café Pink ",
-"hazard": "micro",
 "url": ""
 }
 ]
