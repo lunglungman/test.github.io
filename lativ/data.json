@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T06:17:54+00:00",
+ "updated": "2026-12-24T09:18:05+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
  "scanned": 598,
- "count": 319,
+ "count": 340,
  "tierCounts": {
-  "pure": 188,
+  "pure": 209,
   "high": 50,
   "blend": 81
  },
@@ -2582,6 +2582,68 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "77212",
+   "name": "LINE FRIENDS印花T恤-01-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "LINE FRIENDS",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910-rWTPNjPS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048RRGOGejAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/77212",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76238",
+   "name": "LINE FRIENDS印花T恤-03-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "LINE FRIENDS",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910vBR1FMvAH",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048n3l2nxbPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76238",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76240",
    "name": "LINE FRIENDS印花T恤-04-男",
    "price": 266,
@@ -2706,6 +2768,37 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76231",
+   "name": "漫威系列印花T恤-01-男",
+   "price": 290,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "MARVEL",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009102rlfO1ciH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048E2lLy2cEH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76231",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76232",
    "name": "漫威系列印花T恤-02-男",
    "price": 266,
@@ -2737,6 +2830,37 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76230",
+   "name": "漫威系列印花T恤-05-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "MARVEL",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910iD79x2ciS",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Bnj9M2ciSS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76230",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76233",
    "name": "漫威系列印花T恤-06-男",
    "price": 266,
@@ -2766,6 +2890,45 @@
    "high": 266,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "76234",
+   "name": "漫威系列印花T恤-07-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "MARVEL",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910tnPLy2BiH",
+   "colors": [
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048kDZfy2BEH"
+    },
+    {
+     "name": "深灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048S8YLO2BiS"
+    },
+    {
+     "name": "復古紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ARPLy2cES"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76234",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "72038",
@@ -2931,6 +3094,68 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76242",
+   "name": "S.W.SMILEY®印花T恤-01-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "S.W.SMILEY",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ASZCwibPS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048X9RCKEbAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76242",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76243",
+   "name": "S.W.SMILEY®印花T恤-07-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "S.W.SMILEY",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910GOrLy1BiH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ijzLO2cES"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76243",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "73493",
    "name": "S.W.SMILEY®印花輕便短褲-男",
    "price": 199,
@@ -3090,6 +3315,37 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76083",
+   "name": "STAR WARS系列印花T恤-04-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "STAR WARS",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910kx99x1ciH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048UehkM1BiH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76083",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76084",
    "name": "STAR WARS系列印花T恤-05-男",
    "price": 266,
@@ -3150,6 +3406,68 @@
    "high": 266,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "76086",
+   "name": "STAR WARS系列印花T恤-07-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "STAR WARS",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910suZCk7bPS",
+   "colors": [
+    {
+     "name": "深咖啡",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048NbRCkjvAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76086",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76229",
+   "name": "STAR WARS系列印花T恤-08-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "STAR WARS",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910_eVJANjAH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048FWVeAN7AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76229",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "76088",
@@ -4108,6 +4426,37 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/77244",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "77245",
+   "name": "探索厚版印花T恤-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Lp79ZwvPH",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048y27kZwvPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/77245",
    "isNew": true,
    "restocked": false,
    "dropFrom": null,
@@ -5312,6 +5661,68 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76079",
+   "name": "航海王印花T恤-01-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "航海王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Q5dPNVjAS",
+   "colors": [
+    {
+     "name": "礦藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048W2dA0VjAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76079",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76080",
+   "name": "航海王印花T恤-02-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "航海王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910lVcgTVjPS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jzB3TV7AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76080",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76081",
    "name": "航海王印花T恤-03-男",
    "price": 266,
@@ -5341,6 +5752,68 @@
    "high": 266,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "76082",
+   "name": "航海王印花T恤-05-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "航海王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910SIuD9jbAS",
+   "colors": [
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SQ_C97bAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76082",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76221",
+   "name": "航海王厚版電繡T恤-08-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "航海王",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910yz9MbabPS",
+   "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Zy9xbavPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76221",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "76225",
@@ -5971,6 +6444,107 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76244",
+   "name": "迪士尼系列印花T恤-01-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910GcLLO1BiS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048p85fy1ciH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76244",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76247",
+   "name": "迪士尼系列印花T恤-02-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910fVJMvRbPS",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485N6MbavPSS"
+    },
+    {
+     "name": "藍色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uxeMbabAS"
+    },
+    {
+     "name": "桔紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048JEeMbavPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76247",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76245",
+   "name": "迪士尼系列印花T恤-03-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910V0BdNLcEH",
+   "colors": [
+    {
+     "name": "暖黃",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048eFcdNLciH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76245",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76308",
    "name": "迪士尼系列印花T恤-04-男",
    "price": 266,
@@ -6000,6 +6574,103 @@
    "high": 266,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "76246",
+   "name": "迪士尼系列印花T恤-05-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910mAoLy1ciH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048f3Ffy1BES"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048MbnfO1BEH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76246",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76248",
+   "name": "迪士尼系列印花T恤-12-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910kDdUzavAS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048v5lzzRvAH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76248",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76304",
+   "name": "迪士尼系列印花T恤-14-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Accrte7AH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Ewvzte7AH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76304",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "76228",
