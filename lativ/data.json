@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T09:18:05+00:00",
+ "updated": "2026-12-24T10:29:08+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 598,
- "count": 340,
+ "scanned": 600,
+ "count": 341,
  "tierCounts": {
   "pure": 209,
   "high": 50,
-  "blend": 81
+  "blend": 82
  },
  "tiers": [
   {
@@ -396,6 +396,10 @@
     {
      "name": "淺紫",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D43jxdPAS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Ja07MlPAH"
     }
    ],
    "size": "M",
@@ -7747,6 +7751,10 @@
     {
      "name": "卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048voPzWm1PS"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BGPzsm2AS"
     }
    ],
    "size": "M",
@@ -10475,6 +10483,10 @@
     {
      "name": "淺麻灰",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ylV28j6ZH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bjV2mjGZS"
     }
    ],
    "size": "M",
@@ -11110,6 +11122,10 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800488w90r53ASS"
     },
     {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048iysNr5gPS"
+    },
+    {
      "name": "黑色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048V9s0rXgPS"
     }
@@ -11121,6 +11137,37 @@
    "dropFrom": null,
    "low": 550,
    "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "70607",
+   "name": "刷毛棒球外套-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 83%、聚酯纖維 15%、彈性纖維 2%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009103eOb7DgZH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048wwGKcDgYS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70607",
+   "isNew": false,
+   "restocked": true,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
    "atLow": false,
    "firstSeen": "2026-12-21"
   },
