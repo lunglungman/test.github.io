@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T03:17:51+00:00",
+ "updated": "2026-12-24T06:17:54+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
  "scanned": 598,
- "count": 315,
+ "count": 319,
  "tierCounts": {
-  "pure": 184,
+  "pure": 188,
   "high": 50,
   "blend": 81
  },
@@ -28,7 +28,7 @@
   {
    "id": "64354",
    "name": "純棉網眼polo衫-男",
-   "price": 233,
+   "price": 199,
    "originPrice": 350,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -66,10 +66,10 @@
    "url": "https://www.lativ.com.tw/product/64354",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 233,
+   "dropFrom": 233,
+   "low": 199,
    "high": 233,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "64355",
    "name": "純棉網眼抽皺polo衫-男",
-   "price": 233,
+   "price": 199,
    "originPrice": 350,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -211,10 +211,10 @@
    "url": "https://www.lativ.com.tw/product/64355",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 233,
+   "dropFrom": 233,
+   "low": 199,
    "high": 233,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
@@ -252,7 +252,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/74231",
-   "isNew": false,
+   "isNew": true,
    "restocked": false,
    "dropFrom": null,
    "low": 750,
@@ -592,7 +592,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76711",
-   "isNew": false,
+   "isNew": true,
    "restocked": false,
    "dropFrom": null,
    "low": 350,
@@ -919,7 +919,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76720",
-   "isNew": false,
+   "isNew": true,
    "restocked": false,
    "dropFrom": null,
    "low": 299,
@@ -1485,7 +1485,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/75481",
-   "isNew": false,
+   "isNew": true,
    "restocked": false,
    "dropFrom": null,
    "low": 499,
@@ -3462,6 +3462,37 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76579",
+   "name": "七龍珠Z口袋印花T恤-09-男",
+   "price": 290,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ea_9ZKvPH",
+   "colors": [
+    {
+     "name": "深灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048vb1kYKvAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76579",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 290,
+   "high": 290,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76582",
    "name": "七龍珠Z寬版印花T恤-03-男",
    "price": 299,
@@ -3840,7 +3871,7 @@
   {
    "id": "75106",
    "name": "咖啡生活長袖印花T恤-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3862,16 +3893,16 @@
    "url": "https://www.lativ.com.tw/product/75106",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 350,
+   "dropFrom": 350,
+   "low": 299,
    "high": 350,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
    "id": "75111",
    "name": "壽司食光長袖印花T恤-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -3893,10 +3924,10 @@
    "url": "https://www.lativ.com.tw/product/75111",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 350,
+   "dropFrom": 350,
+   "low": 299,
    "high": 350,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
@@ -4053,6 +4084,37 @@
    "high": 266,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "77244",
+   "name": "戶外休閒厚版印花T恤-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910-e_OSVvAS",
+   "colors": [
+    {
+     "name": "深藍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048aQ_ySVvPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/77244",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "76585",
@@ -4420,6 +4482,37 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76770",
+   "name": "黑貓厚版電繡T恤-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009109a5kYKvAS",
+   "colors": [
+    {
+     "name": "淺麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048GMXkYwbPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76770",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "76235",
    "name": "可口可樂印花T恤-05-男",
    "price": 266,
@@ -4457,6 +4550,37 @@
    "high": 266,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "76237",
+   "name": "可口可樂印花T恤-07-男",
+   "price": 266,
+   "originPrice": 299,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "可口可樂",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910UhuDwibPH",
+   "colors": [
+    {
+     "name": "桔紅",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q62CKEbAHS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76237",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 266,
+   "high": 266,
+   "atLow": false,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "76090",
@@ -4613,7 +4737,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76314",
-   "isNew": false,
+   "isNew": true,
    "restocked": false,
    "dropFrom": null,
    "low": 266,
@@ -4849,7 +4973,7 @@
   {
    "id": "74076",
    "name": "大人的圖鑑長袖印花T恤-01-男",
-   "price": 350,
+   "price": 299,
    "originPrice": 399,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -4871,10 +4995,10 @@
    "url": "https://www.lativ.com.tw/product/74076",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 350,
+   "dropFrom": 350,
+   "low": 299,
    "high": 350,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
@@ -4993,7 +5117,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76597",
-   "isNew": false,
+   "isNew": true,
    "restocked": false,
    "dropFrom": null,
    "low": 266,
@@ -5024,7 +5148,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76598",
-   "isNew": false,
+   "isNew": true,
    "restocked": false,
    "dropFrom": null,
    "low": 266,
@@ -6499,7 +6623,7 @@
   {
    "id": "74813",
    "name": "牛仔立領長袖襯衫-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -6525,16 +6649,16 @@
    "url": "https://www.lativ.com.tw/product/74813",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 490,
+   "dropFrom": 490,
+   "low": 440,
    "high": 490,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
    "id": "74812",
    "name": "牛仔長袖襯衫-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "棉 100%",
    "cotton": 100.0,
@@ -6564,10 +6688,10 @@
    "url": "https://www.lativ.com.tw/product/74812",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 490,
+   "dropFrom": 490,
+   "low": 440,
    "high": 490,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
@@ -6816,10 +6940,6 @@
     {
      "name": "淺灰藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048eWPh51OAH"
-    },
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Fyi-X1yAS"
     }
    ],
    "size": "M",
@@ -8354,7 +8474,7 @@
   {
    "id": "75147",
    "name": "史努比系列毛圈印花圓領衫-06-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 88%、聚酯纖維 12%\n羅紋：棉 86%、聚酯纖維 14%",
    "cotton": 88.0,
@@ -8376,10 +8496,10 @@
    "url": "https://www.lativ.com.tw/product/75147",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 490,
+   "dropFrom": 490,
+   "low": 440,
    "high": 490,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
@@ -10926,7 +11046,7 @@
   {
    "id": "74092",
    "name": "七龍珠Z刷毛壓印圓領衫-01-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -10948,10 +11068,10 @@
    "url": "https://www.lativ.com.tw/product/74092",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 490,
+   "dropFrom": 490,
+   "low": 440,
    "high": 490,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
@@ -11085,7 +11205,7 @@
   {
    "id": "74088",
    "name": "可口可樂刷毛印花圓領衫-01-男",
-   "price": 490,
+   "price": 440,
    "originPrice": 590,
    "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 82%、聚酯纖維 18%",
    "cotton": 60.0,
@@ -11115,10 +11235,10 @@
    "url": "https://www.lativ.com.tw/product/74088",
    "isNew": false,
    "restocked": false,
-   "dropFrom": null,
-   "low": 490,
+   "dropFrom": 490,
+   "low": 440,
    "high": 490,
-   "atLow": false,
+   "atLow": true,
    "firstSeen": "2026-12-21"
   },
   {
