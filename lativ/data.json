@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T01:22:58+00:00",
+ "updated": "2026-12-25T03:17:48+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
  "scanned": 599,
- "count": 340,
+ "count": 345,
  "tierCounts": {
-  "pure": 209,
+  "pure": 214,
   "high": 50,
   "blend": 81
  },
@@ -3753,6 +3753,37 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "76580",
+   "name": "七龍珠Z厚版印花T恤-10-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "七龍珠Z",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910csCdlRvAS",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048F5DllRvPS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76580",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-25"
+  },
+  {
    "id": "76578",
    "name": "七龍珠Z口袋印花T恤-08-男",
    "price": 290,
@@ -4468,6 +4499,37 @@
    "high": 350,
    "atLow": false,
    "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76771",
+   "name": "文字厚版印花T恤-09-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "創意設計",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910Exn9ZKvPH",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048s8L9ZwvPH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76771",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "76585",
@@ -5322,6 +5384,68 @@
    "high": 350,
    "atLow": false,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "76768",
+   "name": "大人的圖鑑厚版印花T恤-01-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "大人的圖鑑",
+   "image": "https://cdx.lativ.com.tw/upload-v1/0760091016f2LdBES",
+   "colors": [
+    {
+     "name": "白色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048HsL2LdBEH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76768",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "76581",
+   "name": "大人的圖鑑厚版印花T恤-05-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "大人的圖鑑",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910MlFJoABEH",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048IvLepAciSS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76581",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "74076",
@@ -6675,6 +6799,37 @@
    "high": 266,
    "atLow": false,
    "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "76306",
+   "name": "迪士尼系列厚版印花T恤-10-男",
+   "price": 350,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "中國",
+   "category": "聯名授權",
+   "subcategory": "迪士尼",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910RDwMK_BEH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/0048004894wMwuBES"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/76306",
+   "isNew": true,
+   "restocked": false,
+   "dropFrom": null,
+   "low": 350,
+   "high": 350,
+   "atLow": false,
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "76228",
