@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T09:17:53+00:00",
+ "updated": "2026-12-25T10:40:46+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 597,
+ "scanned": 598,
  "count": 369,
  "tierCounts": {
   "pure": 238,
@@ -537,6 +537,10 @@
     {
      "name": "礦藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048s0p8T3_AS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800485Yh8tguAH"
     }
    ],
    "size": "M",
@@ -8614,6 +8618,10 @@
    "image": "https://cdx.lativ.com.tw/upload-v1/076009108hrd3c1AH",
    "colors": [
     {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800480yrd3c1PS"
+    },
+    {
      "name": "藍色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048zprd3B2PH"
     },
@@ -8686,6 +8694,10 @@
     {
      "name": "卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048voPzWm1PS"
+    },
+    {
+     "name": "軍綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BGPzsm2AS"
     }
    ],
    "size": "M",
@@ -12047,6 +12059,10 @@
     {
      "name": "深灰粉",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/004800488w90r53ASS"
+    },
+    {
+     "name": "麻灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048iysNr5gPS"
     },
     {
      "name": "黑色",
