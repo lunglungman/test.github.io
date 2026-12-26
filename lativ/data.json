@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T15:17:51+00:00",
+ "updated": "2026-12-26T17:42:20+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 597,
- "count": 370,
+ "scanned": 595,
+ "count": 368,
  "tierCounts": {
-  "pure": 239,
-  "high": 50,
+  "pure": 238,
+  "high": 49,
   "blend": 81
  },
  "tiers": [
@@ -478,10 +478,6 @@
     {
      "name": "褐色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q7vff2YPH"
-    },
-    {
-     "name": "灰紫",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800484dBFL2YPH"
     },
     {
      "name": "礦藍",
@@ -4296,37 +4292,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "74773",
-   "name": "Jurassic World長袖印花T恤-02-男",
-   "price": 299,
-   "originPrice": 399,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "台灣",
-   "category": "聯名授權",
-   "subcategory": "侏羅紀世界",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910cYjS0gLAS",
-   "colors": [
-    {
-     "name": "深灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rR7HNgLAS"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/74773",
-   "isNew": false,
-   "restocked": true,
-   "dropFrom": null,
-   "low": 299,
-   "high": 299,
-   "atLow": false,
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "74771",
    "name": "Jurassic World長袖印花T恤-04-男",
    "price": 390,
@@ -7906,10 +7871,6 @@
     {
      "name": "粉色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048hsDl7EuAS"
-    },
-    {
-     "name": "淺藍",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800486RQlji_PH"
     }
    ],
    "size": "M",
@@ -10292,37 +10253,6 @@
    "dropFrom": null,
    "low": 650,
    "high": 650,
-   "atLow": false,
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "70610",
-   "name": "毛圈假兩件寬版上衣-男",
-   "price": 399,
-   "originPrice": 499,
-   "material": "主布：棉 84%、聚酯纖維 16%\n配布：棉 100%\n羅紋：棉 97%、彈性纖維 3%",
-   "cotton": 84.0,
-   "cottonMax": 84.0,
-   "fabric": "棉 84%、聚酯纖維 16%",
-   "others": "聚酯纖維 16%",
-   "tier": "high",
-   "origin": "中國",
-   "category": "上衣類",
-   "subcategory": "長袖上衣",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910A-DnbEmYH",
-   "colors": [
-    {
-     "name": "灰藍",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dHsjQBTYH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/70610",
-   "isNew": false,
-   "restocked": true,
-   "dropFrom": null,
-   "low": 399,
-   "high": 399,
    "atLow": false,
    "firstSeen": "2026-12-21"
   },
