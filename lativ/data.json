@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T10:08:08+00:00",
+ "updated": "2026-12-26T12:17:50+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
  "scanned": 599,
- "count": 372,
+ "count": 371,
  "tierCounts": {
   "pure": 239,
-  "high": 51,
+  "high": 50,
   "blend": 82
  },
  "tiers": [
@@ -9584,37 +9584,6 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/72394",
-   "isNew": false,
-   "restocked": false,
-   "dropFrom": null,
-   "low": 119,
-   "high": 119,
-   "atLow": false,
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "72395",
-   "name": "棉質中腰條紋平口內褲-男",
-   "price": 119,
-   "originPrice": 149,
-   "material": "【礦藍條、黑灰條】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 73%、尼龍 15%、彈性纖維 12%\n【灰色條】\n主布：棉 95%、彈性纖維 (萊卡®) 5%\n腰部：聚酯纖維 65%、棉 16%、尼龍 10%、彈性纖維 9%",
-   "cotton": 95.0,
-   "cottonMax": 95.0,
-   "fabric": "棉 95%、彈性纖維 (萊卡®) 5%",
-   "others": "",
-   "tier": "high",
-   "origin": "中國",
-   "category": "內衣類",
-   "subcategory": "內褲系列",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910ntY1QPlPH",
-   "colors": [
-    {
-     "name": "黑灰條",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048jLA2VPdPH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/72395",
    "isNew": false,
    "restocked": false,
    "dropFrom": null,
