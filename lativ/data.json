@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:17:51+00:00",
+ "updated": "2026-12-27T09:17:50+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
@@ -3965,7 +3965,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76579",
-   "isNew": true,
+   "isNew": false,
    "restocked": false,
    "dropFrom": null,
    "low": 290,
@@ -4589,7 +4589,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/77244",
-   "isNew": true,
+   "isNew": false,
    "restocked": false,
    "dropFrom": null,
    "low": 350,
@@ -5179,7 +5179,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76770",
-   "isNew": true,
+   "isNew": false,
    "restocked": false,
    "dropFrom": null,
    "low": 350,
@@ -5249,7 +5249,7 @@
    ],
    "size": "M",
    "url": "https://www.lativ.com.tw/product/76237",
-   "isNew": true,
+   "isNew": false,
    "restocked": false,
    "dropFrom": null,
    "low": 266,
@@ -10985,10 +10985,6 @@
     {
      "name": "深棕",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048W35EJaQAS"
-    },
-    {
-     "name": "深灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SbXieRVAS"
     }
    ],
    "size": "M",
