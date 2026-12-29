@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T09:17:52+00:00",
+ "updated": "2026-12-29T12:17:52+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 596,
- "count": 369,
+ "scanned": 599,
+ "count": 370,
  "tierCounts": {
   "pure": 238,
-  "high": 48,
+  "high": 49,
   "blend": 83
  },
  "tiers": [
@@ -2049,6 +2049,10 @@
     {
      "name": "咖啡",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SSyprkQPS"
+    },
+    {
+     "name": "灰綠",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D5yprkVAH"
     },
     {
      "name": "藏青",
@@ -8598,6 +8602,10 @@
    "image": "https://cdx.lativ.com.tw/upload-v1/076009108hrd3c1AH",
    "colors": [
     {
+     "name": "淺藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800480yrd3c1PS"
+    },
+    {
      "name": "藍色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048zprd3B2PH"
     },
@@ -8670,6 +8678,10 @@
     {
      "name": "卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048voPzWm1PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-oizWm1PH"
     }
    ],
    "size": "M",
@@ -10206,6 +10218,37 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "70610",
+   "name": "毛圈假兩件寬版上衣-男",
+   "price": 330,
+   "originPrice": 499,
+   "material": "主布：棉 84%、聚酯纖維 16%\n配布：棉 100%\n羅紋：棉 97%、彈性纖維 3%",
+   "cotton": 84.0,
+   "cottonMax": 84.0,
+   "fabric": "棉 84%、聚酯纖維 16%",
+   "others": "聚酯纖維 16%",
+   "tier": "high",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "長袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910A-DnbEmYH",
+   "colors": [
+    {
+     "name": "灰藍",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dHsjQBTYH"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70610",
+   "isNew": false,
+   "restocked": true,
+   "dropFrom": 399,
+   "low": 330,
+   "high": 399,
+   "atLow": true,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "70206",
    "name": "彈性仿針織牛仔褲-男",
    "price": 690,
@@ -10224,6 +10267,10 @@
     {
      "name": "深藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048YqLfa70ZH"
+    },
+    {
+     "name": "黑灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048R2Ffa7NYH"
     }
    ],
    "size": "M",
@@ -13447,7 +13494,7 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048mbR5ewuPS"
     },
     {
-     "name": "淺灰",
+     "name": "淡灰",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048lPY5eK_PS"
     },
     {
@@ -13455,7 +13502,7 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bhY5ew_AS"
     },
     {
-     "name": "灰藍",
+     "name": "淺灰藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048uGY5ew_AS"
     },
     {
@@ -13463,7 +13510,7 @@
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048dOrhFxaAH"
     },
     {
-     "name": "藏青",
+     "name": "深藍",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048pmPXJwuPS"
     },
     {
