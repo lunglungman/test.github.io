@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T15:17:50+00:00",
+ "updated": "2026-12-31T17:15:44+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
  "scanned": 605,
- "count": 372,
+ "count": 371,
  "tierCounts": {
-  "pure": 239,
+  "pure": 238,
   "high": 48,
   "blend": 85
  },
@@ -5906,37 +5906,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "75145",
-   "name": "史努比系列長袖印花T恤-08-男",
-   "price": 330,
-   "originPrice": 399,
-   "material": "棉 100%",
-   "cotton": 100.0,
-   "cottonMax": 100.0,
-   "fabric": "棉 100%",
-   "others": "",
-   "tier": "pure",
-   "origin": "台灣",
-   "category": "聯名授權",
-   "subcategory": "史努比",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910YJ1edOkPH",
-   "colors": [
-    {
-     "name": "深藍",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048iQ2elOkAH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/75145",
-   "isNew": false,
-   "restocked": false,
-   "dropFrom": 350,
-   "low": 330,
-   "high": 350,
-   "atLow": true,
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "76591",
    "name": "大人的圖鑑印花T恤-02-男",
    "price": 290,
@@ -8709,10 +8678,6 @@
     {
      "name": "卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048voPzWm1PS"
-    },
-    {
-     "name": "黑色",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-oizWm1PH"
     }
    ],
    "size": "M",
