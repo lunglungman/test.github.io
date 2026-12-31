@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-31T09:17:51+00:00",
+ "updated": "2026-12-31T12:17:52+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 599,
- "count": 371,
+ "scanned": 605,
+ "count": 372,
  "tierCounts": {
   "pure": 239,
-  "high": 49,
-  "blend": 83
+  "high": 48,
+  "blend": 85
  },
  "tiers": [
   {
@@ -392,6 +392,10 @@
     {
      "name": "淺紫",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048D43jxdPAS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Ja07MlPAH"
     }
    ],
    "size": "M",
@@ -1104,6 +1108,10 @@
     {
      "name": "白色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048sjbiW82AS"
+    },
+    {
+     "name": "淺灰粉",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/004800482aBzs82PH"
     },
     {
      "name": "淺麻灰",
@@ -8701,6 +8709,10 @@
     {
      "name": "卡其",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048voPzWm1PS"
+    },
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048-oizWm1PH"
     }
    ],
    "size": "M",
@@ -9627,37 +9639,6 @@
    "dropFrom": null,
    "low": 119,
    "high": 119,
-   "atLow": false,
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "70614",
-   "name": "毛圈束口長褲-男",
-   "price": 550,
-   "originPrice": 590,
-   "material": "主布：棉 90%、聚酯纖維 10%\n羅紋：棉 86%、聚酯纖維 14%",
-   "cotton": 90.0,
-   "cottonMax": 90.0,
-   "fabric": "棉 90%、聚酯纖維 10%",
-   "others": "聚酯纖維 10%",
-   "tier": "high",
-   "origin": "中國",
-   "category": "下身類",
-   "subcategory": "休閒長褲",
-   "image": "https://cdx.lativ.com.tw/upload-v1/07600910wilGqT6YS",
-   "colors": [
-    {
-     "name": "麻灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048BqeUNlNZH"
-    }
-   ],
-   "size": "M",
-   "url": "https://www.lativ.com.tw/product/70614",
-   "isNew": false,
-   "restocked": true,
-   "dropFrom": null,
-   "low": 550,
-   "high": 550,
    "atLow": false,
    "firstSeen": "2026-12-21"
   },
@@ -10992,6 +10973,10 @@
     {
      "name": "深棕",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048W35EJaQAS"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SbXieRVAS"
     }
    ],
    "size": "M",
@@ -11378,6 +11363,10 @@
     {
      "name": "淺麻灰",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048ylV28j6ZH"
+    },
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048bjV2mjGZS"
     }
    ],
    "size": "M",
@@ -12020,6 +12009,37 @@
    "dropFrom": null,
    "low": 550,
    "high": 550,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "70607",
+   "name": "刷毛棒球外套-男",
+   "price": 590,
+   "originPrice": 690,
+   "material": "主布：棉 60%、聚酯纖維 40%\n羅紋：棉 83%、聚酯纖維 15%、彈性纖維 2%",
+   "cotton": 60.0,
+   "cottonMax": 60.0,
+   "fabric": "棉 60%、聚酯纖維 40%",
+   "others": "聚酯纖維 40%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "外套類",
+   "subcategory": "休閒外套",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009103eOb7DgZH",
+   "colors": [
+    {
+     "name": "黑色",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048wwGKcDgYS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/70607",
+   "isNew": false,
+   "restocked": true,
+   "dropFrom": null,
+   "low": 590,
+   "high": 590,
    "atLow": false,
    "firstSeen": "2026-12-21"
   },
@@ -13532,6 +13552,37 @@
    "dropFrom": null,
    "low": 299,
    "high": 330,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "72607",
+   "name": "涼感網眼圓領T恤-男",
+   "price": 199,
+   "originPrice": 299,
+   "material": "棉 51%、尼龍 49%",
+   "cotton": 51.0,
+   "cottonMax": 51.0,
+   "fabric": "棉 51%、尼龍 49%",
+   "others": "尼龍 49%",
+   "tier": "blend",
+   "origin": "中國",
+   "category": "上衣類",
+   "subcategory": "短袖上衣",
+   "image": "https://cdx.lativ.com.tw/upload-v1/076009108NQ2rO9PS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rH_v9m2PS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/72607",
+   "isNew": false,
+   "restocked": true,
+   "dropFrom": null,
+   "low": 199,
+   "high": 199,
    "atLow": false,
    "firstSeen": "2026-12-21"
   },
