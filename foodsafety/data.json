@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-31T07:17:47+00:00",
+"updated": "2026-12-31T17:32:02+00:00",
 "sources": {
-"tw-border": true,
-"tw-intl": true,
+"tw-border": false,
+"tw-intl": false,
 "us-fda": true
 },
 "hazards": {
