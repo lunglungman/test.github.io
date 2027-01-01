@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T07:01:22+00:00",
+ "updated": "2027-01-01T09:18:05+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 600,
- "count": 369,
+ "scanned": 604,
+ "count": 370,
  "tierCounts": {
-  "pure": 237,
+  "pure": 238,
   "high": 48,
   "blend": 84
  },
@@ -4280,6 +4280,37 @@
    "dropFrom": null,
    "low": 390,
    "high": 390,
+   "atLow": false,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "74773",
+   "name": "Jurassic World長袖印花T恤-02-男",
+   "price": 299,
+   "originPrice": 399,
+   "material": "棉 100%",
+   "cotton": 100.0,
+   "cottonMax": 100.0,
+   "fabric": "棉 100%",
+   "others": "",
+   "tier": "pure",
+   "origin": "台灣",
+   "category": "聯名授權",
+   "subcategory": "侏羅紀世界",
+   "image": "https://cdx.lativ.com.tw/upload-v1/07600910cYjS0gLAS",
+   "colors": [
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048rR7HNgLAS"
+    }
+   ],
+   "size": "M",
+   "url": "https://www.lativ.com.tw/product/74773",
+   "isNew": false,
+   "restocked": true,
+   "dropFrom": null,
+   "low": 299,
+   "high": 299,
    "atLow": false,
    "firstSeen": "2026-12-21"
   },
@@ -10907,6 +10938,10 @@
     {
      "name": "深棕",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048W35EJaQAS"
+    },
+    {
+     "name": "深灰",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SbXieRVAS"
     }
    ],
    "size": "M",
@@ -11598,6 +11633,10 @@
    "subcategory": "長袖上衣",
    "image": "https://cdx.lativ.com.tw/upload-v1/0760091018Y3zyPPS",
    "colors": [
+    {
+     "name": "藏青",
+     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048q6V4esNZH"
+    },
     {
      "name": "黑色",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048Nzw4JWNZH"
