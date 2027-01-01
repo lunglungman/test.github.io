@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T15:18:04+00:00",
+ "updated": "2027-01-01T17:29:49+00:00",
  "trackingSince": "2026-12-21",
  "category": "男裝",
  "size": "M",
- "scanned": 602,
+ "scanned": 600,
  "count": 369,
  "tierCounts": {
   "pure": 237,
@@ -10903,10 +10903,6 @@
     {
      "name": "深棕",
      "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048W35EJaQAS"
-    },
-    {
-     "name": "深灰",
-     "thumb": "https://cdx.lativ.com.tw/upload-v1/00480048SbXieRVAS"
     }
    ],
    "size": "M",
